@@ -1,104 +1,138 @@
-   "use client";
+"use client";
 
 import React from "react";
 import Image from "next/image";
-import { HeartPulse, Bone, Crosshair, Activity, Dumbbell } from "lucide-react";
+import { Scissors, Sparkles, HeartPulse, Baby, ShieldCheck, Stethoscope, Brain, Bone } from "lucide-react";
 
-// 5 Cards matching MP Hospital Specialties
+// Departments matching MP Hospital Specialties
 const hospitalCards = [
   {
-    id: "trauma",
-    title: "Accidental Trauma & Emergency Care",
-    image: "/images/mp-hospital-building.jpg",
-    icon: HeartPulse,
+    id: "general-surgery",
+    title: "General Surgery",
+    image: "/images/general-surgery.jpg",
+    icon: Scissors,
     iconColor: "text-red-600",
     items: [
-      "24x7 Polytrauma & Resuscitation",
-      "Well-Equipped Emergency ICU & Monitoring",
-      "High-Velocity Road Accident Care",
-      "Rapid Mobile ALS Ambulance Support",
-      "In-House Emergency CT & Digital X-Ray",
+      "Laparoscopic Gallbladder & Appendix Surgery",
+      "Advanced Laser Treatment for Piles & Fistula",
+      "Minimally Invasive Hernia Repair",
+      "Abdominal & Gastrointestinal Care",
+      "Emergency Wound Care & Minor Surgeries",
     ],
   },
   {
-    id: "ortho",
-    title: "Orthopadic Surgery & Surgical",
-    image: "/images/surgery-wide.jpg",
+    id: "plastic-surgery",
+    title: "Plastic Surgery",
+    image: "/images/plastic-surgery.jpg",
+    icon: Sparkles,
+    iconColor: "text-[#008EC7]",
+    items: [
+      "Reconstructive & Microvascular Surgery",
+      "Specialized Burn Care & Scar Revision",
+      "Facial Trauma & Aesthetic Repair",
+      "Cosmetic & Soft Tissue Restoration",
+      "Hand Surgery & Tissue Reconstruction",
+    ],
+  },
+  {
+    id: "gynecology-surgery",
+    title: "Gynecology Surgery",
+    image: "/images/gynecology-surgery.jpg",
+    icon: HeartPulse,
+    iconColor: "text-rose-600",
+    items: [
+      "Laparoscopic Uterus Removal (Hysterectomy)",
+      "Ovarian Cyst & Uterine Fibroid Surgery",
+      "Comprehensive Women's Healthcare",
+      "Infertility Assessment & Laparoscopic Care",
+      "Pelvic Pain & Menstrual Disorder Care",
+    ],
+  },
+  {
+    id: "obstetrics-surgery",
+    title: "Obstetrics Surgery",
+    image: "/images/obstetrics-surgery.jpg",
+    icon: Baby,
+    iconColor: "text-emerald-600",
+    items: [
+      "Safe Normal & Painless Delivery Services",
+      "Dedicated High-Risk Pregnancy Care",
+      "24x7 Emergency Cesarean (C-Section) OT",
+      "Newborn Pediatric & Postnatal Care",
+      "Well-Equipped Maternity Labor Suite",
+    ],
+  },
+  {
+    id: "dental-department",
+    title: "Dental Department",
+    image: "/images/dental-department.jpg",
+    icon: ShieldCheck,
+    iconColor: "text-blue-600",
+    items: [
+      "Single-Sitting Root Canal Treatment (RCT)",
+      "Painless Tooth Extraction & Wisdom Surgery",
+      "Advanced Dental Implants & Crowns",
+      "Maxillofacial Jaw Trauma & Fracture Care",
+      "Aesthetic Smile Makeover & Cleaning",
+    ],
+  },
+  {
+    id: "medical-medicine-management",
+    title: "Medical Medicine Management",
+    image: "/images/medicine-management.jpg",
+    icon: Stethoscope,
+    iconColor: "text-indigo-600",
+    items: [
+      "Diabetes, Blood Pressure & Thyroid Care",
+      "Chest Infections, Asthma & Lung Care",
+      "Viral Fevers, Dengue & Infectious Diseases",
+      "24x7 Multi-Organ Inpatient Intensive Care",
+      "Senior Citizen Preventive Health Checks",
+    ],
+  },
+  {
+    id: "spine-neurology",
+    title: "Spine & Neurology",
+    image: "/images/spine-neurology.jpg",
+    icon: Brain,
+    iconColor: "text-purple-600",
+    items: [
+      "Slip Disc & Lumbar Spine Decompression",
+      "Emergency Brain Trauma & Head Injury Care",
+      "Acute Stroke & Paralysis Rehabilitation",
+      "Minimally Invasive Spinal Surgery",
+      "Chronic Migraine & Nerve Disorder Care",
+    ],
+  },
+  {
+    id: "orthopadic-trauma",
+    title: "Orthopadic & Trauma Surgery",
+    image: "/images/orthopadic-trauma.jpg",
     icon: Bone,
     iconColor: "text-[#008EC7]",
     items: [
-      "Total Knee & hip surgery (TKR/THR)",
-      "Complex Fracture & Pelvic Reconstruction",
-      "Computer-Assisted Minimally Invasive Surgery",
-      "Geriatric & Pediatric Orthopadic Care",
+      "Total Knee & Hip Surgical Procedures",
+      "24x7 Polytrauma & Complex Fracture Care",
+      "Keyhole Knee & Shoulder Arthroscopy",
+      "Sports Ligament & Cartilage Repair",
       "Rapid Recovery Post-Op Mobilization",
-    ],
-  },
-  {
-    id: "arthroscopy",
-    title: "Arthroscopy & Sports Injury Center",
-    image: "/images/arthroscopy-surgery.jpg",
-    icon: Crosshair,
-    iconColor: "text-red-600",
-    items: [
-      "Keyhole Knee Arthroscopy & ACL / PCL Repair",
-      "Shoulder Arthroscopy & Rotator Cuff Repair",
-      "Meniscus Repair & Cartilage Restoration",
-      "Sports Injury Rehabilitation & Conditioning",
-      "Day Care Keyhole Minimally Invasive Surgery",
-    ],
-  },
-  {
-    id: "icu",
-    title: "Critical Care ICU & Diagnostics",
-    image: "/images/emergency-trauma-icu.jpg",
-    icon: Activity,
-    iconColor: "text-[#008EC7]",
-    items: [
-      "Multi-Parameter Mechanical Ventilator ICU",
-      "Private & General Patient Inpatient Rooms",
-      "Round-the-Clock Emergency Pathology",
-      "Immediate Bedside Emergency Resuscitation",
-      "Cashless TPA Mediclaim & Health Insurance",
-    ],
-  },
-  {
-    id: "physio",
-    title: "Physiotherapy & Rehabilitation Center",
-    image: "/images/physiotherapy-center.jpg",
-    icon: Dumbbell,
-    iconColor: "text-emerald-600",
-    items: [
-      "Senior Certified In-House Physiotherapists",
-      "Post-Op Joint Mobilization & Fast Recovery",
-      "Well-Equipped Ultrasound, TENS & Electrotherapy",
-      "Sports Injury Conditioning & Muscle Rehab",
-      "Spine, Back Pain & Gait Mobility Training",
     ],
   },
 ];
 
-
-
 export default function ServicesGrid() {
   return (
-    <section className="py-20 sm:py-24 bg-gradient-to-b from-white via-neutral-50 to-white border-y border-neutral-200 relative overflow-hidden select-none">
+    <section className="py-16 sm:py-20 bg-gradient-to-b from-white via-neutral-50 to-white relative overflow-hidden select-none">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-14 space-y-3">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-red-50 text-red-600 border border-red-200 text-xs font-black uppercase tracking-wider shadow-xs">
-            Specialties &amp; Services
-          </span>
+        {/* Section Header - Only Specialities & Services without bg or border line */}
+        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-black tracking-tight">
-            Comprehensive Orthopadic &amp; Trauma Care
+            Specialities &amp; Services
           </h2>
-          <p className="text-sm sm:text-base text-neutral-700 font-medium">
-            MP Hospital &amp; Trauma Centre – Led by Dr. Abhishek Jain and expert surgical consultants, offering specialized orthopadics, trauma resuscitation, surgical, sports surgery, and well-equipped physiotherapy in Jabalpur.
-          </p>
         </div>
 
-        {/* 5 Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 sm:gap-6">
+        {/* 8 Department Cards Grid (4 columns on lg, 2 on sm, 1 on mobile) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
           {hospitalCards.map((card) => {
             const IconComp = card.icon;
             return (
@@ -110,20 +144,20 @@ export default function ServicesGrid() {
                     alt={card.title}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 20vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
                 </div>
 
                 {/* 2. Overlapping White Card with Black 2px Border and Rounded Corners */}
-                <div className="-mt-12 sm:-mt-14 relative z-10 mx-1 sm:mx-1.5 bg-white rounded-[26px] border-[2px] border-black p-4 sm:p-5 xl:p-4 shadow-lg group-hover:shadow-2xl transition-all duration-300 flex flex-col items-center text-center flex-1 justify-between min-h-[360px] sm:min-h-[380px]">
+                <div className="-mt-12 sm:-mt-14 relative z-10 mx-1 sm:mx-1.5 bg-white rounded-[26px] border-[2px] border-black p-4 sm:p-5 shadow-lg group-hover:shadow-2xl transition-all duration-300 flex flex-col items-center text-center flex-1 justify-between min-h-[370px]">
                   {/* Bare Icon without box or background */}
                   <div className="w-12 h-12 mb-2 flex items-center justify-center">
                     <IconComp className={`w-10 h-10 ${card.iconColor} stroke-[2.2] group-hover:scale-110 transition-transform`} />
                   </div>
 
                   {/* Centered Bold Title */}
-                  <h3 className="text-sm sm:text-base font-black text-black leading-snug mb-4 text-center min-h-[44px] flex items-center justify-center">
+                  <h3 className="text-base font-black text-black leading-snug mb-3 text-center min-h-[44px] flex items-center justify-center">
                     {card.title}
                   </h3>
 
