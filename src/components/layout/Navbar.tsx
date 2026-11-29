@@ -255,18 +255,25 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
               {/* Direct 24x7 Helpline */}
               <div className="space-y-2 pb-6">
                 <a
-                  href={`tel:${siteConfig.phone1Raw || siteConfig.phone1}`}
-                  className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-neutral-900 border border-neutral-700 text-white font-bold text-sm hover:border-red-500 transition-colors"
+                  href="tel:+917648998668"
+                  className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 border border-emerald-400 text-white font-extrabold text-sm shadow-md"
                 >
-                  <Phone className="w-4 h-4 text-red-500" />
-                  <span>24x7 Line: {siteConfig.phone1}</span>
+                  <Phone className="w-4 h-4 text-white" />
+                  <span>Main Line: +91 76489-98668</span>
+                </a>
+                <a
+                  href={`tel:${siteConfig.phone1Raw || siteConfig.phone1}`}
+                  className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-neutral-900 border border-neutral-700 text-neutral-200 font-bold text-xs hover:border-red-500 transition-colors"
+                >
+                  <Phone className="w-3.5 h-3.5 text-red-500" />
+                  <span>Landline: {siteConfig.phone1}</span>
                 </a>
                 <a
                   href="tel:+917614037843"
-                  className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-neutral-900 border border-neutral-700 text-white font-bold text-sm hover:border-red-500 transition-colors"
+                  className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-neutral-900 border border-neutral-700 text-neutral-200 font-bold text-xs hover:border-red-500 transition-colors"
                 >
-                  <Phone className="w-4 h-4 text-red-500" />
-                  <span>24x7 Line: +91 7614037843</span>
+                  <Phone className="w-3.5 h-3.5 text-red-500" />
+                  <span>Alternate: +91 7614037843</span>
                 </a>
               </div>
             </div>

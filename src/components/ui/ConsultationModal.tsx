@@ -95,6 +95,30 @@ export default function ConsultationModal({
               Tap to Call Reception Desk Directly:
             </p>
 
+            {/* Primary Main Number Highlighted */}
+            <a
+              href="tel:+917648998668"
+              className="w-full flex items-center justify-between p-4 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-500 hover:to-emerald-600 text-white shadow-lg shadow-emerald-700/30 transition-all active:scale-[0.98] group border-2 border-emerald-400/60 ring-2 ring-emerald-500/30"
+            >
+              <div className="flex items-center gap-3">
+                <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center shrink-0 shadow-inner">
+                  <Phone className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <div className="flex items-center gap-1.5">
+                    <span className="text-[10px] font-black uppercase tracking-wider bg-amber-400 text-neutral-950 px-2 py-0.5 rounded-full shadow-xs">
+                      ⭐ Main Number
+                    </span>
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-100">Direct Helpline</span>
+                  </div>
+                  <div className="text-lg sm:text-xl font-black text-white tracking-wide mt-0.5">+91 76489-98668</div>
+                </div>
+              </div>
+              <span className="text-xs font-black bg-white text-emerald-800 px-3.5 py-2 rounded-full shadow-md group-hover:bg-emerald-50 uppercase tracking-wider">
+                Call Now →
+              </span>
+            </a>
+
             <a
               href="tel:07612626123"
               className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#008EC7] hover:bg-[#0077a8] text-white shadow-md transition-all active:scale-[0.98] group"
@@ -109,24 +133,6 @@ export default function ConsultationModal({
                 </div>
               </div>
               <span className="text-xs font-bold bg-white text-[#008EC7] px-3 py-1.5 rounded-full shadow-xs group-hover:bg-sky-50">
-                Call Now →
-              </span>
-            </a>
-
-            <a
-              href="tel:+917648998668"
-              className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-md transition-all active:scale-[0.98] group"
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
-                  <Phone className="w-5 h-5 text-white" />
-                </div>
-                <div>
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-100">Mobile / OPD Helpline</div>
-                  <div className="text-base sm:text-lg font-black text-white">+91 76489-98668</div>
-                </div>
-              </div>
-              <span className="text-xs font-bold bg-white text-emerald-700 px-3 py-1.5 rounded-full shadow-xs group-hover:bg-emerald-50">
                 Call Now →
               </span>
             </a>

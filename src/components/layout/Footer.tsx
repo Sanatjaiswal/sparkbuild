@@ -168,24 +168,28 @@ export default function Footer() {
             <div className="flex items-start gap-3 text-sm">
               <Phone className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />
               <div>
-                <p className="text-xs text-neutral-500 font-medium uppercase tracking-wider">24x7 Emergency Line</p>
+                <p className="text-xs text-neutral-500 font-medium uppercase tracking-wider">Hospital Helplines</p>
+                
+                {/* Highlighted Main Line */}
+                <a
+                  href="tel:+917648998668"
+                  className="inline-flex items-center gap-1.5 text-emerald-700 hover:text-emerald-800 font-black text-sm bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200 mt-1"
+                >
+                  <span className="text-[10px] uppercase font-black bg-emerald-600 text-white px-1.5 py-0.5 rounded">Main</span>
+                  <span>+91 76489-98668</span>
+                </a>
+
                 <a
                   href={`tel:${siteConfig.phone1Raw || siteConfig.phone1}`}
-                  className="block text-neutral-900 hover:text-red-600 font-extrabold text-sm"
+                  className="block text-neutral-800 hover:text-red-600 font-bold text-xs mt-1"
                 >
-                  {siteConfig.phone1}
+                  Reception: {siteConfig.phone1}
                 </a>
                 <a
                   href="tel:+917614037843"
-                  className="block text-neutral-900 hover:text-red-600 font-extrabold text-sm mt-0.5"
-                >
-                  +91 7614037843
-                </a>
-                <a
-                  href={`tel:${siteConfig.phone2Raw || siteConfig.phone2}`}
                   className="block text-neutral-700 hover:text-red-600 font-semibold text-xs mt-0.5"
                 >
-                  {siteConfig.phone2}
+                  Alternate: +91 7614037843
                 </a>
               </div>
             </div>
@@ -201,7 +205,7 @@ export default function Footer() {
                   href="https://wa.me/917648998668"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block text-neutral-900 hover:text-[#25D366] font-extrabold text-sm transition-colors"
+                  className="block text-neutral-900 hover:text-[#25D366] font-black text-sm transition-colors mt-0.5"
                 >
                   +91 76489-98668
                 </a>
