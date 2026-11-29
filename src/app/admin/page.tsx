@@ -185,7 +185,7 @@ export default function WordPressAdmin() {
     highlightNumber: "24x7",
     title: "",
     description: "",
-    bgImage: "/images/mp-hospital-building.jpg",
+    bgImage: "/images/mp-hospital-hero.jpg",
   });
 
   // Pages & Points Subtab State
@@ -2141,7 +2141,7 @@ export default function WordPressAdmin() {
                         highlightNumber: "24x7",
                         title: "",
                         description: "",
-                        bgImage: "/images/mp-hospital-building.jpg",
+                        bgImage: "/images/mp-hospital-hero.jpg",
                       });
                       setIsAddingHeroSlide(true);
                     }}
@@ -2514,7 +2514,7 @@ export default function WordPressAdmin() {
                       highlightNumber: "24x7",
                       title: "",
                       description: "",
-                      bgImage: "/images/mp-hospital-building.jpg",
+                      bgImage: "/images/mp-hospital-hero.jpg",
                     });
                     setIsAddingHeroSlide(true);
                   }}

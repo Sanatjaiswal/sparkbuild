@@ -189,7 +189,7 @@ export const heroSlides: HeroSlide[] = [
     highlightNumber: "24x7",
     title: "Emergency & Trauma Care in Jabalpur",
     description: "MP Hospital & Trauma Centre – Dedicated accidental trauma resuscitation, well-equipped surgical infrastructure, and round-the-clock emergency team.",
-    bgImage: "/images/mp-hospital-building.jpg",
+    bgImage: "/images/mp-hospital-hero.jpg",
   },
   {
     id: 2,

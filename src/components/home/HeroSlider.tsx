@@ -18,7 +18,7 @@ export default function HeroSlider() {
       title: "Emergency & Trauma Care in Jabalpur",
       description:
         "MP Hospital & Trauma Centre – Dedicated accidental trauma resuscitation, well-equipped surgical infrastructure, and round-the-clock emergency team.",
-      bgImage: "/images/mp-hospital-building.jpg",
+      bgImage: "/images/mp-hospital-hero.jpg",
     },
     {
       id: 2,
@@ -73,7 +73,7 @@ export default function HeroSlider() {
           {/* Background image */}
           <div className="relative w-full h-full bg-neutral-900">
             <Image
-              src={slide.bgImage || "/images/mp-hospital-building.jpg"}
+              src={slide.bgImage || "/images/mp-hospital-hero.jpg"}
               alt={slide.title}
               fill
               priority={idx === 0}
