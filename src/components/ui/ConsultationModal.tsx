@@ -99,7 +99,7 @@ export default function ConsultationModal({
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (formData.phone.length < 10) {
       setPhoneError("Valid 10-digit mobile number required");
@@ -109,33 +109,27 @@ export default function ConsultationModal({
     const generatedToken = "MP-OPD-" + Math.floor(100000 + Math.random() * 900000);
     setToken(generatedToken);
 
-    setTimeout(() => {
-      setLoading(false);
-      setSubmitted(true);
-      try {
-        const existing = JSON.parse(localStorage.getItem("mphospital_inquiries") || "[]");
-        existing.push({
+    try {
+      await fetch("/api/book-appointment", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
           ...formData,
           token: generatedToken,
-          id: Date.now().toString(),
-          date: new Date().toISOString(),
-          type: "Doctor Consultation",
-        });
-        localStorage.setItem("mphospital_inquiries", JSON.stringify(existing));
-      } catch (err) {
-        console.error(err);
-      }
-    }, 600);
+        }),
+      });
+    } catch (err) {
+      console.error("Booking submission error:", err);
+    } finally {
+      setLoading(false);
+      setSubmitted(true);
+    }
   };
 
   const handleReset = () => {
     setSubmitted(false);
     onClose();
   };
-
-  const whatsappMessage = encodeURIComponent(
-    `Hello MP Hospital Reception!\nI booked an OPD appointment online.\n\n*Token:* ${token}\n*Patient:* ${formData.name}\n*Phone:* ${formData.phone}\n*Doctor:* ${formData.doctor}\n*Date:* ${formData.preferredDate || "Earliest"}\n*Time:* ${formData.preferredTime}\n${formData.message ? `*Notes:* ${formData.message}` : ""}`
-  );
 
   return createPortal(
     <div className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm overflow-y-auto animate-in fade-in duration-200">
@@ -194,16 +188,14 @@ export default function ConsultationModal({
                 </div>
               </div>
 
-              {/* WhatsApp & Done Buttons */}
+              {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                 <a
-                  href={`https://wa.me/917648998668?text=${whatsappMessage}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
+                  href="tel:07612626123"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#008EC7] hover:bg-[#0077a8] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
                 >
-                  <WhatsappIcon className="w-4 h-4 fill-white text-white" />
-                  <span>Send on WhatsApp</span>
+                  <Phone className="w-3.5 h-3.5" />
+                  <span>Call Reception (0761-2626123)</span>
                 </a>
 
                 <button

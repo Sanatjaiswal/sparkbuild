@@ -235,15 +235,6 @@ export default function Footer() {
                 <p className="text-neutral-900 leading-relaxed text-xs font-semibold">
                   {siteConfig.address}
                 </p>
-                <a
-                  href="https://maps.google.com/?q=MP+Hospital+and+Trauma+Centre+Beoharbagh+Jabalpur"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-[11px] font-extrabold text-red-600 hover:text-red-700 pt-0.5"
-                >
-                  <span>Open in Google Maps</span>
-                  <span>→</span>
-                </a>
               </div>
             </div>
           </div>

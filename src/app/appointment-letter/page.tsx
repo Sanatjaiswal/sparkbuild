@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { CheckCircle2, Sparkles } from "lucide-react";
+import { CheckCircle2, Sparkles, Phone } from "lucide-react";
 import { WhatsappIcon } from "@/components/ui/SocialIcons";
 import TopBar from "@/components/layout/TopBar";
 import Navbar from "@/components/layout/Navbar";
@@ -32,28 +32,32 @@ export default function AppointmentLetterPage() {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
     const generatedToken = "MP-OPD-" + Math.floor(100000 + Math.random() * 900000);
     setToken(generatedToken);
-    setTimeout(() => {
+
+    try {
+      await fetch("/api/book-appointment", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          doctor: formData.specialty,
+          preferredDate: formData.preferredDate,
+          preferredTime: formData.preferredTime,
+          message: formData.symptoms,
+          token: generatedToken,
+        }),
+      });
+    } catch (err) {
+      console.error("Booking error:", err);
+    } finally {
       setLoading(false);
       setSubmitted(true);
-      try {
-        const existing = JSON.parse(localStorage.getItem("mphospital_inquiries") || "[]");
-        existing.push({
-          ...formData,
-          token: generatedToken,
-          id: Date.now().toString(),
-          date: new Date().toISOString(),
-          type: "OPD Appointment Request",
-        });
-        localStorage.setItem("mphospital_inquiries", JSON.stringify(existing));
-      } catch (err) {
-        console.error(err);
-      }
-    }, 700);
+    }
   };
 
   return (
@@ -189,15 +193,11 @@ export default function AppointmentLetterPage() {
                   {/* Action Buttons */}
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                     <a
-                      href={`https://wa.me/917648998668?text=${encodeURIComponent(
-                        `Hello MP Hospital Reception! I booked an OPD appointment.\nToken: ${token}\nPatient: ${formData.name}\nPhone: ${formData.phone}\nDoctor: ${formData.specialty}\nDate: ${formData.preferredDate || "Earliest"}\nTime: ${formData.preferredTime}`
-                      )}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
+                      href="tel:07612626123"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#008EC7] hover:bg-[#0077a8] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
                     >
-                      <WhatsappIcon className="w-4 h-4 fill-white text-white" />
-                      <span>Confirm on WhatsApp</span>
+                      <Phone className="w-4 h-4" />
+                      <span>Call Reception (0761-2626123)</span>
                     </a>
 
                     <button

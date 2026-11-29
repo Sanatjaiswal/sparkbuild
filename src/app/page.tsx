@@ -16,7 +16,6 @@ import CertificatesSection from "@/components/home/CertificatesSection";
 import TestimonialSlider from "@/components/home/TestimonialSlider";
 import WhyHospital from "@/components/home/WhyHospital";
 import FAQSection from "@/components/home/FAQSection";
-import NewsletterSection from "@/components/home/NewsletterSection";
 import ConsultationModal from "@/components/ui/ConsultationModal";
 import FloatingConsultation from "@/components/ui/FloatingConsultation";
 import LightboxModal from "@/components/ui/LightboxModal";
@@ -73,9 +72,6 @@ export default function HomePage() {
 
       {/* FAQs */}
       <FAQSection />
-
-      {/* Newsletter */}
-      <NewsletterSection />
 
       {/* Footer */}
       <Footer />

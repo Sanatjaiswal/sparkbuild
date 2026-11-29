@@ -25,24 +25,29 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    setTimeout(() => {
+
+    try {
+      await fetch("/api/book-appointment", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: `${formData.firstName} ${formData.lastName}`.trim(),
+          phone: formData.phone,
+          doctor: "Website Inquiry",
+          preferredDate: "As soon as possible",
+          preferredTime: "Anytime",
+          message: `${formData.email ? `Email: ${formData.email}\n` : ""}${formData.message}`,
+        }),
+      });
+    } catch (err) {
+      console.error("Contact send error:", err);
+    } finally {
       setLoading(false);
       setSubmitted(true);
-      try {
-        const existing = JSON.parse(localStorage.getItem("mphospital_messages") || "[]");
-        existing.push({
-          ...formData,
-          id: Date.now().toString(),
-          date: new Date().toISOString(),
-        });
-        localStorage.setItem("mphospital_messages", JSON.stringify(existing));
-      } catch (err) {
-        console.error(err);
-      }
-    }, 600);
+    }
   };
 
   return (
@@ -201,15 +206,6 @@ export default function ContactPage() {
                     <p className="text-xs text-neutral-900 leading-relaxed font-semibold">
                       {siteConfig.address}
                     </p>
-                    <a
-                      href="https://maps.google.com/?q=MP+Hospital+and+Trauma+Centre+Beoharbagh+Jabalpur"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-extrabold text-red-600 hover:text-red-700 pt-1"
-                    >
-                      <span>Get Live Driving Directions on Google Maps</span>
-                      <span>→</span>
-                    </a>
                   </div>
                 </div>
               </div>
@@ -239,15 +235,11 @@ export default function ContactPage() {
 
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                     <a
-                      href={`https://wa.me/917648998668?text=${encodeURIComponent(
-                        `*New Contact Message - MP Hospital*\nName: ${formData.firstName} ${formData.lastName}\nPhone: ${formData.phone}\nEmail: ${formData.email}\nMessage: ${formData.message}`
-                      )}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
+                      href="tel:07612626123"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#008EC7] hover:bg-[#0077a8] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
                     >
-                      <WhatsappIcon className="w-4 h-4 fill-white text-white" />
-                      <span>Send to Reception WhatsApp</span>
+                      <Phone className="w-4 h-4" />
+                      <span>Call Reception (0761-2626123)</span>
                     </a>
 
                     <button
