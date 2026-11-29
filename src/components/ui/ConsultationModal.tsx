@@ -1,9 +1,8 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useEffect } from "react";
 import { createPortal } from "react-dom";
-import { X, CheckCircle, Phone, User, Calendar, Stethoscope, Clock, ShieldCheck } from "lucide-react";
-import { WhatsappIcon } from "@/components/ui/SocialIcons";
+import { X, Phone, Clock, MapPin, ShieldCheck, Stethoscope, Sparkles } from "lucide-react";
 
 interface ConsultationModalProps {
   isOpen: boolean;
@@ -11,57 +10,16 @@ interface ConsultationModalProps {
   defaultService?: string;
 }
 
-const DOCTORS_LIST = [
-  "Dr. Abhishek Jain (Director & Senior Orthopedic Surgeon)",
-  "Dr. Akshay Juriani (Medicine & Chest Specialist)",
-  "Dr. Prashant Singh Kushwaha (Neurosurgery & Spine)",
-  "Dr. Mazid Ansari (General & Laparoscopic Surgery)",
-  "Dr. Deepesh Agrawal (Plastic & Reconstructive Surgery)",
-  "Dr. Swapnil Jain (Internal Medicine & Critical Care)",
-  "Dr. Sneha Methwani (Gynecology & Obstetrics)",
-  "Dr. Himanshu Jain (Critical Care ICU & Anesthesia)",
-  "Dr. Nishit Kumar (Anesthesiology & Pain Management)",
-  "Dr. Abhijeet Jain (Radiology & DMRE)",
-  "Dr. Arjit Saraf (Pathology & Lab)",
-  "Dr. Ruby Sonker (Neuro Physiotherapy)",
-  "Dr. Ravi Rathode (Orthopedic Physiotherapy)",
-  "24x7 Emergency Trauma & Casualty Admission",
-];
-
 export default function ConsultationModal({
   isOpen,
   onClose,
-  defaultService = "Dr. Abhishek Jain (Director & Senior Orthopedic Surgeon)",
+  defaultService,
 }: ConsultationModalProps) {
-  const todayStr = new Date().toISOString().split("T")[0];
-
-  const [formData, setFormData] = useState({
-    name: "",
-    phone: "",
-    doctor: defaultService,
-    preferredDate: todayStr,
-    preferredTime: "Mon-Sat Morning (11:00 AM - 4:00 PM)",
-    message: "",
-  });
-
-  const [token, setToken] = useState("");
-  const [submitted, setSubmitted] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [phoneError, setPhoneError] = useState("");
-  const [mounted, setMounted] = useState(false);
+  const [mounted, setMounted] = React.useState(false);
 
   useEffect(() => {
     setMounted(true);
   }, []);
-
-  useEffect(() => {
-    if (defaultService) {
-      setFormData((prev) => ({
-        ...prev,
-        doctor: defaultService,
-      }));
-    }
-  }, [defaultService, isOpen]);
 
   // Lock background body scroll when consultation modal is open
   useEffect(() => {
@@ -89,61 +47,19 @@ export default function ConsultationModal({
 
   if (!isOpen || !mounted) return null;
 
-  const handlePhoneChange = (val: string) => {
-    const digitsOnly = val.replace(/\D/g, "").slice(0, 10);
-    setFormData((prev) => ({ ...prev, phone: digitsOnly }));
-    if (digitsOnly.length > 0 && digitsOnly.length < 10) {
-      setPhoneError("Please enter valid 10-digit mobile number");
-    } else {
-      setPhoneError("");
-    }
-  };
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (formData.phone.length < 10) {
-      setPhoneError("Valid 10-digit mobile number required");
-      return;
-    }
-    setLoading(true);
-    const generatedToken = "MP-OPD-" + Math.floor(100000 + Math.random() * 900000);
-    setToken(generatedToken);
-
-    try {
-      await fetch("/api/book-appointment", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...formData,
-          token: generatedToken,
-        }),
-      });
-    } catch (err) {
-      console.error("Booking submission error:", err);
-    } finally {
-      setLoading(false);
-      setSubmitted(true);
-    }
-  };
-
-  const handleReset = () => {
-    setSubmitted(false);
-    onClose();
-  };
-
   return createPortal(
     <div className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm overflow-y-auto animate-in fade-in duration-200">
       <div
-        className="relative w-full max-w-lg max-h-[92vh] my-auto flex flex-col bg-white rounded-2xl shadow-2xl overflow-hidden border border-neutral-200"
+        className="relative w-full max-w-lg max-h-[92vh] my-auto flex flex-col bg-white rounded-3xl shadow-2xl overflow-hidden border border-neutral-200"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Header Banner - Sky Blue with Medical Brand */}
+        {/* Header Banner */}
         <div className="bg-[#008EC7] px-5 sm:px-6 py-4 text-white flex items-center justify-between border-b-4 border-red-600 shrink-0">
           <div>
             <span className="inline-block bg-white text-[#008EC7] text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full mb-1 shadow-xs tracking-wider">
               MP Hospital &amp; Trauma Centre
             </span>
-            <h3 className="text-base sm:text-lg font-black text-white">Book Doctor OPD Appointment</h3>
+            <h3 className="text-base sm:text-lg font-black text-white">Direct OPD Booking &amp; Helpline</h3>
           </div>
           <button
             onClick={onClose}
@@ -154,189 +70,121 @@ export default function ConsultationModal({
           </button>
         </div>
 
-        {/* Form Body with Smooth Touch Scrolling */}
-        <div className="p-5 sm:p-6 overflow-y-auto">
-          {submitted ? (
-            <div className="text-center py-4 space-y-4 animate-in fade-in duration-300">
-              <div className="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto shadow-sm">
-                <CheckCircle className="w-9 h-9 stroke-[2.5]" />
+        {/* Modal Body */}
+        <div className="p-5 sm:p-6 overflow-y-auto space-y-5 text-left">
+          {/* Notice Card */}
+          <div className="bg-sky-50/80 rounded-2xl p-4 border border-sky-200 space-y-2">
+            <div className="flex items-center gap-2 text-sky-800">
+              <Sparkles className="w-4 h-4 text-[#008EC7] shrink-0" />
+              <span className="text-xs font-black uppercase tracking-wider">Zero Waiting • Direct Booking</span>
+            </div>
+            <p className="text-xs text-neutral-800 leading-relaxed font-medium">
+              OPD slot confirmation aur official token ke liye hamare hospital reception desk par seedha call karein. Hamari team turant aapka slot confirm karegi.
+            </p>
+            {defaultService && (
+              <div className="pt-1 flex items-center gap-1.5 text-[11px] font-bold text-sky-900">
+                <Stethoscope className="w-3.5 h-3.5 text-[#008EC7]" />
+                <span>Specialty: {defaultService}</span>
               </div>
-              <div className="space-y-1">
-                <span className="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-black uppercase tracking-wider border border-emerald-200">
-                  Appointment Confirmed
-                </span>
-                <h4 className="text-xl sm:text-2xl font-black text-gray-900">Token: {token}</h4>
-                <p className="text-xs sm:text-sm text-gray-600 max-w-sm mx-auto">
-                  Thank you, <strong>{formData.name}</strong>. Our hospital reception desk will connect with you at{" "}
-                  <strong>+91 {formData.phone}</strong> to confirm your slot.
-                </p>
-              </div>
+            )}
+          </div>
 
-              {/* Summary Box */}
-              <div className="bg-neutral-50 rounded-xl p-4 border border-neutral-200 text-left space-y-2 text-xs text-neutral-800">
-                <div className="flex justify-between border-b border-neutral-200 pb-1.5">
-                  <span className="font-semibold text-neutral-500">Doctor / Department:</span>
-                  <span className="font-bold text-neutral-900 text-right truncate max-w-[200px]">{formData.doctor}</span>
+          {/* Direct Call Helplines (Primary Call-To-Action) */}
+          <div className="space-y-2.5">
+            <p className="text-[11px] font-black uppercase text-gray-500 tracking-wider">
+              Tap to Call Reception Desk Directly:
+            </p>
+
+            <a
+              href="tel:07612626123"
+              className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-[#008EC7] hover:bg-[#0077a8] text-white shadow-md transition-all active:scale-[0.98] group"
+            >
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
+                  <Phone className="w-5 h-5 text-white" />
                 </div>
-                <div className="flex justify-between border-b border-neutral-200 pb-1.5">
-                  <span className="font-semibold text-neutral-500">Date &amp; Slot:</span>
-                  <span className="font-bold text-neutral-900">{formData.preferredDate} ({formData.preferredTime})</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="font-semibold text-neutral-500">Hospital Location:</span>
-                  <span className="font-bold text-neutral-900">Beoharbagh, Jabalpur</span>
+                <div>
+                  <div className="text-[10px] font-bold uppercase tracking-wider text-sky-100">Reception Desk (Landline)</div>
+                  <div className="text-base sm:text-lg font-black text-white">0761-2626123</div>
                 </div>
               </div>
+              <span className="text-xs font-bold bg-white text-[#008EC7] px-3 py-1.5 rounded-full shadow-xs group-hover:bg-sky-50">
+                Call Now →
+              </span>
+            </a>
 
-              {/* Action Buttons */}
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
-                <a
-                  href="tel:07612626123"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#008EC7] hover:bg-[#0077a8] text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
-                >
-                  <Phone className="w-3.5 h-3.5" />
-                  <span>Call Reception (0761-2626123)</span>
-                </a>
+            <a
+              href="tel:+917648998668"
+              className="w-full flex items-center justify-between p-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-md transition-all active:scale-[0.98] group"
+            >
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
+                  <Phone className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-100">Mobile / OPD Helpline</div>
+                  <div className="text-base sm:text-lg font-black text-white">+91 76489-98668</div>
+                </div>
+              </div>
+              <span className="text-xs font-bold bg-white text-emerald-700 px-3 py-1.5 rounded-full shadow-xs group-hover:bg-emerald-50">
+                Call Now →
+              </span>
+            </a>
 
-                <button
-                  onClick={handleReset}
-                  className="w-full sm:w-auto px-6 py-2.5 bg-neutral-900 hover:bg-black text-white rounded-full font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer"
-                >
-                  Done
-                </button>
+            <a
+              href="tel:+917614037843"
+              className="w-full flex items-center justify-between p-3 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-900 border border-neutral-300 transition-all active:scale-[0.98]"
+            >
+              <div className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-neutral-600" />
+                <span className="text-xs font-bold">Alternate Desk: +91 7614037843</span>
+              </div>
+              <span className="text-[11px] font-extrabold text-[#008EC7]">Call →</span>
+            </a>
+          </div>
+
+          {/* OPD Schedule Card */}
+          <div className="bg-neutral-50 rounded-2xl p-4 border border-neutral-200 space-y-2 text-xs">
+            <div className="flex items-center gap-2 font-black text-neutral-900 text-xs uppercase tracking-wider">
+              <Clock className="w-4 h-4 text-red-600" />
+              <span>Dr. Abhishek Jain OPD Timings</span>
+            </div>
+            <div className="space-y-1.5 text-neutral-700 font-medium pt-1">
+              <div className="flex justify-between border-b border-neutral-200 pb-1">
+                <span className="text-neutral-600">Mon – Sat (Morning):</span>
+                <span className="font-bold text-neutral-900">11:00 AM – 4:00 PM</span>
+              </div>
+              <div className="flex justify-between border-b border-neutral-200 pb-1">
+                <span className="text-neutral-600">Mon – Sat (Evening):</span>
+                <span className="font-bold text-neutral-900">7:00 PM – 9:00 PM</span>
+              </div>
+              <div className="flex justify-between border-b border-neutral-200 pb-1">
+                <span className="text-neutral-600">Sunday OPD:</span>
+                <span className="font-bold text-neutral-900">11:00 AM – 2:00 PM</span>
+              </div>
+              <div className="flex justify-between pt-0.5 text-red-600 font-bold">
+                <span>Trauma &amp; Casualty:</span>
+                <span>24x7 Round-the-Clock</span>
               </div>
             </div>
-          ) : (
-            <form onSubmit={handleSubmit} className="space-y-3.5 text-left">
-              {/* Patient Name & Phone */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div>
-                  <label className="block text-[11px] font-bold text-gray-700 uppercase mb-1">
-                    Patient Name *
-                  </label>
-                  <div className="relative">
-                    <User className="w-4 h-4 text-gray-400 absolute left-3 top-2.5" />
-                    <input
-                      type="text"
-                      required
-                      placeholder="e.g. Rahul Sharma"
-                      value={formData.name}
-                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600"
-                    />
-                  </div>
-                </div>
+          </div>
 
-                <div>
-                  <label className="block text-[11px] font-bold text-gray-700 uppercase mb-1">
-                    Contact Mobile Number *
-                  </label>
-                  <div className="relative">
-                    <Phone className="w-4 h-4 text-gray-400 absolute left-3 top-2.5" />
-                    <input
-                      type="tel"
-                      required
-                      placeholder="10-digit Mobile"
-                      value={formData.phone}
-                      onChange={(e) => handlePhoneChange(e.target.value)}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600"
-                    />
-                  </div>
-                  {phoneError && <p className="text-[10px] text-red-600 font-bold mt-0.5">{phoneError}</p>}
-                </div>
-              </div>
+          {/* Hospital Address */}
+          <div className="flex items-start gap-2.5 text-xs text-neutral-600 bg-neutral-50 p-3 rounded-xl border border-neutral-200">
+            <MapPin className="w-4 h-4 text-red-600 shrink-0 mt-0.5" />
+            <div>
+              <span className="font-bold text-neutral-900">Hospital Location: </span>
+              1/1, High Court Road, Beoharbagh, Jabalpur, M.P.
+            </div>
+          </div>
 
-              {/* Doctor / Specialty Selection */}
-              <div>
-                <label className="block text-[11px] font-bold text-gray-700 uppercase mb-1">
-                  Doctor / Specialty *
-                </label>
-                <div className="relative">
-                  <Stethoscope className="w-4 h-4 text-gray-400 absolute left-3 top-2.5 pointer-events-none" />
-                  <select
-                    value={formData.doctor}
-                    onChange={(e) => setFormData({ ...formData, doctor: e.target.value })}
-                    className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600 bg-white"
-                  >
-                    {DOCTORS_LIST.map((doc, idx) => (
-                      <option key={idx} value={doc}>
-                        {doc}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-              </div>
-
-              {/* Preferred Date & Preferred Time */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div>
-                  <label className="block text-[11px] font-bold text-gray-700 uppercase mb-1">
-                    Preferred Date *
-                  </label>
-                  <div className="relative">
-                    <Calendar className="w-4 h-4 text-gray-400 absolute left-3 top-2.5 pointer-events-none" />
-                    <input
-                      type="date"
-                      required
-                      min={todayStr}
-                      value={formData.preferredDate}
-                      onChange={(e) => setFormData({ ...formData, preferredDate: e.target.value })}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600 bg-white"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label className="block text-[11px] font-bold text-gray-700 uppercase mb-1">
-                    OPD Time Slot *
-                  </label>
-                  <div className="relative">
-                    <Clock className="w-4 h-4 text-gray-400 absolute left-3 top-2.5 pointer-events-none" />
-                    <select
-                      value={formData.preferredTime}
-                      onChange={(e) => setFormData({ ...formData, preferredTime: e.target.value })}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600 bg-white"
-                    >
-                      <option value="Mon-Sat Morning (11:00 AM - 4:00 PM)">Mon-Sat Morning (11:00 AM - 4:00 PM)</option>
-                      <option value="Mon-Sat Evening (7:00 PM - 9:00 PM)">Mon-Sat Evening (7:00 PM - 9:00 PM)</option>
-                      <option value="Sunday OPD (11:00 AM - 2:00 PM)">Sunday OPD (11:00 AM - 2:00 PM)</option>
-                      <option value="24x7 Immediate Emergency">24x7 Emergency Casualty (Immediate)</option>
-                    </select>
-                  </div>
-                </div>
-              </div>
-
-              {/* Symptoms / Medical Concern */}
-              <div>
-                <label className="block text-[11px] font-bold text-gray-700 uppercase mb-1">
-                  Symptoms / Medical Concern (Optional)
-                </label>
-                <textarea
-                  rows={2}
-                  placeholder="Describe joint pain, accidental injury, fracture, or consultation requirement..."
-                  value={formData.message}
-                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className="w-full p-2.5 text-xs sm:text-sm border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600"
-                />
-              </div>
-
-              {/* Submit Button */}
-              <div className="pt-1">
-                <button
-                  type="submit"
-                  disabled={loading}
-                  className="w-full py-3 rounded-full bg-[#008EC7] hover:bg-[#0077a8] text-white font-black text-xs sm:text-sm tracking-wider shadow-md shadow-sky-600/20 transition-all active:scale-[0.98] disabled:opacity-50 cursor-pointer uppercase flex items-center justify-center gap-2"
-                >
-                  <ShieldCheck className="w-4 h-4" />
-                  <span>{loading ? "Confirming Slot..." : "Confirm Doctor Appointment"}</span>
-                </button>
-              </div>
-
-              <p className="text-[10px] text-gray-500 text-center">
-                🔒 Direct OPD confirmation by MP Hospital desk. 24x7 Emergency: 0761-2626123 / +91 7614037843.
-              </p>
-            </form>
-          )}
+          {/* Close Button */}
+          <button
+            onClick={onClose}
+            className="w-full py-3 bg-neutral-900 hover:bg-black text-white rounded-full font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer"
+          >
+            Close
+          </button>
         </div>
       </div>
     </div>,
