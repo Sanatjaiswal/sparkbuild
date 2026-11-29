@@ -141,7 +141,7 @@ export const siteConfig = {
     },
     {
       title: "Well-Equipped OT",
-      desc: "Laminar airflow and sterile HEPA filtration surgical suites ensuring ultra-clean infection control and high patient satisfaction.",
+      desc: "Well-equipped OT with sterile OT atmosphere assuring ultra-clean infection control & high patient satisfaction.",
       iconName: "Building2",
       iconColor: "text-red-600",
     },
