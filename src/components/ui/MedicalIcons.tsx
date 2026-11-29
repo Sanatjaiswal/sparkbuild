@@ -12,7 +12,7 @@ interface IconProps {
 }
 
 /**
- * 1. Precision Knee & Hip Joint Replacement
+ * 1. Precision Knee & Hip Surgical
  * Authentic Flaticon style: Femur, Tibia, precision titanium hinge & calibration crosshair
  */
 export function PrecisionJointIcon({ className = "w-10 h-10", size = 48 }: IconProps) {

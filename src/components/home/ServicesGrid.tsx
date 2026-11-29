@@ -22,15 +22,15 @@ const hospitalCards = [
   },
   {
     id: "ortho",
-    title: "Orthopedic Surgery & Joint Replacement",
+    title: "Orthopadic Surgery & Surgical",
     image: "/images/surgery-wide.jpg",
     icon: Bone,
     iconColor: "text-[#008EC7]",
     items: [
-      "Total Knee & Hip Replacement (TKR/THR)",
+      "Total Knee & hip surgery (TKR/THR)",
       "Complex Fracture & Pelvic Reconstruction",
       "Computer-Assisted Minimally Invasive Surgery",
-      "Geriatric & Pediatric Orthopedic Care",
+      "Geriatric & Pediatric Orthopadic Care",
       "Rapid Recovery Post-Op Mobilization",
     ],
   },
@@ -90,10 +90,10 @@ export default function ServicesGrid() {
             Specialties &amp; Services
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-black tracking-tight">
-            Comprehensive Orthopedic &amp; Trauma Care
+            Comprehensive Orthopadic &amp; Trauma Care
           </h2>
           <p className="text-sm sm:text-base text-neutral-700 font-medium">
-            MP Hospital &amp; Trauma Centre – Led by Dr. Abhishek Jain and expert surgical consultants, offering specialized orthopedics, trauma resuscitation, joint replacement, sports surgery, and well-equipped physiotherapy in Jabalpur.
+            MP Hospital &amp; Trauma Centre – Led by Dr. Abhishek Jain and expert surgical consultants, offering specialized orthopadics, trauma resuscitation, surgical, sports surgery, and well-equipped physiotherapy in Jabalpur.
           </p>
         </div>
 

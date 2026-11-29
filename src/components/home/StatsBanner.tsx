@@ -25,7 +25,7 @@ export default function StatsBanner() {
           iconName: "Award",
           iconColor: "text-sky-600",
           title: "Surgical Excellence",
-          desc: "Led by Dr. Abhishek Jain with extensive clinical expertise in successful orthopedic surgeries, emergency trauma rescues, and well-equipped joint replacement center.",
+          desc: "Led by team of Dr. Abhishek Jain with extensive clinical expertise in successful surgeries, emergency trauma rescues, and well-equipped surgical center.",
         },
         {
           iconName: "Building2",

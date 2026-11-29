@@ -28,8 +28,8 @@ export default function WhyHospital() {
           {
             iconName: "Stethoscope",
             iconColor: "text-[#008EC7]",
-            title: "Senior Orthopedic Specialists",
-            desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in joint replacement, sports injury & complex trauma.",
+            title: "Senior Orthopadic Specialists",
+            desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
           },
           {
             iconName: "Building2",
@@ -107,7 +107,7 @@ export default function WhyHospital() {
                 Why Choose <span className="text-red-600">MP Hospital &amp; Trauma Centre</span>
               </h2>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
-                With a trusted legacy of clinical excellence, MP Hospital &amp; Trauma Centre is Jabalpur’s leading destination for orthopedic surgeries, joint replacement, spine stabilization, and emergency trauma care under Dr. Abhishek Jain and senior specialist surgeons.
+                With a trusted legacy of clinical excellence, MP Hospital &amp; Trauma Centre is Jabalpur’s leading destination for orthopadic surgeries, surgical, spine stabilization, and emergency trauma care under Dr. Abhishek Jain and senior specialist surgeons.
               </p>
             </div>
 

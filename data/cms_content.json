@@ -3,7 +3,7 @@
     "name": "MP Hospital",
     "fullName": "MP Hospital and Trauma Centre",
     "formerName": "",
-    "tagline": "Leading Orthopedic, Joint Replacement & 24x7 Trauma Care Centre in Jabalpur",
+    "tagline": "Leading Orthopadic, Surgical & 24x7 Trauma Care Centre in Jabalpur",
     "phone1": "0761-2626123",
     "phone1Raw": "07612626123",
     "phone2": "+91 76489-98668",
@@ -45,7 +45,7 @@
       },
       {
         "title": "Surgical Excellence",
-        "desc": "Led by Dr. Abhishek Jain with extensive clinical expertise in successful orthopedic surgeries, emergency trauma rescues, and well-equipped joint replacement center.",
+        "desc": "Led by team of Dr. Abhishek Jain with extensive clinical expertise in successful surgeries, emergency trauma rescues, and well-equipped surgical center.",
         "iconName": "Award",
         "iconColor": "text-sky-600"
       },
@@ -64,8 +64,8 @@
         "iconColor": "text-red-600"
       },
       {
-        "title": "Senior Orthopedic Specialists",
-        "desc": "Experienced surgical team led by Dr. Abhishek Jain specializing in joint replacement, sports injury & complex trauma.",
+        "title": "Senior Orthopadic Specialists",
+        "desc": "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
         "iconName": "Stethoscope",
         "iconColor": "text-[#008EC7]"
       },
@@ -94,33 +94,33 @@
     {
       "id": 2,
       "highlightNumber": "Well-Equipped OT",
-      "title": "Well-Equipped Surgical & Joint Replacement Suite",
-      "description": "Well-equipped operation theatres with laminar airflow, HEPA filtration, and minimally invasive joint replacement by Dr. Abhishek Jain.",
+      "title": "Well-Equipped Surgical Suite",
+      "description": "Well-equipped operation theatres with laminar airflow, HEPA filtration, and minimally invasive surgical by Dr. Abhishek Jain.",
       "bgImage": "/images/modular-ot.jpg"
     }
   ],
   "servicesData": [
     {
-      "id": "orthopedic-trauma",
-      "title": "Orthopedic & Accidental Trauma Care",
+      "id": "orthopadic-trauma",
+      "title": "Orthopadic & Accidental Trauma Care",
       "iconName": "Activity",
       "image": "/images/modular-ot.jpg",
       "items": [
         "24x7 Emergency Polytrauma Resuscitation",
         "Complex Bone Fractures & Pelvic Reconstruction",
-        "Pediatric & Geriatric Orthopedic Surgery",
+        "Pediatric & Geriatric Orthopadic Surgery",
         "Non-Union & Deformity Correction Surgeries",
         "External Fixation & Minimally Invasive Plating"
       ]
     },
     {
       "id": "joint-replacement",
-      "title": "Joint Replacement & Arthroplasty",
+      "title": "Surgical & Arthroplasty",
       "iconName": "ShieldCheck",
-      "image": "/images/orthopedic-rehab.jpg",
+      "image": "/images/orthopadic-rehab.jpg",
       "items": [
-        "Total Knee Replacement (TKR) with Fast-Track Rehab",
-        "Total Hip Replacement (THR) - Cemented & Uncemented",
+        "Total knee surgery (TKR) with Fast-Track Rehab",
+        "Total hip surgery (THR) - Cemented & Uncemented",
         "Partial Knee & Revision Joint Surgeries",
         "Shoulder Joint Arthroplasty & Hemiarthroplasty",
         "Computer-Assisted & Minimally Invasive Techniques"
@@ -243,7 +243,7 @@
       "category": "mega",
       "type": "Healthcare",
       "status": "Completed",
-      "specs": "Ultra-clean surgical suite with laminar airflow, HEPA filtration, precision LED surgical pendants, and live orthopedic surgeries performed by Dr. Abhishek Jain.",
+      "specs": "Ultra-clean surgical suite with laminar airflow, HEPA filtration, precision LED surgical pendants, and live orthopadic surgeries performed by Dr. Abhishek Jain.",
       "highlights": [
         "Sterile Cleanroom Well-Equipped OT",
         "Zero-Infection Protocol",
@@ -326,11 +326,11 @@
     {
       "id": "dr-abhishek-jain",
       "name": "Dr. Abhishek Jain",
-      "role": "Director & Senior Orthopedic Surgeon",
-      "department": "Orthopedics & Joint Replacement",
-      "qualification": "MBBS, M.S. (Orthopaedics)",
+      "role": "Director & Senior Orthopadic Surgeon",
+      "department": "Orthopadics & Surgical",
+      "qualification": "MBBS, M.S. (Orthopadics)",
       "image": "/images/dr-abhishek-jain.jpg",
-      "bio": "Director and Head of Orthopedics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip replacement, and minimally invasive 4K arthroscopy."
+      "bio": "Director and Head of Orthopadics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy."
     },
     {
       "id": "dr-akshay-juriani",
@@ -393,7 +393,7 @@
       "department": "Anesthesiology & Pain Management",
       "qualification": "MBBS, MD (Anesthesiology)",
       "image": "/images/dr-nishit-kumar.jpg",
-      "bio": "Specializes in well-equipped operation theatre surgical anesthesia, ultrasound-guided regional nerve blocks for joint replacements, and comprehensive acute pain control."
+      "bio": "Specializes in well-equipped operation theatre surgical anesthesia, ultrasound-guided regional nerve blocks for surgeries, and comprehensive acute pain control."
     },
     {
       "id": "dr-deepesh-agrawal",
@@ -425,7 +425,7 @@
     {
       "id": "dr-ruby-sonker",
       "name": "Dr. Ruby Sonker",
-      "role": "Senior Neuro & Orthopedic Physiotherapist",
+      "role": "Senior Neuro & Orthopadic Physiotherapist",
       "department": "Physiotherapy & Rehabilitation",
       "qualification": "BPT, MPT (Neuro)",
       "image": "/images/dr-ruby-sonker.jpg",
@@ -438,7 +438,7 @@
       "department": "Physiotherapy & Rehabilitation",
       "qualification": "BPT",
       "image": "/images/dr-ravi-rathode.jpg",
-      "bio": "Expert in post-joint replacement gait training, sports injury conditioning, musculoskeletal muscle strengthening, and rapid recovery mobility protocols."
+      "bio": "Expert in post-surgical gait training, sports injury conditioning, musculoskeletal muscle strengthening, and rapid recovery mobility protocols."
     }
   ],
   "faqsData": [
@@ -451,17 +451,17 @@
       "answer": "Yes, we accept major health insurance policies, corporate TPAs, and cashless mediclaim. Our dedicated TPA helpdesk assists patients and families with quick pre-authorization, seamless document verification, and cashless discharge processing."
     },
     {
-      "question": "What types of joint replacement and orthopedic surgeries are done?",
-      "answer": "We perform Total Knee Replacement (TKR), Total Hip Replacement (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres."
+      "question": "What types of surgical and orthopadic surgeries are done?",
+      "answer": "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopadic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres."
     }
   ],
   "lastUpdated": "2026-11-18T16:30:00.000Z",
   "videoTestimonials": [],
   "marqueeItems": [
     "24x7 Emergency & Trauma Centre",
-    "Dr. Abhishek Jain (Orthopedic Specialist)",
+    "Dr. Abhishek Jain (Orthopadic Specialist)",
     "Well-Equipped Life Support Ambulance",
-    "Total Knee & Hip Replacement",
+    "Total Knee & hip surgery",
     "Arthroscopy & Sports Medicine",
     "Sterile Well-Equipped OT",
     "Trauma Critical Care ICU",

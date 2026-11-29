@@ -47,7 +47,7 @@ export default function BlogPage() {
             Bone Health, Trauma &amp; <span className="text-sky-400">Active Living</span>
           </h1>
           <p className="text-base text-white/95 font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.95)]">
-            Welcome to the MP Hospital Blog — expert guidance on knee &amp; hip replacement, accidental trauma recovery, sports injuries, and joint pain prevention from Dr. Abhishek Jain and our clinical team.
+            Welcome to the MP Hospital Blog — expert guidance on knee &amp; hip surgery, accidental trauma recovery, sports injuries, and joint pain prevention from Dr. Abhishek Jain and our clinical team.
           </p>
         </div>
       </section>
@@ -166,7 +166,7 @@ export default function BlogPage() {
               </p>
 
               <div className="bg-neutral-50 p-6 rounded-2xl border border-neutral-200 mt-6 space-y-2">
-                <h4 className="font-bold text-sm text-black">Need Orthopedic or Trauma Consultation?</h4>
+                <h4 className="font-bold text-sm text-black">Need Orthopadic or Trauma Consultation?</h4>
                 <p className="text-xs text-gray-600">
                   Consult{" "}
                   <strong className="text-black font-black">

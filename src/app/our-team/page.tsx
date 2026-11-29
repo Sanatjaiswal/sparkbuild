@@ -30,7 +30,7 @@ import { useCMS } from "@/context/CMSContext";
 
 const CATEGORIES = [
   "All Specialists",
-  "Orthopedics & Spine",
+  "Orthopadics & Spine",
   "Neurosurgery",
   "Surgery & Plastic Surgery",
   "Medicine & Pulmonology",
@@ -56,7 +56,7 @@ export default function OurTeamPage() {
       const role = (m.role || "").toLowerCase();
       const cat = activeCategory.toLowerCase();
 
-      if (cat.includes("orthopedic")) {
+      if (cat.includes("orthopadic")) {
         return dep.includes("orthoped") || role.includes("orthoped");
       }
       if (cat.includes("neuro")) {
@@ -132,7 +132,7 @@ export default function OurTeamPage() {
           </h1>
           <p className="text-sm sm:text-base text-neutral-200 font-medium leading-relaxed">
             Meet our panel of 13 senior consultants delivering expert emergency polytrauma care,
-            joint replacement, neurosurgery, critical care ICU, and multidisciplinary
+            surgical, neurosurgery, critical care ICU, and multidisciplinary
             rehabilitation at MP Hospital &amp; Trauma Centre, Jabalpur.
           </p>
         </div>
@@ -215,7 +215,7 @@ export default function OurTeamPage() {
                     </h2>
 
                     <p className="text-sm sm:text-base font-extrabold text-[#008ec7]">
-                      {founder.qualification} • Senior Joint Replacement &amp; Polytrauma Specialist
+                      {founder.qualification} • Senior Surgical &amp; Polytrauma Specialist
                     </p>
                   </div>
 
@@ -232,7 +232,7 @@ export default function OurTeamPage() {
                     <div className="p-3.5 rounded-2xl bg-neutral-50 border border-neutral-200/90 hover:border-sky-400 hover:bg-sky-50/30 transition-all flex items-start gap-3.5 group/card shadow-xs">
                       <Bone className="w-5 h-5 text-[#008EC7] stroke-[2.2] shrink-0 mt-0.5 group-hover/card:scale-110 transition-transform" />
                       <div>
-                        <h4 className="text-xs font-black text-neutral-900">Precision Joint Replacement</h4>
+                        <h4 className="text-xs font-black text-neutral-900">Precision Surgical</h4>
                         <p className="text-[11px] text-neutral-500 leading-snug mt-0.5">Total knee &amp; hip reconstruction with rapid recovery protocols.</p>
                       </div>
                     </div>
@@ -432,7 +432,7 @@ export default function OurTeamPage() {
               <div>
                 <h4 className="text-sm font-black text-neutral-900">Well-Equipped OT Complexes</h4>
                 <p className="text-xs text-neutral-500 mt-1">
-                  HEPA air-filtered laminar flow for zero-infection orthopedics.
+                  HEPA air-filtered laminar flow for zero-infection orthopadics.
                 </p>
               </div>
             </div>

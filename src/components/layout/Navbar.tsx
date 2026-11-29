@@ -249,7 +249,7 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
               <div className="p-3.5 rounded-xl bg-neutral-900/80 border border-neutral-800 text-xs">
                 <p className="text-[10px] text-neutral-400 font-semibold uppercase tracking-wider">Medical Director</p>
                 <p className="text-neutral-200 font-bold text-sm mt-0.5">Dr. Abhishek Jain</p>
-                <p className="text-[11px] text-neutral-400">MS (Orthopaedics) • Joint &amp; Trauma Specialist</p>
+                <p className="text-[11px] text-neutral-400">MS (Orthopadics) • Joint &amp; Trauma Specialist</p>
               </div>
 
               {/* Direct 24x7 Helpline */}

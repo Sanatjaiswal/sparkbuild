@@ -29,7 +29,7 @@ export default function AppointmentLetterPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent z-10" />
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/orthopedic-rehab.jpg"
+            src="/images/orthopadic-rehab.jpg"
             alt="Doctor OPD Appointment"
             fill
             priority
@@ -61,7 +61,7 @@ export default function AppointmentLetterPage() {
                   Why MP Hospital?
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-black text-neutral-900 leading-tight">
-                  Trusted Orthopedic &amp; Trauma Care
+                  Trusted Orthopadic &amp; Trauma Care
                 </h2>
                 <p className="text-sm text-gray-700 leading-relaxed font-normal">
                   Whether you are suffering from chronic knee stiffness, joint arthritis, ligament tear, or need immediate accidental fracture care, our specialist team ensures zero waiting time and precise diagnostic evaluation.
@@ -70,7 +70,7 @@ export default function AppointmentLetterPage() {
 
               <div className="space-y-3.5">
                 {[
-                  "Consultation with Dr. Abhishek Jain (MS Ortho, Joint Replacement Specialist)",
+                  "Consultation with Dr. Abhishek Jain (MS Ortho, Surgical Specialist)",
                   "State-of-the-art digital X-ray and in-house diagnostic pathology",
                   "Sterile well-equipped operation theatres with HEPA filtration",
                   "24x7 emergency trauma ICU & round-the-clock ALS ambulance availability",

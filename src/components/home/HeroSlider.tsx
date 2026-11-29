@@ -23,9 +23,9 @@ export default function HeroSlider() {
     {
       id: 2,
       highlightNumber: "Well-Equipped OT",
-      title: "Well-Equipped Surgical & Joint Replacement Suite",
+      title: "Well-Equipped Surgical Suite",
       description:
-        "Well-equipped operation theatres with laminar airflow, HEPA filtration, and minimally invasive joint replacement by Dr. Abhishek Jain.",
+        "Well-equipped operation theatres with laminar airflow, HEPA filtration, and minimally invasive surgical by Dr. Abhishek Jain.",
       bgImage: "/images/modular-ot.jpg",
     },
   ];

@@ -40,7 +40,7 @@ export default function FloatingConsultation({
   }, []);
 
   const whatsappMessage = encodeURIComponent(
-    "Hello MP Hospital team! I need orthopedic consultation / emergency medical assistance with Dr. Abhishek Jain."
+    "Hello MP Hospital team! I need orthopadic consultation / emergency medical assistance with Dr. Abhishek Jain."
   );
   const whatsappUrl = `https://wa.me/917648998668?text=${whatsappMessage}`;
 

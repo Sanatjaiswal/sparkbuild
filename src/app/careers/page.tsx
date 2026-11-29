@@ -78,7 +78,7 @@ export default function CareersPage() {
             Heal With Compassion – <span className="text-sky-400">Grow With Us</span>
           </h1>
           <p className="text-base text-white/95 font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.95)]">
-            Join MP Hospital &amp; Trauma Centre in Jabalpur. Shape the future of trauma care, nursing excellence, and orthopedic surgical support.
+            Join MP Hospital &amp; Trauma Centre in Jabalpur. Shape the future of trauma care, nursing excellence, and orthopadic surgical support.
           </p>
         </div>
       </section>
