@@ -12,7 +12,7 @@ import ConsultationModal from "@/components/ui/ConsultationModal";
 
 export default function ServicesPage() {
   const [consultationOpen, setConsultationOpen] = useState(false);
-  const [selectedService, setSelectedService] = useState<string>("Orthopadic Consultation");
+  const [selectedService, setSelectedService] = useState<string>("Orthopedic Consultation");
 
   const detailedServices = [
     {
@@ -21,11 +21,11 @@ export default function ServicesPage() {
       iconColor: "text-red-600",
       tag: "Trauma Resuscitation",
       image: "/images/emergency-ambulance.jpg",
-      desc: "Instant medical response for accidental polytrauma, fracture stabilization, crush injuries, and life-threatening emergencies. Featuring round-the-clock emergency casualty, standby orthopadic surgeons, ventilator ICU, and Well-Equipped Life Support (ALS) ambulances.",
+      desc: "Instant medical response for accidental polytrauma, fracture stabilization, crush injuries, and life-threatening emergencies. Featuring round-the-clock emergency casualty, standby orthopedic surgeons, ventilator ICU, and Well-Equipped Life Support (ALS) ambulances.",
       benefits: [
         "Immediate Triage & Critical Care Resuscitation",
-        "Round-the-clock Orthopadic & Trauma Surgeons",
-        "Fully Equipped ALS Ambulance Fleet across Jabalpur",
+        "Round-the-clock Orthopedic & Trauma Surgeons",
+        "Dedicated 24x7 Advanced Life Support (ALS) Ambulance",
         "Direct Linkage to Emergency OT & Digital Radiography",
       ],
     },
@@ -34,7 +34,7 @@ export default function ServicesPage() {
       icon: Bone,
       iconColor: "text-sky-600",
       tag: "Arthroplasty & Reconstruction",
-      image: "/images/orthopadic-rehab.jpg",
+      image: "/images/orthopedic-rehab.jpg",
       desc: "Well-equipped total knee surgery (TKR), total hip surgery (THR), and partial joint resurfacing performed by Dr. Abhishek Jain. Designed for rapid pain relief, precision implant alignment, and fast postoperative mobility.",
       benefits: [
         "Minimally Invasive Total Knee & hip surgery",
@@ -135,7 +135,7 @@ export default function ServicesPage() {
             Our Medical <span className="text-red-400">Specialties</span>
           </h1>
           <p className="text-base text-white/95 font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.95)]">
-            MP Hospital &amp; Trauma Centre offers specialized orthopadic surgery, accidental trauma care, and intensive life support in Jabalpur.
+            MP Hospital &amp; Trauma Centre offers specialized orthopedic surgery, accidental trauma care, and intensive life support in Jabalpur.
           </p>
         </div>
       </section>

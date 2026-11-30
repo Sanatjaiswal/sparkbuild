@@ -105,7 +105,7 @@ export default function ContactPage() {
                     OPD
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-neutral-900">Orthopadic &amp; Trauma OPD Timings (Dr. Abhishek Jain)</h4>
+                    <h4 className="text-sm font-bold text-neutral-900">Orthopedic &amp; Trauma OPD Timings (Dr. Abhishek Jain)</h4>
                     <p className="text-xs text-neutral-800 font-medium">Mon – Sat: 11:00 AM – 4:00 PM &amp; 7:00 PM – 9:00 PM</p>
                     <p className="text-xs text-neutral-800 font-medium mt-0.5">Sunday: 11:00 AM – 2:00 PM</p>
                     <p className="text-[11px] text-red-600 font-bold mt-0.5">Emergency Trauma &amp; Casualty: 24x7 Available</p>

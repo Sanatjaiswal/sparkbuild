@@ -30,7 +30,7 @@ import { useCMS } from "@/context/CMSContext";
 
 const CATEGORIES = [
   "All Specialists",
-  "Orthopadics & Spine",
+  "Orthopedics & Spine",
   "Neurosurgery",
   "Surgery & Plastic Surgery",
   "Medicine & Pulmonology",
@@ -56,7 +56,7 @@ export default function OurTeamPage() {
       const role = (m.role || "").toLowerCase();
       const cat = activeCategory.toLowerCase();
 
-      if (cat.includes("orthopadic")) {
+      if (cat.includes("orthopedic")) {
         return dep.includes("orthoped") || role.includes("orthoped");
       }
       if (cat.includes("neuro")) {
@@ -432,7 +432,7 @@ export default function OurTeamPage() {
               <div>
                 <h4 className="text-sm font-black text-neutral-900">Well-Equipped OT Complexes</h4>
                 <p className="text-xs text-neutral-500 mt-1">
-                  HEPA air-filtered laminar flow for zero-infection orthopadics.
+                  HEPA air-filtered laminar flow for zero-infection orthopedics.
                 </p>
               </div>
             </div>

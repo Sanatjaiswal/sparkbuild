@@ -29,7 +29,7 @@ export default function AppointmentLetterPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent z-10" />
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/orthopadic-rehab.jpg"
+            src="/images/orthopedic-rehab.jpg"
             alt="Doctor OPD Appointment"
             fill
             priority
@@ -61,7 +61,7 @@ export default function AppointmentLetterPage() {
                   Why MP Hospital?
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-black text-neutral-900 leading-tight">
-                  Trusted Orthopadic &amp; Trauma Care
+                  Trusted Orthopedic &amp; Trauma Care
                 </h2>
                 <p className="text-sm text-gray-700 leading-relaxed font-normal">
                   Whether you are suffering from chronic knee stiffness, joint arthritis, ligament tear, or need immediate accidental fracture care, our specialist team ensures zero waiting time and precise diagnostic evaluation.

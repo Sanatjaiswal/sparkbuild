@@ -19,34 +19,23 @@ export default function StatsBanner() {
           iconName: "HeartPulse",
           iconColor: "text-red-600",
           title: "24x7 Trauma & Emergency",
-          desc: "Immediate casualty reception, dedicated Trauma ICU, emergency triage, and round-the-clock ALS ambulance in Jabalpur.",
+          desc: "Immediate casualty triage, dedicated trauma ICU, and round-the-clock ALS ambulance availability in Jabalpur.",
         },
         {
           iconName: "Award",
           iconColor: "text-sky-600",
-          title: "Surgical Excellence",
-          desc: "Led by team of Dr. Abhishek Jain with extensive clinical expertise in successful surgeries, emergency trauma rescues, and well-equipped surgical center.",
+          title: "Direct Senior Doctor Care",
+          desc: "Personalized treatment and surgeries led directly by Dr. Abhishek Jain with transparent guidance and senior consultant access.",
         },
         {
           iconName: "Building2",
           iconColor: "text-red-600",
-          title: "Well-Equipped OT",
-          desc: "Well-equipped OT with sterile OT atmosphere assuring ultra-clean infection control & high patient satisfaction.",
+          title: "Two Modular OTs & ICU",
+          desc: "Cleanroom sterile operation theatres (OT 1 & OT 2) with C-arm fluoroscopy and dedicated critical care trauma ICU.",
         },
       ];
 
-  const bannerItems = rawItems.map((item) => ({
-    ...item,
-    title: item.title
-      ?.replace(/Advanced Modular OT/gi, "Well-Equipped OT")
-      ?.replace(/Well-Equipped Modular OT/gi, "Well-Equipped OT")
-      ?.replace(/Modular OT/gi, "Well-Equipped OT")
-      ?.replace(/Modular/gi, "Well-Equipped")
-      ?.replace(/Advanced/gi, "Well-Equipped") || item.title,
-    desc: item.desc
-      ?.replace(/modular/gi, "well-equipped")
-      ?.replace(/advanced/gi, "well-equipped") || item.desc,
-  }));
+  const bannerItems = rawItems;
 
   return (
     <section className="bg-white text-neutral-900 py-10 border-y border-neutral-200 shadow-xs">

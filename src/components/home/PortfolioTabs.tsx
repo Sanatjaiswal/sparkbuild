@@ -19,7 +19,7 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
     { id: "all", label: "All Facilities" },
     { id: "rooms", label: "Patient Rooms (General, Semi, Private)" },
     { id: "emergency", label: "Casualty, ICU & OT" },
-    { id: "facade", label: "Diagnostics & Fleet" },
+    { id: "facade", label: "Diagnostics & 24x7 Ambulance" },
   ];
 
   const filteredProjects =
@@ -48,7 +48,7 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
             Hospital Infrastructure
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight">
-            Explore Our World-Class Medical Facilities
+            Explore Our Modern Medical Facilities
           </h2>
           <p className="text-sm sm:text-base text-neutral-600 font-normal">
             Equipped with laminar airflow well-equipped OTs, intensive care trauma ICU, digital diagnostics, and compassionate patient care units.

@@ -24,7 +24,7 @@ export default function FAQSection() {
             Frequently Asked Questions
           </h2>
           <p className="text-sm sm:text-base text-gray-600 font-normal">
-            Everything you need to know about our orthopadic services, 24x7 trauma care, hospital facilities, and cashless mediclaim.
+            Everything you need to know about our orthopedic services, 24x7 trauma care, hospital facilities, and cashless mediclaim.
           </p>
         </div>
 

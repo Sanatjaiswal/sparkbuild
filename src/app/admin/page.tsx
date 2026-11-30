@@ -228,7 +228,7 @@ export default function WordPressAdmin() {
     id: `${Date.now()}`,
     slug: "",
     title: "",
-    category: "Orthopadics & Health",
+    category: "Orthopedics & Health",
     date: new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }),
     author: "Dr. Abhishek Jain",
     image: "/images/modular-ot.jpg",
@@ -241,7 +241,7 @@ export default function WordPressAdmin() {
   const [newDoctor, setNewDoctor] = useState<TeamMember>({
     name: "",
     role: "Consultant Specialist",
-    specialty: "Orthopadics & Surgical",
+    specialty: "Orthopedics & Surgical",
     qualifications: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
     experience: "8+ Years",
     image: "/images/dr-abhishek-jain.jpg",
@@ -433,7 +433,7 @@ export default function WordPressAdmin() {
       iconColor: "text-red-600",
     },
     {
-      title: "Senior Orthopadic Specialists",
+      title: "Senior Orthopedic Specialists",
       desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
       iconName: "Stethoscope",
       iconColor: "text-[#008EC7]",
@@ -1478,13 +1478,13 @@ export default function WordPressAdmin() {
                         <div>
                           <span className="text-gray-400 font-medium block mb-0.5">Doctor / Specialist:</span>
                           <span className="font-bold text-gray-800">
-                            {item.doctor || "General Orthopadic Consultation"}
+                            {item.doctor || "General Orthopedic Consultation"}
                           </span>
                         </div>
                         <div>
                           <span className="text-gray-400 font-medium block mb-0.5">Specialty / Department:</span>
                           <span className="font-semibold text-gray-700">
-                            {item.specialty || "Orthopadics & Joint Care"}
+                            {item.specialty || "Orthopedics & Joint Care"}
                           </span>
                         </div>
                         <div>
@@ -2622,7 +2622,7 @@ export default function WordPressAdmin() {
                       >
                         <option value="mega">Well-Equipped OT &amp; Surgical</option>
                         <option value="domestic">Emergency &amp; Trauma ICU</option>
-                        <option value="facade">Diagnostics &amp; Fleet</option>
+                        <option value="facade">Diagnostics &amp; 24x7 Ambulance</option>
                         <option value="interior">Patient Rooms &amp; Rehab</option>
                       </select>
                     </div>
@@ -2866,7 +2866,7 @@ export default function WordPressAdmin() {
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <div>
                   <h1 className="text-2xl font-bold text-[#1d2327]">Doctors &amp; Clinical Team Manager</h1>
-                  <p className="text-xs text-gray-500">Edit Medical Director info, orthopadic surgeons, photos, specialties, and clinical qualifications.</p>
+                  <p className="text-xs text-gray-500">Edit Medical Director info, orthopedic surgeons, photos, specialties, and clinical qualifications.</p>
                 </div>
                 <div className="flex items-center gap-2">
                   <button
@@ -2918,7 +2918,7 @@ export default function WordPressAdmin() {
                       <label className="block text-xs font-bold text-gray-700 uppercase mb-1">Role / Designation</label>
                       <input
                         type="text"
-                        placeholder="e.g. Senior Consultant Orthopadic Surgeon"
+                        placeholder="e.g. Senior Consultant Orthopedic Surgeon"
                         value={newDoctor.role}
                         onChange={(e) => setNewDoctor({ ...newDoctor, role: e.target.value })}
                         className="w-full p-2 text-sm border rounded"
@@ -3162,7 +3162,7 @@ export default function WordPressAdmin() {
                         <label className="block text-xs font-bold text-gray-700 uppercase mb-1">Category</label>
                         <input
                           type="text"
-                          placeholder="Orthopadics, Joint Care, Trauma Surgery..."
+                          placeholder="Orthopedics, Joint Care, Trauma Surgery..."
                           value={newPost.category}
                           onChange={(e) => setNewPost({ ...newPost, category: e.target.value })}
                           className="w-full p-2 text-xs border rounded"

@@ -42,11 +42,11 @@ export default function AboutSection() {
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-black leading-tight tracking-tight">
-              Premier Orthopadic, Trauma &amp; Surgical Centre in Jabalpur
+              Premier Orthopedic, Trauma &amp; Surgical Centre in Jabalpur
             </h2>
 
             <p className="text-base text-gray-600 leading-relaxed font-normal">
-              MP Hospital and Trauma Centre is dedicated to delivering clinical excellence in orthopadics, accidental trauma resuscitation, surgical, and sports medicine under the leadership of Dr. Abhishek Jain and our senior surgical team. With well-equipped laminar airflow operation theatres, a dedicated 24x7 Trauma ICU, and rapid rehabilitation protocols, we restore patient mobility and save lives every day.
+              MP Hospital and Trauma Centre is dedicated to delivering clinical excellence in orthopedics, accidental trauma resuscitation, surgical, and sports medicine under the leadership of Dr. Abhishek Jain and our senior surgical team. With well-equipped laminar airflow operation theatres, a dedicated 24x7 Trauma ICU, and rapid rehabilitation protocols, we restore patient mobility and save lives every day.
             </p>
 
             {/* Clinical Leadership Card */}
@@ -58,11 +58,11 @@ export default function AboutSection() {
                 <div className="flex flex-wrap items-center gap-2">
                   <h4 className="text-sm font-bold text-neutral-900">Dr. Abhishek Jain</h4>
                   <span className="text-[10px] font-bold text-neutral-500 uppercase tracking-wide">
-                    Director &amp; Senior Orthopadic Surgeon
+                    Director &amp; Senior Orthopedic Surgeon
                   </span>
                 </div>
                 <p className="text-xs text-neutral-600">
-                  MS (Orthopadics) • Knee &amp; Hip Surgical, Arthroscopy &amp; Trauma Specialist
+                  MS (Orthopedics) • Knee &amp; Hip Surgical, Arthroscopy &amp; Trauma Specialist
                 </p>
               </div>
             </div>
@@ -74,7 +74,7 @@ export default function AboutSection() {
                   <Bone className="w-6 h-6 stroke-[2.2]" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-black text-black">Joint &amp; Orthopadics</h4>
+                  <h4 className="text-sm font-black text-black">Joint &amp; Orthopedics</h4>
                   <p className="text-xs font-medium text-gray-600">Precision Surgeries</p>
                 </div>
               </div>

@@ -91,7 +91,7 @@ export const siteConfig = {
   name: "MP Hospital",
   fullName: "MP Hospital and Trauma Centre",
   formerName: "",
-  tagline: "Leading Orthopadic, Surgical & 24x7 Trauma Care Centre in Jabalpur",
+  tagline: "Leading Orthopedic, Surgical & 24x7 Trauma Care Centre in Jabalpur",
   phone1: "0761-2626123",
   phone1Raw: "07612626123",
   phone2: "+91 76489-98668",
@@ -129,45 +129,45 @@ export const siteConfig = {
   statsBanner: [
     {
       title: "24x7 Trauma & Emergency",
-      desc: "Immediate casualty reception, dedicated Trauma ICU, emergency triage, and round-the-clock ALS ambulance in Jabalpur.",
+      desc: "Immediate casualty triage, dedicated trauma ICU, and round-the-clock ALS ambulance availability in Jabalpur.",
       iconName: "HeartPulse",
       iconColor: "text-red-600",
     },
     {
-      title: "Surgical Excellence",
-      desc: "Led by team of Dr. Abhishek Jain with extensive clinical expertise in successful surgeries, emergency trauma rescues, and well-equipped surgical center.",
+      title: "Direct Senior Doctor Care",
+      desc: "Personalized treatment and surgeries led directly by Dr. Abhishek Jain with transparent guidance and senior consultant access.",
       iconName: "Award",
       iconColor: "text-sky-600",
     },
     {
-      title: "Well-Equipped OT",
-      desc: "Well-equipped OT with sterile OT atmosphere assuring ultra-clean infection control & high patient satisfaction.",
+      title: "Two Modular OTs & ICU",
+      desc: "Cleanroom sterile operation theatres (OT 1 & OT 2) with C-arm fluoroscopy and dedicated critical care trauma ICU.",
       iconName: "Building2",
       iconColor: "text-red-600",
     },
   ],
   whyHospitalPoints: [
     {
-      title: "24x7 Trauma Emergency",
-      desc: "Immediate casualty reception, trauma surgeons, and round-the-clock ALS ambulance availability in Jabalpur.",
+      title: "Immediate 24x7 Trauma Care",
+      desc: "Immediate casualty reception with zero waiting delays, on-duty trauma surgeons, and round-the-clock ALS ambulance in Jabalpur.",
       iconName: "Ambulance",
       iconColor: "text-red-600",
     },
     {
-      title: "Senior Orthopadic Specialists",
-      desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
+      title: "Direct Senior Doctor Attention",
+      desc: "Direct consultation and surgeries led by Dr. Abhishek Jain (MS Ortho, FIJR) and senior specialists without resident delays.",
       iconName: "Stethoscope",
       iconColor: "text-[#008EC7]",
     },
     {
-      title: "Well-Equipped Laminar Flow OT",
-      desc: "Cleanroom well-equipped surgical theatres with HEPA filtration for ultra-sterile, infection-free surgeries.",
+      title: "Two Modular Laminar Flow OTs",
+      desc: "Two ultra-clean surgical suites (OT 1 & OT 2) equipped with C-arm digital fluoroscopy and HEPA filtration for sterile recoveries.",
       iconName: "Building2",
       iconColor: "text-red-600",
     },
     {
-      title: "Cashless Mediclaim & TPA",
-      desc: "Hassle-free insurance pre-authorization desk supporting major mediclaim policies and corporate TPA coverage.",
+      title: "Affordable Care & Cashless TPA",
+      desc: "Transparent pricing with hassle-free cashless mediclaim pre-authorization across major insurance companies and corporate TPAs.",
       iconName: "ShieldCheck",
       iconColor: "text-[#008EC7]",
     },
@@ -209,14 +209,14 @@ export const heroSlides: HeroSlide[] = [
 
 export const servicesData: ServiceItem[] = [
   {
-    id: "orthopadic-trauma",
-    title: "Orthopadic & Accidental Trauma Care",
+    id: "orthopedic-trauma",
+    title: "Orthopedic & Accidental Trauma Care",
     iconName: "Activity",
     image: "/images/modular-ot.jpg",
     items: [
       "24x7 Emergency Polytrauma Resuscitation",
       "Complex Bone Fractures & Pelvic Reconstruction",
-      "Pediatric & Geriatric Orthopadic Surgery",
+      "Pediatric & Geriatric Orthopedic Surgery",
       "Non-Union & Deformity Correction Surgeries",
       "External Fixation & Minimally Invasive Plating",
     ],
@@ -225,7 +225,7 @@ export const servicesData: ServiceItem[] = [
     id: "joint-replacement",
     title: "Surgical & Arthroplasty",
     iconName: "ShieldCheck",
-    image: "/images/orthopadic-rehab.jpg",
+    image: "/images/orthopedic-rehab.jpg",
     items: [
       "Total knee surgery (TKR) with Fast-Track Rehab",
       "Total hip surgery (THR) - Cemented & Uncemented",
@@ -256,7 +256,7 @@ export const servicesData: ServiceItem[] = [
       "Fully-Equipped 24/7 Trauma Emergency Department",
       "Well-Equipped ICU with Multi-Parameter Monitors & Ventilators",
       "Cardiac Life Support (ACLS) Protocol",
-      "Dedicated High-Tech ALS Ambulance Fleet",
+      "Dedicated 24x7 Advanced Life Support (ALS) Ambulance",
       "In-House Emergency Pathology & Digital X-Ray",
     ],
   },
@@ -289,7 +289,7 @@ export const workProcess = [
   {
     step: "03",
     title: "Well-Equipped Surgical Care",
-    description: "Surgical execution inside well-equipped laminar airflow operation theatres, minimizing infection risk and ensuring international surgical standards.",
+    description: "Surgical execution inside well-equipped laminar airflow operation theatres, minimizing infection risk and ensuring strict sterile surgical standards.",
   },
   {
     step: "04",
@@ -400,8 +400,8 @@ export const projectsData: ProjectItem[] = [
     image: "/images/arthroscopy-surgery.jpg",
   },
   {
-    id: "als-ambulance-network",
-    title: "24x7 Well-Equipped Life Support (ALS) Ambulance",
+    id: "als-ambulance-service",
+    title: "24x7 Dedicated Life Support (ALS) Ambulance",
     category: "facade",
     type: "Healthcare",
     status: "Completed",
@@ -427,11 +427,11 @@ export const teamMembers: TeamMember[] = [
   {
     id: "dr-abhishek-jain",
     name: "Dr. Abhishek Jain",
-    role: "Director & Senior Orthopadic Surgeon",
-    department: "Orthopadics",
+    role: "Director & Senior Orthopedic Surgeon",
+    department: "Orthopedics",
     qualification: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
     image: "/images/dr-abhishek-jain.jpg",
-    bio: "Director and Head of Orthopadics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy.",
+    bio: "Director and Head of Orthopedics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy.",
   },
   {
     id: "dr-akshay-juriani",
@@ -526,7 +526,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: "dr-ruby-sonker",
     name: "Dr. Ruby Sonker",
-    role: "Senior Neuro & Orthopadic Physiotherapist",
+    role: "Senior Neuro & Orthopedic Physiotherapist",
     department: "Physiotherapy",
     qualification: "BPT, MPT (Neuro)",
     image: "/images/dr-ruby-sonker.jpg",
@@ -546,7 +546,7 @@ export const teamMembers: TeamMember[] = [
 export const awardsData: AwardItem[] = [
   {
     year: "2024",
-    title: "Best Trauma & Orthopadic Care Excellence",
+    title: "Best Trauma & Orthopedic Care Excellence",
     description: "Awarded for exceptional 24x7 emergency response, zero-delay trauma surgeries, and high surgical success rate in Jabalpur.",
   },
   {
@@ -557,7 +557,7 @@ export const awardsData: AwardItem[] = [
   {
     year: "2022",
     title: "Infection Control & Patient Safety Milestone",
-    description: "Honored for maintaining world-class sterile standards across well-equipped operation theatres and critical care units.",
+    description: "Honored for maintaining highest sterile infection-control standards across well-equipped operation theatres and critical care units.",
   },
   {
     year: "2021",
@@ -600,15 +600,15 @@ export const faqsData: FAQItem[] = [
   },
   {
     question: "What makes MP Hospital a leading trauma center in Jabalpur?",
-    answer: "MP Hospital and Trauma Centre combines high-tech laminar flow well-equipped operation theatres, a dedicated 24x7 Trauma ICU, modern digital radiology, and an experienced multidisciplinary team under Dr. Abhishek Jain, ensuring round-the-clock emergency care and rapid orthopadic recovery.",
+    answer: "MP Hospital and Trauma Centre combines high-tech laminar flow well-equipped operation theatres, a dedicated 24x7 Trauma ICU, modern digital radiology, and an experienced multidisciplinary team under Dr. Abhishek Jain, ensuring round-the-clock emergency care and rapid orthopedic recovery.",
   },
   {
     question: "Do you accept Cashless Mediclaim and Health Insurance?",
     answer: "Yes, we accept major health insurance policies, corporate TPAs, and cashless mediclaim. Our dedicated TPA helpdesk assists patients and families with quick pre-authorization, seamless document verification, and cashless discharge processing.",
   },
   {
-    question: "What types of surgical and orthopadic surgeries are done?",
-    answer: "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopadic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres.",
+    question: "What types of surgical and orthopedic surgeries are done?",
+    answer: "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres.",
   },
 ];
 
@@ -617,10 +617,10 @@ export const blogPosts: BlogPost[] = [
     id: "1",
     slug: "signs-you-need-knee-replacement",
     title: "5 Warning Signs You May Need knee surgery Surgery",
-    category: "Orthopadics",
+    category: "Orthopedics",
     date: "March 15, 2026",
     author: "Dr. Abhishek Jain",
-    image: "/images/orthopadic-rehab.jpg",
+    image: "/images/orthopedic-rehab.jpg",
     excerpt: "Persistent knee pain, stiffness while climbing stairs, and reduced walking distance: when to consider modern knee arthroplasty.",
     content: "Knee osteoarthritis affects millions. When conservative treatments like medicines, intra-articular injections, and physiotherapy no longer provide relief and daily mobility becomes painful, total knee surgery (TKR) can completely restore your active, pain-free life. With modern rapid recovery protocols at MP Hospital, patients often begin walking within 24 to 48 hours post-surgery.",
   },
@@ -655,7 +655,7 @@ export const blogPosts: BlogPost[] = [
     author: "Dr. Abhishek Jain",
     image: "/images/diagnostic-center.jpg",
     excerpt: "Calcium, Vitamin D3, low-impact exercise, and early bone density screening to prevent osteoporosis and joint degeneration.",
-    content: "As we age, bone mineral density naturally decreases. Maintaining adequate calcium and vitamin D levels, engaging in weight-bearing exercises, avoiding sedentary postures, and seeking early orthopadic evaluation at the first signs of persistent joint ache will keep you agile and active for life.",
+    content: "As we age, bone mineral density naturally decreases. Maintaining adequate calcium and vitamin D levels, engaging in weight-bearing exercises, avoiding sedentary postures, and seeking early orthopedic evaluation at the first signs of persistent joint ache will keep you agile and active for life.",
   },
 ];
 
@@ -683,16 +683,16 @@ export const careerJobs: CareerJob[] = [
     title: "Operation Theatre (OT) Technician",
     location: "MP Hospital, Jabalpur",
     type: "Full-Time",
-    description: "Manage well-equipped operation theatre preparation, sterile instrument sets for orthopadic & surgical surgeries, autoclave sterilization, and assist surgeons intra-operatively.",
+    description: "Manage well-equipped operation theatre preparation, sterile instrument sets for orthopedic & surgical surgeries, autoclave sterilization, and assist surgeons intra-operatively.",
     responsibilities: [
-      "Prepare laminar airflow well-equipped OT suites for elective and emergency orthopadic surgeries.",
-      "Sterilize and manage orthopadic implant trays, power drills, and arthroscopy sets.",
+      "Prepare laminar airflow well-equipped OT suites for elective and emergency orthopedic surgeries.",
+      "Sterilize and manage orthopedic implant trays, power drills, and arthroscopy sets.",
       "Operate and maintain C-Arm X-ray machine, electrocautery, and suction units.",
       "Ensure adherence to universal surgical asepsis protocols.",
     ],
     requirements: [
       "Diploma or Degree in Operation Theatre Technology (OTT).",
-      "2+ years experience in orthopadic and trauma OT setup.",
+      "2+ years experience in orthopedic and trauma OT setup.",
       "Thorough knowledge of sterile techniques, surgical instrumentation, and bio-medical safety.",
     ],
   },
@@ -718,7 +718,7 @@ export const careerJobs: CareerJob[] = [
 
 export const defaultMarqueeItems: string[] = [
   "24x7 Emergency & Trauma Centre",
-  "Dr. Abhishek Jain (Orthopadic Specialist)",
+  "Dr. Abhishek Jain (Orthopedic Specialist)",
   "Well-Equipped Life Support Ambulance",
   "Total Knee & hip surgery",
   "Arthroscopy & Sports Medicine",

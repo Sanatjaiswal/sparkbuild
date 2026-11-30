@@ -4,14 +4,14 @@ import { CMSProvider } from "@/context/CMSContext";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mphospital.in"),
-  title: "MP Hospital & Trauma Centre Jabalpur | 24x7 Emergency & Orthopadics",
+  title: "MP Hospital & Trauma Centre Jabalpur | 24x7 Emergency & Orthopedics",
   description:
     "MP Hospital & Trauma Centre in Beoharbagh, Jabalpur led by Dr. Abhishek Jain. Leading center for Total Knee/hip surgery, Accidental Polytrauma, Sports Injury Arthroscopy, Spine Care, Well-Equipped OT, and 24x7 ICU.",
   keywords: [
     "MP Hospital",
     "MP Hospital and Trauma Center",
     "Dr Abhishek Jain",
-    "Orthopadic Surgeon Jabalpur",
+    "Orthopedic Surgeon Jabalpur",
     "Trauma Hospital Jabalpur",
     "Surgical Jabalpur",
     "knee surgery",

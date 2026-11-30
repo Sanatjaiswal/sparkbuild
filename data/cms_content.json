@@ -3,7 +3,7 @@
     "name": "MP Hospital",
     "fullName": "MP Hospital and Trauma Centre",
     "formerName": "",
-    "tagline": "Leading Orthopadic, Surgical & 24x7 Trauma Care Centre in Jabalpur",
+    "tagline": "Leading Orthopedic, Surgical & 24x7 Trauma Care Centre in Jabalpur",
     "phone1": "0761-2626123",
     "phone1Raw": "07612626123",
     "phone2": "+91 76489-98668",
@@ -39,45 +39,45 @@
     "statsBanner": [
       {
         "title": "24x7 Trauma & Emergency",
-        "desc": "Immediate casualty reception, dedicated Trauma ICU, emergency triage, and round-the-clock ALS ambulance in Jabalpur.",
+        "desc": "Immediate casualty triage, dedicated trauma ICU, and round-the-clock ALS ambulance availability in Jabalpur.",
         "iconName": "HeartPulse",
         "iconColor": "text-red-600"
       },
       {
-        "title": "Surgical Excellence",
-        "desc": "Led by team of Dr. Abhishek Jain with extensive clinical expertise in successful surgeries, emergency trauma rescues, and well-equipped surgical center.",
+        "title": "Direct Senior Doctor Care",
+        "desc": "Personalized treatment and surgeries led directly by Dr. Abhishek Jain with transparent guidance and senior consultant access.",
         "iconName": "Award",
         "iconColor": "text-sky-600"
       },
       {
-        "title": "Well-Equipped OT",
-        "desc": "Well-equipped OT with sterile OT atmosphere assuring ultra-clean infection control & high patient satisfaction.",
+        "title": "Two Modular OTs & ICU",
+        "desc": "Cleanroom sterile operation theatres (OT 1 & OT 2) with C-arm fluoroscopy and dedicated critical care trauma ICU.",
         "iconName": "Building2",
         "iconColor": "text-red-600"
       }
     ],
     "whyHospitalPoints": [
       {
-        "title": "24x7 Trauma Emergency",
-        "desc": "Immediate casualty reception, trauma surgeons, and round-the-clock ALS ambulance availability in Jabalpur.",
+        "title": "Immediate 24x7 Trauma Care",
+        "desc": "Immediate casualty reception with zero waiting delays, on-duty trauma surgeons, and round-the-clock ALS ambulance in Jabalpur.",
         "iconName": "Ambulance",
         "iconColor": "text-red-600"
       },
       {
-        "title": "Senior Orthopadic Specialists",
-        "desc": "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
+        "title": "Direct Senior Doctor Attention",
+        "desc": "Direct consultation and surgeries led by Dr. Abhishek Jain (MS Ortho, FIJR) and senior specialists without resident delays.",
         "iconName": "Stethoscope",
         "iconColor": "text-[#008EC7]"
       },
       {
-        "title": "Well-Equipped Laminar Flow OT",
-        "desc": "Cleanroom well-equipped surgical theatres with HEPA filtration for ultra-sterile, infection-free surgeries.",
+        "title": "Two Modular Laminar Flow OTs",
+        "desc": "Two ultra-clean surgical suites (OT 1 & OT 2) equipped with C-arm digital fluoroscopy and HEPA filtration for sterile recoveries.",
         "iconName": "Building2",
         "iconColor": "text-red-600"
       },
       {
-        "title": "Cashless Mediclaim & TPA",
-        "desc": "Hassle-free insurance pre-authorization desk supporting major mediclaim policies and corporate TPA coverage.",
+        "title": "Affordable Care & Cashless TPA",
+        "desc": "Transparent pricing with hassle-free cashless mediclaim pre-authorization across major insurance companies and corporate TPAs.",
         "iconName": "ShieldCheck",
         "iconColor": "text-[#008EC7]"
       }
@@ -108,14 +108,14 @@
   ],
   "servicesData": [
     {
-      "id": "orthopadic-trauma",
-      "title": "Orthopadic & Accidental Trauma Care",
+      "id": "orthopedic-trauma",
+      "title": "Orthopedic & Accidental Trauma Care",
       "iconName": "Activity",
       "image": "/images/modular-ot.jpg",
       "items": [
         "24x7 Emergency Polytrauma Resuscitation",
         "Complex Bone Fractures & Pelvic Reconstruction",
-        "Pediatric & Geriatric Orthopadic Surgery",
+        "Pediatric & Geriatric Orthopedic Surgery",
         "Non-Union & Deformity Correction Surgeries",
         "External Fixation & Minimally Invasive Plating"
       ]
@@ -124,7 +124,7 @@
       "id": "joint-replacement",
       "title": "Surgical & Arthroplasty",
       "iconName": "ShieldCheck",
-      "image": "/images/orthopadic-rehab.jpg",
+      "image": "/images/orthopedic-rehab.jpg",
       "items": [
         "Total knee surgery (TKR) with Fast-Track Rehab",
         "Total hip surgery (THR) - Cemented & Uncemented",
@@ -155,7 +155,7 @@
         "Fully-Equipped 24/7 Trauma Emergency Department",
         "Well-Equipped ICU with Multi-Parameter Monitors & Ventilators",
         "Cardiac Life Support (ACLS) Protocol",
-        "Dedicated High-Tech ALS Ambulance Fleet",
+        "Dedicated 24x7 Advanced Life Support (ALS) Ambulance",
         "In-House Emergency Pathology & Digital X-Ray"
       ]
     },
@@ -315,8 +315,8 @@
       "image": "/images/arthroscopy-surgery.jpg"
     },
     {
-      "id": "als-ambulance-network",
-      "title": "24x7 Well-Equipped Life Support (ALS) Ambulance",
+      "id": "als-ambulance-service",
+      "title": "24x7 Dedicated Life Support (ALS) Ambulance",
       "category": "facade",
       "type": "Healthcare",
       "status": "Completed",
@@ -347,11 +347,11 @@
     {
       "id": "dr-abhishek-jain",
       "name": "Dr. Abhishek Jain",
-      "role": "Director & Senior Orthopadic Surgeon",
-      "department": "Orthopadics & Surgical",
+      "role": "Director & Senior Orthopedic Surgeon",
+      "department": "Orthopedics & Surgical",
       "qualification": "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
       "image": "/images/dr-abhishek-jain.jpg",
-      "bio": "Director and Head of Orthopadics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy."
+      "bio": "Director and Head of Orthopedics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy."
     },
     {
       "id": "dr-akshay-juriani",
@@ -446,7 +446,7 @@
     {
       "id": "dr-ruby-sonker",
       "name": "Dr. Ruby Sonker",
-      "role": "Senior Neuro & Orthopadic Physiotherapist",
+      "role": "Senior Neuro & Orthopedic Physiotherapist",
       "department": "Physiotherapy & Rehabilitation",
       "qualification": "BPT, MPT (Neuro)",
       "image": "/images/dr-ruby-sonker.jpg",
@@ -472,15 +472,15 @@
       "answer": "Yes, we accept major health insurance policies, corporate TPAs, and cashless mediclaim. Our dedicated TPA helpdesk assists patients and families with quick pre-authorization, seamless document verification, and cashless discharge processing."
     },
     {
-      "question": "What types of surgical and orthopadic surgeries are done?",
-      "answer": "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopadic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres."
+      "question": "What types of surgical and orthopedic surgeries are done?",
+      "answer": "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres."
     }
   ],
-  "lastUpdated": "2026-12-01T00:00:00.000Z",
+  "lastUpdated": "2026-12-01T00:30:00.000Z",
   "videoTestimonials": [],
   "marqueeItems": [
     "24x7 Emergency & Trauma Centre",
-    "Dr. Abhishek Jain (Orthopadic Specialist)",
+    "Dr. Abhishek Jain (Orthopedic Specialist)",
     "Well-Equipped Life Support Ambulance",
     "Total Knee & hip surgery",
     "Arthroscopy & Sports Medicine",

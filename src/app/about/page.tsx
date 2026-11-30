@@ -38,7 +38,7 @@ export default function AboutPage() {
             Healing With Purpose, <span className="text-red-400">Backed by Trust</span>
           </h1>
           <p className="text-base text-white/95 font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.95)]">
-            MP Hospital &amp; Trauma Centre – Transforming Orthopadic, Trauma &amp; Critical Care in Jabalpur.
+            MP Hospital &amp; Trauma Centre – Transforming Orthopedic, Trauma &amp; Critical Care in Jabalpur.
           </p>
         </div>
       </section>
@@ -52,13 +52,13 @@ export default function AboutPage() {
                 Premier Healthcare Institution
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-neutral-900 leading-tight">
-                Orthopadic Excellence &amp; 24x7 Trauma Resuscitation
+                Orthopedic Excellence &amp; 24x7 Trauma Resuscitation
               </h2>
               <p className="text-base text-gray-700 leading-relaxed font-normal">
                 Established with a legacy of surgical excellence, MP Hospital and Trauma Centre has been a beacon of surgical hope and trauma recovery across Jabalpur and the greater Mahakoshal region.
               </p>
               <p className="text-base text-gray-700 leading-relaxed font-normal">
-                Under the clinical leadership of Dr. Abhishek Jain (Senior Orthopadic Surgeon &amp; Sports Injury Specialist), MP Hospital provides comprehensive services in complex accidental polytrauma, minimally invasive total knee and hip surgerys, 4K arthroscopic reconstructions, spine surgery, and intensive critical care.
+                Under the clinical leadership of Dr. Abhishek Jain (Senior Orthopedic Surgeon &amp; Sports Injury Specialist), MP Hospital provides comprehensive services in complex accidental polytrauma, minimally invasive total knee and hip surgerys, 4K arthroscopic reconstructions, spine surgery, and intensive critical care.
               </p>
 
               <div className="pt-2">
@@ -107,7 +107,7 @@ export default function AboutPage() {
               <span className="text-4xl sm:text-5xl font-black text-white tracking-tight">Excellence</span>
               <h3 className="text-lg font-black text-white">Surgical Mastery</h3>
               <p className="text-xs text-sky-50 max-w-xs mx-auto leading-relaxed">
-                Comprehensive orthopadic, joint reconstruction, and accidental trauma operations completed with infection-free outcomes.
+                Comprehensive orthopedic, joint reconstruction, and accidental trauma operations completed with infection-free outcomes.
               </p>
             </div>
 
@@ -151,7 +151,7 @@ export default function AboutPage() {
                 <Eye className="w-8 h-8 text-sky-600 stroke-[2.2] group-hover:scale-110 transition-transform" />
                 <h3 className="text-xl font-bold text-neutral-900">Our Vision</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  To be Central India’s premier centre of excellence in orthopadics, joint reconstruction, and emergency trauma resuscitation, setting global benchmarks in patient safety.
+                  To be Central India’s premier centre of excellence in orthopedics, joint reconstruction, and emergency trauma resuscitation, setting global benchmarks in patient safety.
                 </p>
               </div>
             </div>
@@ -205,7 +205,7 @@ export default function AboutPage() {
 
               <div className="space-y-3 pt-2">
                 {[
-                  "Senior Orthopadic Surgeon & Trauma Specialist on site",
+                  "Senior Orthopedic Surgeon & Trauma Specialist on site",
                   "Sterile well-equipped operation theatres with laminar airflow & HEPA filtration",
                   "24x7 Emergency Casualty & Well-Equipped Life Support (ALS) Ambulance",
                   "Full cashless insurance, corporate mediclaim, and TPA pre-authorization support",

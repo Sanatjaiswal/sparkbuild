@@ -105,9 +105,9 @@ const hospitalCards = [
     ],
   },
   {
-    id: "orthopadic-trauma",
-    title: "Orthopadic & Trauma Surgery",
-    image: "/images/orthopadic-trauma.jpg",
+    id: "orthopedic-trauma",
+    title: "Orthopedic & Trauma Surgery",
+    image: "/images/orthopedic-trauma.jpg",
     icon: Bone,
     iconColor: "text-[#008EC7]",
     items: [

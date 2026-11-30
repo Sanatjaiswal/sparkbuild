@@ -22,40 +22,30 @@ export default function WhyHospital() {
           {
             iconName: "Ambulance",
             iconColor: "text-red-600",
-            title: "24x7 Trauma Emergency",
-            desc: "Immediate casualty reception, trauma surgeons, and round-the-clock ALS ambulance availability in Jabalpur.",
+            title: "Immediate 24x7 Trauma Care",
+            desc: "Immediate casualty reception with zero waiting delays, on-duty trauma surgeons, and round-the-clock ALS ambulance in Jabalpur.",
           },
           {
             iconName: "Stethoscope",
             iconColor: "text-[#008EC7]",
-            title: "Senior Orthopadic Specialists",
-            desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
+            title: "Direct Senior Doctor Attention",
+            desc: "Direct consultation and surgeries led by Dr. Abhishek Jain (MS Ortho, FIJR) and senior specialists without resident delays.",
           },
           {
             iconName: "Building2",
             iconColor: "text-red-600",
-            title: "Well-Equipped Laminar Flow OT",
-            desc: "Cleanroom well-equipped surgical theatres with HEPA filtration for ultra-sterile, infection-free surgeries.",
+            title: "Two Modular Laminar Flow OTs",
+            desc: "Two ultra-clean surgical suites (OT 1 & OT 2) equipped with C-arm digital fluoroscopy and HEPA filtration for sterile recoveries.",
           },
           {
             iconName: "ShieldCheck",
             iconColor: "text-[#008EC7]",
-            title: "Cashless Mediclaim & TPA",
-            desc: "Hassle-free insurance pre-authorization desk supporting major mediclaim policies and corporate TPA coverage.",
+            title: "Affordable Care & Cashless TPA",
+            desc: "Transparent pricing with hassle-free cashless mediclaim pre-authorization across major insurance companies and corporate TPAs.",
           },
         ];
 
-  const points = rawPoints.map((p) => ({
-    ...p,
-    title: p.title
-      ?.replace(/Modular OT/gi, "Well-Equipped OT")
-      ?.replace(/Modular/gi, "Well-Equipped")
-      ?.replace(/Advanced/gi, "Well-Equipped") || p.title,
-    desc: p.desc
-      ?.replace(/cleanroom modular/gi, "cleanroom well-equipped")
-      ?.replace(/modular/gi, "well-equipped")
-      ?.replace(/advanced/gi, "well-equipped") || p.desc,
-  }));
+  const points = rawPoints;
 
   return (
     <section className="py-24 bg-white text-neutral-900 border-t border-neutral-200 relative overflow-hidden select-none">
@@ -107,7 +97,7 @@ export default function WhyHospital() {
                 Why Choose <span className="text-red-600">MP Hospital &amp; Trauma Centre</span>
               </h2>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
-                With a trusted legacy of clinical excellence, MP Hospital &amp; Trauma Centre is Jabalpur’s leading destination for orthopadic surgeries, surgical, spine stabilization, and emergency trauma care under Dr. Abhishek Jain and senior specialist surgeons.
+                With a trusted legacy of clinical excellence, MP Hospital &amp; Trauma Centre is Jabalpur’s leading destination for orthopedic surgeries, surgical, spine stabilization, and emergency trauma care under Dr. Abhishek Jain and senior specialist surgeons.
               </p>
             </div>
 

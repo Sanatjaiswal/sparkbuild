@@ -23,7 +23,7 @@ export default function ProjectsPage() {
     { id: "all", label: "All Facilities" },
     { id: "rooms", label: "Patient Rooms (General, Semi, Private)" },
     { id: "emergency", label: "Casualty, ICU & OT" },
-    { id: "facade", label: "Diagnostics & Fleet" },
+    { id: "facade", label: "Diagnostics & 24x7 Ambulance" },
   ];
 
   const statuses = [
