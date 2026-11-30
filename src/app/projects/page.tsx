@@ -39,7 +39,7 @@ export default function ProjectsPage() {
     } else if (activeCategory === "rooms") {
       matchCat = ["general-inpatient-ward", "semi-private-ward", "private-deluxe-room"].includes(item.id);
     } else if (activeCategory === "emergency" || activeCategory === "domestic") {
-      matchCat = ["emergency-casualty", "emergency-trauma-icu-suite", "modular-operation-theatre", "arthroscopy-minimally-invasive"].includes(item.id) || item.category === "domestic" || item.category === "mega";
+      matchCat = ["emergency-casualty", "emergency-trauma-icu-suite", "modular-operation-theatre", "modular-operation-theatre-2", "arthroscopy-minimally-invasive"].includes(item.id) || item.category === "domestic" || item.category === "mega";
     } else if (activeCategory === "interior") {
       matchCat = item.category === "interior" || ["general-inpatient-ward", "semi-private-ward", "private-deluxe-room"].includes(item.id);
     } else {
@@ -167,7 +167,12 @@ export default function ProjectsPage() {
                     )}
                     {project.id === "modular-operation-theatre" && (
                       <span className="px-2.5 py-1 rounded-full bg-indigo-600 text-white text-[10px] font-black uppercase tracking-wider shadow-md">
-                        Well-Equipped OT
+                        Operation Theatre 1
+                      </span>
+                    )}
+                    {project.id === "modular-operation-theatre-2" && (
+                      <span className="px-2.5 py-1 rounded-full bg-blue-600 text-white text-[10px] font-black uppercase tracking-wider shadow-md">
+                        Operation Theatre 2
                       </span>
                     )}
                     {project.id === "physiotherapy-rehab-center" && (

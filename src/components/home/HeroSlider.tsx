@@ -22,10 +22,10 @@ export default function HeroSlider() {
     },
     {
       id: 2,
-      highlightNumber: "Well-Equipped OT",
-      title: "Well-Equipped Surgical Suite",
+      highlightNumber: "Modular OTs",
+      title: "Advanced Operation Theatres (OT 1 & OT 2)",
       description:
-        "Well-equipped operation theatres with laminar airflow, HEPA filtration, and minimally invasive surgical by Dr. Abhishek Jain.",
+        "Modern modular operation theatres with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
       bgImage: "/images/modular-ot.jpg",
     },
   ];

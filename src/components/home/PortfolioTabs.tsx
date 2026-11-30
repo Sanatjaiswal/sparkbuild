@@ -31,7 +31,7 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
         )
         : activeTab === "emergency" || activeTab === "domestic"
           ? projectsData.filter((p) =>
-            ["emergency-casualty", "emergency-trauma-icu-suite", "modular-operation-theatre", "arthroscopy-minimally-invasive"].includes(p.id)
+            ["emergency-casualty", "emergency-trauma-icu-suite", "modular-operation-theatre", "modular-operation-theatre-2", "arthroscopy-minimally-invasive"].includes(p.id)
           )
           : activeTab === "interior"
             ? projectsData.filter((p) =>
@@ -119,7 +119,12 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
                   )}
                   {project.id === "modular-operation-theatre" && (
                     <span className="px-3 py-1 rounded-full bg-indigo-600 text-white text-[10.5px] font-black uppercase tracking-wider shadow-md">
-                      Well-Equipped OT
+                      Operation Theatre 1
+                    </span>
+                  )}
+                  {project.id === "modular-operation-theatre-2" && (
+                    <span className="px-3 py-1 rounded-full bg-blue-600 text-white text-[10.5px] font-black uppercase tracking-wider shadow-md">
+                      Operation Theatre 2
                     </span>
                   )}
                   {project.id === "physiotherapy-rehab-center" && (
