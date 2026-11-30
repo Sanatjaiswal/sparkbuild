@@ -412,7 +412,7 @@ export const teamMembers: TeamMember[] = [
     name: "Dr. Abhishek Jain",
     role: "Director & Senior Orthopadic Surgeon",
     department: "Orthopadics",
-    qualification: "MBBS, M.S.",
+    qualification: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
     image: "/images/dr-abhishek-jain.jpg",
     bio: "Director and Head of Orthopadics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy.",
   },

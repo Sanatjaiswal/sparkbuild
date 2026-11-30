@@ -375,7 +375,7 @@ export default function OurTeamPage() {
                         <div>
                           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-neutral-100 text-neutral-800 border border-neutral-200/90 text-xs font-bold leading-tight">
                             <Award className="w-3.5 h-3.5 text-red-600 shrink-0" />
-                            <span className="line-clamp-1">{member.qualification}</span>
+                            <span className="line-clamp-2">{member.qualification}</span>
                           </span>
                         </div>
                       )}

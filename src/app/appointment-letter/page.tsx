@@ -70,7 +70,7 @@ export default function AppointmentLetterPage() {
 
               <div className="space-y-3.5">
                 {[
-                  "Consultation with Dr. Abhishek Jain (MS Ortho, Surgical Specialist)",
+                  "Consultation with Dr. Abhishek Jain (MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics))",
                   "State-of-the-art digital X-ray and in-house diagnostic pathology",
                   "Sterile well-equipped operation theatres with HEPA filtration",
                   "24x7 emergency trauma ICU & round-the-clock ALS ambulance availability",
