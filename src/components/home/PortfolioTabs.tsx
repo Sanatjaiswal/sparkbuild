@@ -26,18 +26,18 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
     activeTab === "all"
       ? projectsData
       : activeTab === "rooms"
-      ? projectsData.filter((p) =>
+        ? projectsData.filter((p) =>
           ["general-inpatient-ward", "semi-private-ward", "private-deluxe-room"].includes(p.id)
         )
-      : activeTab === "emergency" || activeTab === "domestic"
-      ? projectsData.filter((p) =>
-          ["emergency-casualty", "emergency-trauma-icu-suite", "modular-operation-theatre", "arthroscopy-minimally-invasive"].includes(p.id)
-        )
-      : activeTab === "interior"
-      ? projectsData.filter((p) =>
-          ["general-inpatient-ward", "semi-private-ward", "private-deluxe-room", "physiotherapy-rehab-center"].includes(p.id)
-        )
-      : projectsData.filter((p) => p.category === activeTab);
+        : activeTab === "emergency" || activeTab === "domestic"
+          ? projectsData.filter((p) =>
+            ["emergency-casualty", "emergency-trauma-icu-suite", "modular-operation-theatre", "arthroscopy-minimally-invasive"].includes(p.id)
+          )
+          : activeTab === "interior"
+            ? projectsData.filter((p) =>
+              ["general-inpatient-ward", "semi-private-ward", "private-deluxe-room", "physiotherapy-rehab-center"].includes(p.id)
+            )
+            : projectsData.filter((p) => p.category === activeTab);
 
   return (
     <section className="py-20 sm:py-24 bg-neutral-50 border-t border-neutral-200 text-neutral-900">
@@ -61,11 +61,10 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold tracking-wide uppercase transition-all duration-200 cursor-pointer ${
-                activeTab === tab.id
-                  ? "bg-[#008EC7] text-white shadow-md shadow-[#008EC7]/20"
-                  : "bg-white text-neutral-700 border border-neutral-300 hover:border-[#008EC7] hover:text-[#008EC7] shadow-xs"
-              }`}
+              className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold tracking-wide uppercase transition-all duration-200 cursor-pointer ${activeTab === tab.id
+                ? "bg-[#008EC7] text-white shadow-md shadow-[#008EC7]/20"
+                : "bg-white text-neutral-700 border border-neutral-300 hover:border-[#008EC7] hover:text-[#008EC7] shadow-xs"
+                }`}
             >
               {tab.label}
             </button>

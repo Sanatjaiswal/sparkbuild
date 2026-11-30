@@ -73,20 +73,26 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-6 relative">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 aspect-[4/3] bg-neutral-100">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 aspect-[16/9] w-full bg-neutral-100">
                 <Image
                   src="/images/mp-hospital-building.jpg"
                   alt="MP Hospital and Trauma Centre Building"
                   fill
                   className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
-              <div className="absolute -bottom-6 -left-6 bg-white p-4 sm:p-5 rounded-2xl shadow-xl border-2 border-red-200 hidden sm:flex items-center gap-4 group">
-                <Phone className="w-7 h-7 text-red-600 stroke-[2.2] shrink-0 group-hover:scale-110 transition-transform" />
-                <div>
-                  <h4 className="text-base font-bold text-neutral-900">24x7 Emergency Care</h4>
-                  <p className="text-xs text-gray-500">Beoharbagh, Jabalpur</p>
+              <div className="mt-3.5 bg-white p-3.5 sm:p-4 rounded-2xl shadow-lg border border-neutral-200 flex items-center justify-between gap-4">
+                <div className="flex items-center gap-3">
+                  <Phone className="w-6 h-6 text-red-600 stroke-[2.2] shrink-0" />
+                  <div>
+                    <h4 className="text-sm font-bold text-neutral-900">24x7 Emergency Care</h4>
+                    <p className="text-xs text-neutral-500 font-medium">Beoharbagh, Jabalpur (M.P.)</p>
+                  </div>
                 </div>
+                <span className="text-xs font-black text-red-600 bg-red-50 border border-red-200 px-3 py-1 rounded-full">
+                  24x7 Trauma Resuscitation
+                </span>
               </div>
             </div>
           </div>

@@ -11,36 +11,27 @@ export default function AboutSection() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Left Column: Visual Collage with Certificates */}
+          {/* Left Column: Hospital Building Infrastructure Photo */}
           <div className="lg:col-span-6 relative">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-neutral-100 border border-neutral-200 aspect-[4/3]">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-neutral-100 border border-neutral-200 aspect-[16/9] w-full">
               <Image
                 src="/images/about-hospital-building.jpg"
                 alt="MP Hospital and Trauma Centre Building"
                 fill
                 className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
 
-            {/* Overlapping secondary image: Live surgery in progress */}
-            <div className="absolute -bottom-8 -right-4 sm:-right-8 w-44 sm:w-60 h-36 sm:h-48 rounded-xl overflow-hidden shadow-2xl border-4 border-white bg-neutral-900 hidden sm:block">
-              <Image
-                src="/images/surgery-wide.jpg"
-                alt="Live Orthopadic Surgery at MP Hospital"
-                fill
-                className="object-cover"
-              />
-            </div>
-
-            {/* Floating ISO Certificate Badge */}
-            <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md p-3.5 rounded-xl shadow-xl border border-neutral-200 flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-black text-xl shadow">
-                +
-              </div>
-              <div>
-                <p className="text-[11px] font-bold text-gray-500 uppercase">NABH / ISO Standards</p>
-                <p className="text-xs font-semibold text-neutral-800">24x7 Emergency Trauma</p>
-              </div>
+            {/* Clean Info Strip below image (no obstruction) */}
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2.5 p-3.5 bg-neutral-50 rounded-xl border border-neutral-200 text-xs font-semibold text-neutral-800 shadow-xs">
+              <span className="flex items-center gap-1.5 text-red-600 font-black">
+                <span className="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse" />
+                24x7 Emergency &amp; Trauma Centre
+              </span>
+              <span className="text-neutral-600 font-bold">
+                Beoharbagh, Jabalpur (M.P.)
+              </span>
             </div>
           </div>
 
