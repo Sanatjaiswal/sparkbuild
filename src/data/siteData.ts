@@ -455,11 +455,11 @@ export const teamMembers: TeamMember[] = [
   {
     id: "dr-abhijeet-jain",
     name: "Dr. Abhijeet Jain",
-    role: "Consultant Radiologist",
-    department: "Radiology",
+    role: "Senior Consultant Radiologist",
+    department: "Radiology & Imaging",
     qualification: "MBBS, DMRE",
     image: "/images/dr-abhijeet-jain.jpg",
-    bio: "Specializes in high-resolution emergency digital radiography, trauma ultrasonography, Doppler studies, and tele-radiology for rapid diagnostic decisions.",
+    bio: "Senior Radiologist with extensive expertise in digital radiography, trauma ultrasonography, Doppler imaging, and emergency radiological diagnostics.",
   },
   {
     id: "dr-himanshu-jain",
