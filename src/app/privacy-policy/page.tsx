@@ -60,19 +60,33 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-xl font-bold text-black mb-2">4. Patient Confidentiality &amp; Data Security</h2>
             <p>
-              We adhere strictly to medical ethics and patient confidentiality standards. We implement industry-standard electronic, physical, and procedural safeguards to secure patient records and personal details against unauthorized access.
+              We adhere strictly to medical ethics, patient confidentiality, and the Digital Personal Data Protection (DPDP) Act. We implement electronic, physical, and procedural safeguards to secure patient records, diagnostic data, and personal details against unauthorized access.
             </p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-black mb-2">5. Sharing of Information</h2>
+            <h2 className="text-xl font-bold text-black mb-2">5. Patient Photography &amp; Privacy Protocol</h2>
             <p>
-              We do <strong>not</strong> sell, rent, or trade your personal health data. Information is shared only with authorized attending doctors, hospital care coordinators, approved insurance/TPA desks (with your consent), or as legally mandated by government health authorities.
+              In accordance with National Medical Commission (NMC) ethical regulations, no identifiable patient photographs, surgical videos, or private medical records are published on our digital platforms without explicit written informed consent. Incidental non-staff persons visible in facility photographs are systematically de-identified via privacy blurring.
             </p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-black mb-2">6. Contact Us</h2>
+            <h2 className="text-xl font-bold text-black mb-2">6. Sharing of Information</h2>
+            <p>
+              We do <strong>not</strong> sell, rent, or trade your personal health data. Information is shared strictly with attending clinical specialists, nursing coordinators, approved cashless insurance / TPA desks (under patient consent), or statutory government health and legal authorities where mandated by law.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-bold text-black mb-2">7. Medical Records Retention &amp; Access</h2>
+            <p>
+              Patient medical records and inpatient case files are securely maintained in accordance with NMC clinical governance guidelines. Certified copies of discharge summaries and diagnostic reports are accessible to the patient or authorized attendant upon formal written application as per statutory timelines.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-bold text-black mb-2">8. Contact Us</h2>
             <p>
               For questions regarding this policy or to request data removal, please reach out directly:
             </p>

@@ -40,28 +40,42 @@ export default function TermsConditionPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-black mb-2">3. Emergency Medical Disclaimer</h2>
+            <h2 className="text-xl font-bold text-black mb-2">3. Emergency Medical Disclaimer &amp; Doctor-Patient Relationship</h2>
             <p>
-              Information on this website is provided for educational and appointment coordination purposes only and does not substitute for emergency medical care. For life-threatening emergencies, accidental trauma, or acute injury, please visit our 24x7 Trauma Casualty in Beoharbagh, Jabalpur directly or call 0761-2626123.
+              Information on this website is provided solely for general educational awareness and appointment coordination. It does not establish a formal doctor-patient relationship, nor does it substitute for physical clinical evaluation. For life-threatening emergencies, accidental polytrauma, or acute injury, please report directly to our 24x7 Trauma Casualty at 1/1, High Court Road, Beoharbagh, Jabalpur or call our direct helpline 0761-2626123 / +91 76489-98668.
             </p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-black mb-2">4. Intellectual Property</h2>
+            <h2 className="text-xl font-bold text-black mb-2">4. No Guarantee of Clinical or Surgical Outcomes</h2>
             <p>
-              All photographs, medical write-ups, brand marks, logos, and digital assets published on mphospital.in are the exclusive property of MP Hospital &amp; Trauma Centre. Unauthorized reproduction or commercial use is strictly prohibited.
+              Under National Medical Commission (NMC) regulations and established medicolegal principles, medical practice is inherently individualized. Clinical and surgical outcomes vary depending upon the patient's biological response, age, bone density, pre-existing co-morbidities (such as diabetes, hypertension, cardiac ailments), severity of injury, and post-operative physiotherapy compliance. MP Hospital &amp; Trauma Centre and its consulting doctors do not guarantee 100% cure, zero-risk, or uniform outcomes for any procedure.
             </p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-black mb-2">5. Insurance &amp; Cashless TPA Policy</h2>
+            <h2 className="text-xl font-bold text-black mb-2">5. Mandatory Informed Consent Protocol</h2>
             <p>
-              Hospital admission, diagnostic estimates, and cashless mediclaim pre-authorizations are subject to individual insurer / TPA approval, policy terms, and clinical documentation submitted at the time of admission.
+              All surgical procedures, invasive interventions, blood transfusions, and regional/general anesthesia require formal written informed consent signed by the patient (if legally competent) or primary adult attendant/guardian in accordance with Supreme Court guidelines prior to surgery, detailing the diagnosis, procedural nature, potential risks, common complications, and alternative treatments.
             </p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-black mb-2">5. Contact and Inquiries</h2>
+            <h2 className="text-xl font-bold text-black mb-2">6. Insurance &amp; Cashless TPA Policy</h2>
+            <p>
+              Hospital admission, treatment estimates, and cashless mediclaim pre-authorizations are subject to individual insurer / TPA approval, policy exclusions, deductibles, and clinical documentation submitted during admission. Final financial liability for non-payable insurance items rests with the patient / primary attendant.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-bold text-black mb-2">7. Intellectual Property &amp; Patient Privacy</h2>
+            <p>
+              All clinical write-ups, photographs, logos, and digital assets published on mphospital.in are the intellectual property of MP Hospital &amp; Trauma Centre. In accordance with the Digital Personal Data Protection (DPDP) Act and medical ethics, all patient photography adheres strictly to informed consent and privacy protocols.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-bold text-black mb-2">8. Contact and Legal Correspondence</h2>
             <p>For questions or formal correspondence:</p>
             <p className="font-semibold text-black">
               Email: {siteConfig.email} <br />

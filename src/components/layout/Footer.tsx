@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, ArrowUp, Compass, HeartHandshake, PhoneCall } from "lucide-react";
+import { Phone, Mail, MapPin, ArrowUp, Compass, HeartHandshake, PhoneCall, ShieldAlert } from "lucide-react";
 import { FacebookIcon, InstagramIcon, WhatsappIcon } from "@/components/ui/SocialIcons";
 import { useCMS } from "@/context/CMSContext";
 
@@ -242,6 +242,19 @@ export default function Footer() {
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Statutory Medicolegal Disclaimer */}
+      <div className="bg-neutral-100 border-t border-neutral-300 py-3 px-4 sm:px-6 lg:px-8 text-neutral-600 text-[11px] leading-relaxed">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-3">
+          <div className="flex items-center gap-1.5 text-neutral-900 font-bold uppercase tracking-wider shrink-0 text-[10.5px]">
+            <ShieldAlert className="w-4 h-4 text-amber-600 shrink-0" />
+            <span>Medical Disclaimer:</span>
+          </div>
+          <p className="text-neutral-600 text-[11px]">
+            Information published on mphospital.in is for educational awareness and appointment coordination only. It does not establish a formal doctor-patient relationship or constitute clinical diagnosis or surgical guarantee. A direct physical examination by a registered medical specialist is mandatory. In case of accidental polytrauma or acute life-threatening emergencies, visit our 24x7 Casualty at 1/1, High Court Road, Beoharbagh, Jabalpur directly or call 0761-2626123.
+          </p>
         </div>
       </div>
 

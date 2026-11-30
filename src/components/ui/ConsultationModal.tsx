@@ -184,6 +184,14 @@ export default function ConsultationModal({
             </div>
           </div>
 
+          {/* Medicolegal Advisory */}
+          <div className="p-3 bg-neutral-100/90 rounded-xl border border-neutral-200 text-[10.5px] text-neutral-600 leading-relaxed flex items-start gap-2">
+            <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+            <p>
+              <strong className="text-neutral-800">Medicolegal Notice:</strong> Telephone inquiry and token coordination is for OPD scheduling only and does not constitute a doctor-patient relationship, diagnosis, or emergency triage. For accidental trauma or acute emergencies, report directly to our 24x7 Casualty.
+            </p>
+          </div>
+
           {/* Close Button */}
           <button
             onClick={onClose}
