@@ -22,11 +22,19 @@ export default function HeroSlider() {
     },
     {
       id: 2,
-      highlightNumber: "Modular OTs",
-      title: "Advanced Operation Theatres (OT 1 & OT 2)",
+      highlightNumber: "Modular OT 1",
+      title: "Advanced Modular Operation Theatre",
       description:
-        "Modern modular operation theatres with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
+        "State-of-the-art modular operation theatre with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
       bgImage: "/images/modular-ot.jpg",
+    },
+    {
+      id: 3,
+      highlightNumber: "Modular OT 2",
+      title: "Operation Theatre 2 (C-Arm Surgical Suite)",
+      description:
+        "Equipped with high-frequency C-arm digital fluoroscopy, advanced anesthesia workstation, and zero-infection surgical protocols.",
+      bgImage: "/images/modular-ot-2.jpg",
     },
   ];
 

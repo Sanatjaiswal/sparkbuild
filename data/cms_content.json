@@ -93,10 +93,17 @@
     },
     {
       "id": 2,
-      "highlightNumber": "Modular OTs",
-      "title": "Advanced Operation Theatres (OT 1 & OT 2)",
-      "description": "Modern modular operation theatres with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
+      "highlightNumber": "Modular OT 1",
+      "title": "Advanced Modular Operation Theatre",
+      "description": "State-of-the-art modular operation theatre with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
       "bgImage": "/images/modular-ot.jpg"
+    },
+    {
+      "id": 3,
+      "highlightNumber": "Modular OT 2",
+      "title": "Operation Theatre 2 (C-Arm Surgical Suite)",
+      "description": "Equipped with high-frequency C-arm digital fluoroscopy, advanced anesthesia workstation, and zero-infection surgical protocols.",
+      "bgImage": "/images/modular-ot-2.jpg"
     }
   ],
   "servicesData": [
@@ -469,7 +476,7 @@
       "answer": "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopadic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres."
     }
   ],
-  "lastUpdated": "2026-11-18T16:30:00.000Z",
+  "lastUpdated": "2026-12-01T00:00:00.000Z",
   "videoTestimonials": [],
   "marqueeItems": [
     "24x7 Emergency & Trauma Centre",
