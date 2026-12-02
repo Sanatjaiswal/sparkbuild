@@ -66,7 +66,7 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-4">
+        <div className="flex items-center justify-between gap-2 xl:gap-4">
           {/* Official Registered Stacked Logo on the left */}
           <Link href="/" className="flex items-center gap-2 group shrink-0 py-0.5" aria-label="MP Hospital & Trauma Centre Jabalpur Home">
             <Image
@@ -81,14 +81,14 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
           </Link>
 
           {/* Desktop Navigation Links: Clean High-Contrast Dark Text */}
-          <div className="hidden lg:flex items-center gap-5 xl:gap-8 shrink-0">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-6 shrink-0">
             {navItems.map((item) => {
               const isActive = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`text-xs lg:text-[13px] xl:text-[15px] font-bold transition-colors duration-150 ${
+                  className={`text-xs lg:text-[13px] xl:text-[14px] 2xl:text-[15px] font-bold transition-colors duration-150 whitespace-nowrap ${
                     isActive
                       ? "text-red-600 font-extrabold"
                       : "text-neutral-800 hover:text-red-600"
@@ -100,36 +100,63 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
             })}
           </div>
 
-          {/* Right Side in Navbar: Ambulance + Book Appointment */}
-          <div className="hidden sm:flex items-center gap-2 sm:gap-2.5 shrink-0">
-            {/* 24x7 Ambulance Button */}
-            <button
-              onClick={() => setIsAmbulanceOpen(true)}
-              className="inline-flex items-center justify-center gap-1.5 sm:gap-2 h-10 px-3.5 sm:px-4 rounded-md bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-red-900/20 whitespace-nowrap cursor-pointer group"
-              title="24x7 Emergency Ambulance Service"
-            >
-              <Ambulance className="w-4 h-4 sm:w-5 sm:h-5 shrink-0 group-hover:scale-110 transition-transform" />
-              <span>Ambulance</span>
-            </button>
+          {/* Right Side in Navbar: Action Buttons + QCI & NABH Accreditations + Mobile Menu */}
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <div className="hidden sm:flex items-center gap-2 shrink-0">
+              {/* 24x7 Ambulance Button */}
+              <button
+                onClick={() => setIsAmbulanceOpen(true)}
+                className="inline-flex items-center justify-center gap-1.5 h-9 lg:h-10 px-3 xl:px-4 rounded-md bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs xl:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-red-900/20 whitespace-nowrap cursor-pointer group"
+                title="24x7 Emergency Ambulance Service"
+              >
+                <Ambulance className="w-4 h-4 shrink-0 group-hover:scale-110 transition-transform" />
+                <span>Ambulance</span>
+              </button>
 
-            {/* Book Appointment Button */}
-            <button
-              onClick={handleAppointmentClick}
-              className="inline-flex items-center justify-center h-10 px-4 sm:px-6 lg:px-7 rounded-md bg-[#008EC7] hover:bg-[#0077a8] text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-sky-600/20 whitespace-nowrap cursor-pointer"
-            >
-              <span>Book Appointment</span>
-            </button>
-          </div>
+              {/* Book Appointment Button */}
+              <button
+                onClick={handleAppointmentClick}
+                className="inline-flex items-center justify-center h-9 lg:h-10 px-3.5 xl:px-5 rounded-md bg-[#008EC7] hover:bg-[#0077a8] text-white font-extrabold text-xs xl:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-sky-600/20 whitespace-nowrap cursor-pointer"
+              >
+                <span>Book Appointment</span>
+              </button>
+            </div>
 
-          {/* Mobile Menu Toggle Button */}
-          <div className="flex items-center gap-2 lg:hidden">
-            <button
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-md text-neutral-800 hover:bg-neutral-100 focus:outline-none"
-              aria-label="Toggle menu"
+            {/* Official Accreditation Logos (QCI & NABH) on Top Right */}
+            <div
+              className="flex items-center gap-1.5 sm:gap-2 sm:pl-2.5 sm:border-l sm:border-neutral-200 shrink-0"
+              aria-label="QCI and NABH Accredited – Patient Safety & Quality of Care"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6 text-black" /> : <Menu className="w-6 h-6 text-black" />}
-            </button>
+              <Image
+                src="/images/qci-logo.png"
+                alt="Quality Council of India (QCI)"
+                width={385}
+                height={475}
+                className="h-10 sm:h-12 lg:h-14 xl:h-16 w-auto object-contain"
+                priority
+                unoptimized
+              />
+              <Image
+                src="/images/nabh-logo.png"
+                alt="NABH Accredited – Patient Safety & Quality of Care"
+                width={773}
+                height={773}
+                className="h-10 sm:h-12 lg:h-14 xl:h-16 w-auto object-contain"
+                priority
+                unoptimized
+              />
+            </div>
+
+            {/* Mobile Menu Toggle Button */}
+            <div className="flex items-center lg:hidden">
+              <button
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                className="p-2 rounded-md text-neutral-800 hover:bg-neutral-100 focus:outline-none"
+                aria-label="Toggle menu"
+              >
+                {mobileMenuOpen ? <X className="w-6 h-6 text-black" /> : <Menu className="w-6 h-6 text-black" />}
+              </button>
+            </div>
           </div>
         </div>
       </div>
