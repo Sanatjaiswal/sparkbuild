@@ -70,6 +70,32 @@ export default function HeroSlider() {
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
+      {/* Top Right Official Accreditation Logos (QCI & NABH Accredited) */}
+      <div
+        className="absolute top-3 right-3 sm:top-5 sm:right-6 lg:top-5 lg:right-7 z-30 flex items-center gap-2.5 sm:gap-3.5 px-2.5 py-1.5 sm:px-4 sm:py-2.5 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl shadow-xl border border-white/80"
+        aria-label="QCI and NABH Accredited – Patient Safety & Quality of Care"
+      >
+        <Image
+          src="/images/qci-logo.png"
+          alt="Quality Council of India (QCI)"
+          width={385}
+          height={475}
+          className="h-9 sm:h-12 lg:h-14 w-auto object-contain"
+          priority
+          unoptimized
+        />
+        <div className="w-px h-7 sm:h-10 lg:h-12 bg-neutral-200 shrink-0" />
+        <Image
+          src="/images/nabh-logo.png"
+          alt="NABH Accredited – Patient Safety & Quality of Care"
+          width={773}
+          height={773}
+          className="h-9 sm:h-12 lg:h-14 w-auto object-contain"
+          priority
+          unoptimized
+        />
+      </div>
+
       {/* 3 Slides Carousel */}
       {heroSlides.map((slide, idx) => (
         <div
@@ -93,7 +119,7 @@ export default function HeroSlider() {
           </div>
 
           {/* Centered Content Stack with equal fixed heights (Zero Vertical Shift) */}
-          <div className="absolute inset-0 z-20 flex items-center justify-center pt-8 sm:pt-12 pb-6 sm:pb-8 px-4 sm:px-6 lg:px-8">
+          <div className="absolute inset-0 z-20 flex items-center justify-center pt-16 sm:pt-12 pb-6 sm:pb-8 px-4 sm:px-6 lg:px-8">
             <div className="max-w-4xl mx-auto w-full text-center flex flex-col items-center justify-center">
               {/* Official Registered Trademark Logo Container */}
               <div className="mb-4 sm:mb-5 p-3 sm:p-4 bg-white/98 backdrop-blur-md rounded-2xl shadow-2xl inline-flex items-center justify-center shrink-0 border border-white/60">
