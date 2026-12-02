@@ -87,22 +87,79 @@ const defaultData: CMSData = {
   marqueeItems: defaultMarqueeItems,
 };
 
+function sanitizeTextValue(text: string): string {
+  return text
+    .replace(/Advanced Modular OT/gi, "Well-Equipped OT")
+    .replace(/Well-Equipped Modular OT/gi, "Well-Equipped OT")
+    .replace(/Modular OT/gi, "Well-Equipped OT")
+    .replace(/Advanced/gi, "Well-Equipped")
+    .replace(/Modular/gi, "Well-Equipped")
+    .replace(/modular/gi, "well-equipped")
+    .replace(/Well-Equipped Well-Equipped/gi, "Well-Equipped")
+    .replace(/well-equipped well-equipped/gi, "well-equipped");
+}
+
+function sanitizeImagePath(src: string): string {
+  return src
+    .replace(/\/images\/well-equipped-ot\.jpg/gi, "/images/modular-ot.jpg")
+    .replace(/\/images\/well-equipped-ot-2\.jpg/gi, "/images/modular-ot-2.jpg");
+}
+
+function sanitizeId(id: string): string {
+  return id
+    .replace(/^well-equipped-operation-theatre$/i, "modular-operation-theatre")
+    .replace(/^well-equipped-operation-theatre-2$/i, "modular-operation-theatre-2");
+}
+
+const PRESERVED_KEYS = new Set([
+  "href",
+  "url",
+  "googleMapsUrl",
+  "email",
+  "altEmail",
+  "iconName",
+  "iconColor",
+  "category",
+  "type",
+  "status",
+  "lastUpdated",
+  "phone1",
+  "phone1Raw",
+  "phone2",
+  "phone2Raw",
+  "phone3",
+  "phone3Raw",
+  "emergencyPhone",
+  "emergencyPhoneRaw",
+  "whatsapp",
+  "whatsappRaw",
+]);
+
+function sanitizeCMSValue(value: any, key?: string): any {
+  if (typeof value === "string") {
+    if (key === "image" || key === "bgImage") return sanitizeImagePath(value);
+    if (key === "id") return sanitizeId(value);
+    if (key && PRESERVED_KEYS.has(key)) return value;
+    if (/^(https?:\/\/|\/images\/)/i.test(value)) return sanitizeImagePath(value);
+    return sanitizeTextValue(value);
+  }
+  if (Array.isArray(value)) {
+    return value.map((item) => sanitizeCMSValue(item, key));
+  }
+  if (value && typeof value === "object") {
+    const out: Record<string, any> = {};
+    for (const [k, v] of Object.entries(value)) {
+      out[k] = sanitizeCMSValue(v, k);
+    }
+    return out;
+  }
+  return value;
+}
+
 function sanitizeCMSData(cms: any): any {
   if (!cms) return cms;
   try {
-    const str = JSON.stringify(cms);
-    const cleanedStr = str
-      .replace(/Advanced Modular OT/gi, "Well-Equipped OT")
-      .replace(/Well-Equipped Modular OT/gi, "Well-Equipped OT")
-      .replace(/Modular OT/gi, "Well-Equipped OT")
-      .replace(/Advanced/gi, "Well-Equipped")
-      .replace(/Modular/gi, "Well-Equipped")
-      .replace(/modular/gi, "well-equipped")
-      .replace(/Well-Equipped Well-Equipped/gi, "Well-Equipped")
-      .replace(/well-equipped well-equipped/gi, "well-equipped")
-      .replace(/\/images\/well-equipped-ot\.jpg/gi, "/images/modular-ot.jpg")
-      .replace(/"id":\s*"well-equipped-operation-theatre"/gi, '"id": "modular-operation-theatre"');
-    return JSON.parse(cleanedStr);
+    return sanitizeCMSValue(cms);
   } catch {
     return cms;
   }
