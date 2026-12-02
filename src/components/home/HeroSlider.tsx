@@ -8,7 +8,6 @@ import { useCMS } from "@/context/CMSContext";
 export default function HeroSlider() {
   const { data } = useCMS();
   const [current, setCurrent] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
 
   // Dynamic hero slides from CMS or fallback to default slides
   const defaultSlides = [
@@ -47,14 +46,14 @@ export default function HeroSlider() {
     }
   }, [heroSlides.length, current]);
 
-  // Auto-advance slides every 5.5s (pauses on hover)
+  // Auto-advance slides every 4s continuously (resets cleanly on manual navigation)
   useEffect(() => {
-    if (isPaused || heroSlides.length <= 1) return;
-    const timer = setInterval(() => {
+    if (heroSlides.length <= 1) return;
+    const timer = setTimeout(() => {
       setCurrent((prev) => (prev + 1) % heroSlides.length);
-    }, 5500);
-    return () => clearInterval(timer);
-  }, [isPaused, heroSlides.length]);
+    }, 4000);
+    return () => clearTimeout(timer);
+  }, [current, heroSlides.length]);
 
   const prevSlide = () => {
     setCurrent((prev) => (prev - 1 + heroSlides.length) % heroSlides.length);
@@ -67,8 +66,6 @@ export default function HeroSlider() {
   return (
     <section
       className="relative w-full h-[580px] sm:h-[680px] lg:h-[750px] overflow-hidden bg-black select-none flex items-center justify-center"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
     >
       {/* 3 Slides Carousel */}
       {heroSlides.map((slide, idx) => (
@@ -84,7 +81,8 @@ export default function HeroSlider() {
               src={slide.bgImage || "/images/mp-hospital-hero.jpg"}
               alt={slide.title}
               fill
-              priority={idx === 0}
+              priority
+              loading="eager"
               sizes="100vw"
               className="object-cover opacity-100 scale-100"
             />
