@@ -56,18 +56,18 @@ export default function ContactPage() {
       <Navbar onOpenConsultation={() => setConsultationOpen(true)} />
 
       {/* Header Banner */}
-      <section className="relative py-20 sm:py-24 bg-neutral-900 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent z-10" />
+      <section className="relative min-h-[360px] sm:min-h-[430px] lg:min-h-[480px] flex items-center justify-center py-16 sm:py-24 bg-[#0B0E14] text-white overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/45 to-black/30 z-10" />
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/mp-hospital-building.jpg"
-            alt="Contact MP Hospital"
+            src="/images/contact-hospital-night-bg.jpg"
+            alt="Contact MP Hospital & Trauma Centre Jabalpur"
             fill
             priority
-            className="object-cover opacity-90 scale-105"
+            className="object-cover object-center opacity-100"
           />
         </div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 text-center max-w-3xl space-y-4">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 text-center space-y-4">
           <span className="inline-block px-3.5 py-1 rounded-full bg-red-600 text-white text-xs font-black uppercase tracking-wider shadow-md">
             Contact Hospital
           </span>
