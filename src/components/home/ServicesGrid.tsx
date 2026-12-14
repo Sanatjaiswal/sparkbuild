@@ -58,7 +58,6 @@ const hospitalCards = [
       "Safe Normal & Painless Delivery Services",
       "Dedicated High-Risk Pregnancy Care",
       "24x7 Emergency Cesarean (C-Section) OT",
-      "Newborn Pediatric & Postnatal Care",
       "Well-Equipped Maternity Labor Suite",
     ],
   },
