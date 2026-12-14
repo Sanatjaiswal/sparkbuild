@@ -51,7 +51,7 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
             Explore Our Modern Medical Facilities
           </h2>
           <p className="text-sm sm:text-base text-neutral-600 font-normal">
-            Equipped with laminar airflow well-equipped OTs, intensive care trauma ICU, digital diagnostics, and compassionate patient care units.
+            Equipped with sterile well-equipped OTs, intensive care trauma ICU, digital diagnostics, and compassionate patient care units.
           </p>
         </div>
 

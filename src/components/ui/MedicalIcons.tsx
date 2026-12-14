@@ -203,7 +203,7 @@ export function SportsArthroscopyIcon({ className = "w-10 h-10", size = 48 }: Ic
 }
 
 /**
- * 4. Modular Infection-Free OT Complexes (Laminar Flow)
+ * 4. Well-Equipped Sterile OT Complexes
  * Authentic Flaticon style: Surgical dome light, sterile air rays, HEPA cleanroom shield
  */
 export function ModularOTIcon({ className = "w-10 h-10", size = 48 }: IconProps) {
@@ -224,7 +224,7 @@ export function ModularOTIcon({ className = "w-10 h-10", size = 48 }: IconProps)
       <ellipse cx="32" cy="20" rx="13" ry="4" fill="#046F47" />
       <ellipse cx="32" cy="21" rx="6" ry="2" fill="#34D399" />
       
-      {/* Sterile Laminar Airflow & Light Cones */}
+      {/* Sterile Surgical Light Cones */}
       <path
         d="M20 23L12 48H52L44 23Z"
         fill="url(#otLightGradient)"

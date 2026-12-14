@@ -439,7 +439,7 @@ export default function WordPressAdmin() {
       iconColor: "text-[#008EC7]",
     },
     {
-      title: "Well-Equipped Laminar Flow OT",
+      title: "Well-Equipped Sterile OT",
       desc: "Cleanroom well-equipped surgical theatres with HEPA filtration for ultra-sterile, infection-free surgeries.",
       iconName: "Building2",
       iconColor: "text-red-600",

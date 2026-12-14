@@ -206,7 +206,7 @@ export default function AboutPage() {
               <div className="space-y-3 pt-2">
                 {[
                   "Senior Orthopedic Surgeon & Trauma Specialist on site",
-                  "Sterile well-equipped operation theatres with laminar airflow & HEPA filtration",
+                  "Sterile well-equipped operation theatres with strict infection-control protocols",
                   "24x7 Emergency Casualty & Well-Equipped Life Support (ALS) Ambulance",
                   "Full cashless insurance, corporate mediclaim, and TPA pre-authorization support",
                 ].map((item, idx) => (

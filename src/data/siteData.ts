@@ -160,7 +160,7 @@ export const siteConfig = {
       iconColor: "text-[#008EC7]",
     },
     {
-      title: "Two Modular Laminar Flow OTs",
+      title: "Two Well-Equipped Sterile OTs",
       desc: "Two ultra-clean surgical suites (OT 1 & OT 2) equipped with C-arm digital fluoroscopy and HEPA filtration for sterile recoveries.",
       iconName: "Building2",
       iconColor: "text-red-600",
@@ -195,7 +195,7 @@ export const heroSlides: HeroSlide[] = [
     id: 2,
     highlightNumber: "Modular OT 1",
     title: "Advanced Modular Operation Theatre",
-    description: "State-of-the-art modular operation theatre with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
+    description: "Well-equipped operation theatre with digital C-arm fluoroscopy, strict sterile protocols, and minimally invasive surgical suites.",
     bgImage: "/images/modular-ot.jpg",
   },
   {
@@ -289,7 +289,7 @@ export const workProcess = [
   {
     step: "03",
     title: "Well-Equipped Surgical Care",
-    description: "Surgical execution inside well-equipped laminar airflow operation theatres, minimizing infection risk and ensuring strict sterile surgical standards.",
+    description: "Surgical execution inside sterile well-equipped operation theatres, minimizing infection risk and ensuring strict sterile surgical standards.",
   },
   {
     step: "04",
@@ -355,7 +355,7 @@ export const projectsData: ProjectItem[] = [
     category: "mega",
     type: "Healthcare",
     status: "Completed",
-    specs: "Ultra-clean surgical suite with laminar airflow, HEPA filtration, precision LED surgical pendants, and live orthopedic surgeries performed by Dr. Abhishek Jain.",
+    specs: "Ultra-clean surgical suite with sterile infection-control protocols, precision LED surgical pendants, and live orthopedic surgeries performed by Dr. Abhishek Jain.",
     highlights: ["Sterile Cleanroom Modular OT", "Zero-Infection Protocol", "Digital C-Arm Integration"],
     image: "/images/modular-ot.jpg",
   },
@@ -600,7 +600,7 @@ export const faqsData: FAQItem[] = [
   },
   {
     question: "What makes MP Hospital a leading trauma center in Jabalpur?",
-    answer: "MP Hospital and Trauma Centre combines high-tech laminar flow well-equipped operation theatres, a dedicated 24x7 Trauma ICU, modern digital radiology, and an experienced multidisciplinary team under Dr. Abhishek Jain, ensuring round-the-clock emergency care and rapid orthopedic recovery.",
+    answer: "MP Hospital and Trauma Centre combines sterile well-equipped operation theatres, a dedicated 24x7 Trauma ICU, modern digital radiology, and an experienced multidisciplinary team under Dr. Abhishek Jain, ensuring round-the-clock emergency care and rapid orthopedic recovery.",
   },
   {
     question: "Do you accept Cashless Mediclaim and Health Insurance?",
@@ -608,7 +608,7 @@ export const faqsData: FAQItem[] = [
   },
   {
     question: "What types of surgical and orthopedic surgeries are done?",
-    answer: "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres.",
+    answer: "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside sterile well-equipped operation theatres.",
   },
 ];
 
@@ -685,7 +685,7 @@ export const careerJobs: CareerJob[] = [
     type: "Full-Time",
     description: "Manage well-equipped operation theatre preparation, sterile instrument sets for orthopedic & surgical surgeries, autoclave sterilization, and assist surgeons intra-operatively.",
     responsibilities: [
-      "Prepare laminar airflow well-equipped OT suites for elective and emergency orthopedic surgeries.",
+      "Prepare sterile well-equipped OT suites for elective and emergency orthopedic surgeries.",
       "Sterilize and manage orthopedic implant trays, power drills, and arthroscopy sets.",
       "Operate and maintain C-Arm X-ray machine, electrocautery, and suction units.",
       "Ensure adherence to universal surgical asepsis protocols.",

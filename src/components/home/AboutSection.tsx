@@ -46,7 +46,7 @@ export default function AboutSection() {
             </h2>
 
             <p className="text-base text-gray-600 leading-relaxed font-normal">
-              MP Hospital and Trauma Centre is dedicated to delivering clinical excellence in orthopedics, accidental trauma resuscitation, surgical, and sports medicine under the leadership of Dr. Abhishek Jain and our senior surgical team. With well-equipped laminar airflow operation theatres, a dedicated 24x7 Trauma ICU, and rapid rehabilitation protocols, we restore patient mobility and save lives every day.
+              MP Hospital and Trauma Centre is dedicated to delivering clinical excellence in orthopedics, accidental trauma resuscitation, surgical, and sports medicine under the leadership of Dr. Abhishek Jain and our senior surgical team. With sterile well-equipped operation theatres, a dedicated 24x7 Trauma ICU, and rapid rehabilitation protocols, we restore patient mobility and save lives every day.
             </p>
 
             {/* Clinical Leadership Card */}

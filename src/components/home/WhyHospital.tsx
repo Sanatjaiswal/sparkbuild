@@ -34,7 +34,7 @@ export default function WhyHospital() {
           {
             iconName: "Building2",
             iconColor: "text-red-600",
-            title: "Two Modular Laminar Flow OTs",
+            title: "Two Well-Equipped Sterile OTs",
             desc: "Two ultra-clean surgical suites (OT 1 & OT 2) equipped with C-arm digital fluoroscopy and HEPA filtration for sterile recoveries.",
           },
           {

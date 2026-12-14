@@ -24,7 +24,7 @@ export default function HeroSlider() {
       highlightNumber: "Modular OT 1",
       title: "Advanced Modular Operation Theatre",
       description:
-        "State-of-the-art modular operation theatre with laminar airflow, HEPA filtration, digital C-arm fluoroscopy, and minimally invasive surgical suites.",
+        "Well-equipped operation theatre with digital C-arm fluoroscopy, strict sterile protocols, and minimally invasive surgical suites.",
       bgImage: "/images/modular-ot.jpg",
     },
     {

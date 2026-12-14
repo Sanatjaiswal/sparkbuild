@@ -63,9 +63,9 @@ export default function ServicesPage() {
       iconColor: "text-sky-600",
       tag: "Critical Care Infrastructure",
       image: "/images/emergency-trauma-icu.jpg",
-      desc: "NABH-compliant well-equipped surgical suites featuring HEPA-filtered laminar airflow that guarantees sterile conditions. Backed by multi-parameter monitored Trauma ICU beds staffed by dedicated intensivists.",
+      desc: "NABH-aligned well-equipped surgical suites maintaining sterile aseptic surgical conditions. Backed by multi-parameter monitored Trauma ICU beds staffed by dedicated intensivists.",
       benefits: [
-        "Sterile Laminar Airflow Surgical Environment",
+        "Sterile Cleanroom Surgical Environment",
         "HEPA Air Filtration & Medical Gas Pipeline System",
         "Multi-Parameter Patient Monitors & Well-Equipped Ventilators",
         "Zero-Infection Surgical Protocol for Implant Safety",
@@ -96,7 +96,7 @@ export default function ServicesPage() {
     {
       num: 2,
       title: "Well-Equipped Surgical Intervention",
-      desc: "Sterile surgical precision in laminar airflow theatres with precision modern implants and experienced surgical specialists.",
+      desc: "Sterile surgical care in well-equipped operation theatres with precision modern implants and experienced surgical specialists.",
     },
     {
       num: 3,
