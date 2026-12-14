@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import dynamic from "next/dynamic";
 import TopBar from "@/components/layout/TopBar";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -16,10 +17,16 @@ import CertificatesSection from "@/components/home/CertificatesSection";
 import TestimonialSlider from "@/components/home/TestimonialSlider";
 import WhyHospital from "@/components/home/WhyHospital";
 import FAQSection from "@/components/home/FAQSection";
-import ConsultationModal from "@/components/ui/ConsultationModal";
 import FloatingConsultation from "@/components/ui/FloatingConsultation";
-import LightboxModal from "@/components/ui/LightboxModal";
 import { useCMS } from "@/context/CMSContext";
+
+const ConsultationModal = dynamic(
+  () => import("@/components/ui/ConsultationModal"),
+  { ssr: false }
+);
+const LightboxModal = dynamic(() => import("@/components/ui/LightboxModal"), {
+  ssr: false,
+});
 
 export default function HomePage() {
   const { data } = useCMS();

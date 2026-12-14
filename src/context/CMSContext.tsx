@@ -102,7 +102,9 @@ function sanitizeTextValue(text: string): string {
 function sanitizeImagePath(src: string): string {
   return src
     .replace(/\/images\/well-equipped-ot\.jpg/gi, "/images/modular-ot.jpg")
-    .replace(/\/images\/well-equipped-ot-2\.jpg/gi, "/images/modular-ot-2.jpg");
+    .replace(/\/images\/well-equipped-ot-2\.jpg/gi, "/images/modular-ot-2.jpg")
+    .replace(/\/images\/dr-deepesh-agrawal\.png/gi, "/images/dr-deepesh-agrawal.jpg")
+    .replace(/\/images\/dr-sneha-methwani\.png/gi, "/images/dr-sneha-methwani.jpg");
 }
 
 function sanitizeId(id: string): string {
@@ -167,8 +169,10 @@ function sanitizeCMSData(cms: any): any {
 
 const CMSContext = createContext<CMSContextType | null>(null);
 
+const INITIAL_CMS_DATA: CMSData = sanitizeCMSData(defaultData);
+
 export function CMSProvider({ children }: { children: React.ReactNode }) {
-  const [data, setData] = useState<CMSData>(sanitizeCMSData(defaultData));
+  const [data, setData] = useState<CMSData>(INITIAL_CMS_DATA);
   const [loading, setLoading] = useState(true);
 
   // Fetch initial content from server or fallback to localStorage
@@ -193,16 +197,16 @@ export function CMSProvider({ children }: { children: React.ReactNode }) {
         const res = await fetch("/api/content", { cache: "no-store" });
         if (res.ok) {
           const json = sanitizeCMSData(await res.json());
-          // If local edits are newer (e.g. recently deleted or modified a slide), prioritize local!
+          // If local edits match or are newer than server, skip redundant re-render & storage write
           if (localData?.lastUpdated && json.lastUpdated) {
             const localTime = new Date(localData.lastUpdated).getTime();
             const serverTime = new Date(json.lastUpdated).getTime();
-            if (localTime > serverTime) {
+            if (localTime >= serverTime) {
               setLoading(false);
               return;
             }
           }
-          setData({ ...defaultData, ...json });
+          setData({ ...INITIAL_CMS_DATA, ...json });
           localStorage.setItem("mphospital_cms_cache", JSON.stringify(json));
         }
       } catch (err) {

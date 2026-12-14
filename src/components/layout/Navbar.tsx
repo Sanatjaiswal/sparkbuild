@@ -5,9 +5,13 @@ import { createPortal } from "react-dom";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
+import dynamic from "next/dynamic";
 import { Menu, X, Calendar, Phone, Ambulance } from "lucide-react";
 import { navItems, siteConfig } from "@/data/siteData";
-import AmbulanceModal from "@/components/ui/AmbulanceModal";
+
+const AmbulanceModal = dynamic(() => import("@/components/ui/AmbulanceModal"), {
+  ssr: false,
+});
 
 interface NavbarProps {
   onOpenConsultation?: () => void;
@@ -197,7 +201,6 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
                   width={140}
                   height={122}
                   className="h-14 w-auto object-contain"
-                  priority
                   unoptimized
                 />
               </Link>

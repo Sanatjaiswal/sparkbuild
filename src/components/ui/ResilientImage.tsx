@@ -9,14 +9,15 @@ interface ResilientImageProps extends Omit<ImageProps, "src" | "onError"> {
 }
 
 /**
- * Wraps next/image with eager loading and bounded retry-on-error so transient
- * network or CDN hiccups never leave a broken image icon in card grids.
+ * Wraps next/image with lazy loading, async decoding, and bounded retry-on-error
+ * so initial page loads stay fast without leaving broken image icons in card grids.
  */
 export default function ResilientImage({
   src,
   alt,
   fallbackSrc = "/images/mp-hospital-building.jpg",
-  loading = "eager",
+  loading = "lazy",
+  decoding = "async",
   ...props
 }: ResilientImageProps) {
   const [currentSrc, setCurrentSrc] = useState(src);
@@ -44,6 +45,7 @@ export default function ResilientImage({
       src={currentSrc}
       alt={alt}
       loading={loading}
+      decoding={decoding}
       onError={handleError}
     />
   );

@@ -502,7 +502,7 @@ export const teamMembers: TeamMember[] = [
     role: "Senior Plastic & Reconstructive Surgeon",
     department: "Plastic Surgery",
     qualification: "MBBS, MS, MCh",
-    image: "/images/dr-deepesh-agrawal.png",
+    image: "/images/dr-deepesh-agrawal.jpg",
     bio: "Expert in traumatic soft-tissue coverage, limb salvage reconstruction, microvascular flap surgery, tendon repairs, and post-accident maxillofacial reconstruction.",
   },
   {
@@ -520,7 +520,7 @@ export const teamMembers: TeamMember[] = [
     role: "Consultant Gynecologist & Obstetrician",
     department: "Gynecology",
     qualification: "MBBS, DGO",
-    image: "/images/dr-sneha-methwani.png",
+    image: "/images/dr-sneha-methwani.jpg",
     bio: "Dedicated to comprehensive women's healthcare, high-risk pregnancy management, emergency obstetric care, and minimally invasive gynecological procedures.",
   },
   {

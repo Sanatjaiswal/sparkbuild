@@ -69,6 +69,7 @@ export default function BlogPage() {
                     src={post.image}
                     alt={post.title}
                     fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-red-600 text-white text-xs font-black uppercase tracking-wider shadow">
@@ -134,6 +135,7 @@ export default function BlogPage() {
                 src={selectedPost.image}
                 alt={selectedPost.title}
                 fill
+                sizes="(max-width: 768px) 100vw, 768px"
                 className="object-cover"
               />
               <button

@@ -8,6 +8,7 @@ import { useCMS } from "@/context/CMSContext";
 export default function HeroSlider() {
   const { data } = useCMS();
   const [current, setCurrent] = useState(0);
+  const [mountSecondarySlides, setMountSecondarySlides] = useState(false);
 
   // Dynamic hero slides from CMS or fallback to default slides
   const defaultSlides = [
@@ -46,6 +47,12 @@ export default function HeroSlider() {
     }
   }, [heroSlides.length, current]);
 
+  // Defer secondary hero slide images slightly so slide 1 paints immediately
+  useEffect(() => {
+    const t = setTimeout(() => setMountSecondarySlides(true), 500);
+    return () => clearTimeout(t);
+  }, []);
+
   // Auto-advance slides every 4s continuously (resets cleanly on manual navigation)
   useEffect(() => {
     if (heroSlides.length <= 1) return;
@@ -75,17 +82,20 @@ export default function HeroSlider() {
             idx === current ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
           }`}
         >
-          {/* Background image */}
+          {/* Background image (defer secondary slides slightly so Slide 0 paints fast) */}
           <div className="relative w-full h-full bg-neutral-900">
-            <Image
-              src={slide.bgImage || "/images/mp-hospital-hero.jpg"}
-              alt={slide.title}
-              fill
-              priority
-              loading="eager"
-              sizes="100vw"
-              className="object-cover opacity-100 scale-100"
-            />
+            {(idx === 0 || mountSecondarySlides) && (
+              <Image
+                src={slide.bgImage || "/images/mp-hospital-hero.jpg"}
+                alt={slide.title}
+                fill
+                preload={idx === 0}
+                decoding="async"
+                onLoad={idx === 0 ? () => setMountSecondarySlides(true) : undefined}
+                sizes="100vw"
+                className="object-cover opacity-100 scale-100"
+              />
+            )}
             {/* Soft, light balanced overlay for text readability */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-black/10" />
           </div>
@@ -101,7 +111,7 @@ export default function HeroSlider() {
                   width={240}
                   height={209}
                   className="h-24 sm:h-32 lg:h-36 w-auto object-contain"
-                  priority={idx === 0}
+                  loading="eager"
                   unoptimized
                 />
               </div>
