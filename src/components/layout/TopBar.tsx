@@ -17,10 +17,10 @@ export default function TopBar() {
           {/* Main Hospital Number */}
           <a
             href="tel:+917648998668"
-            className="flex items-center gap-1.5 text-white hover:text-sky-100 font-extrabold transition-colors text-xs whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 text-emerald-700 hover:text-emerald-800 font-black text-xs bg-emerald-50 hover:bg-white px-2 py-0.5 rounded-md border border-emerald-200 shadow-xs transition-colors active:scale-95 whitespace-nowrap"
             title="Main Hospital Line: +91 76489-98668"
           >
-            <Phone className="w-3.5 h-3.5 fill-white text-white shrink-0" />
+            <span className="text-[10px] uppercase font-black bg-emerald-600 text-white px-1.5 py-0.5 rounded leading-none">Main</span>
             <span>+91 76489-98668</span>
           </a>
 
