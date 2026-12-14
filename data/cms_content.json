@@ -124,7 +124,7 @@
       "id": "joint-replacement",
       "title": "Surgical & Arthroplasty",
       "iconName": "ShieldCheck",
-      "image": "/images/orthopedic-rehab.jpg",
+      "image": "/images/orthopedic-trauma.jpg",
       "items": [
         "Total knee surgery (TKR) with Fast-Track Rehab",
         "Total hip surgery (THR) - Cemented & Uncemented",
@@ -485,7 +485,7 @@
       "answer": "We perform Total Knee Surgery (TKR), Total Hip Surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside sterile well-equipped operation theatres."
     }
   ],
-  "lastUpdated": "2026-12-14T13:20:00.000Z",
+  "lastUpdated": "2026-12-14T13:35:00.000Z",
   "videoTestimonials": [],
   "marqueeItems": [
     "24x7 Emergency & Trauma Centre",

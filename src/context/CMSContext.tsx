@@ -104,7 +104,8 @@ function sanitizeImagePath(src: string): string {
     .replace(/\/images\/well-equipped-ot\.jpg/gi, "/images/modular-ot.jpg")
     .replace(/\/images\/well-equipped-ot-2\.jpg/gi, "/images/modular-ot-2.jpg")
     .replace(/\/images\/dr-deepesh-agrawal\.png/gi, "/images/dr-deepesh-agrawal.jpg")
-    .replace(/\/images\/dr-sneha-methwani\.png/gi, "/images/dr-sneha-methwani.jpg");
+    .replace(/\/images\/dr-sneha-methwani\.png/gi, "/images/dr-sneha-methwani.jpg")
+    .replace(/\/images\/orthop(?:ae|e)?dic-rehab\.jpg/gi, "/images/orthopedic-trauma.jpg");
 }
 
 function sanitizeId(id: string): string {

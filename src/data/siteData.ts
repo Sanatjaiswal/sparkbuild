@@ -225,7 +225,7 @@ export const servicesData: ServiceItem[] = [
     id: "joint-replacement",
     title: "Surgical & Arthroplasty",
     iconName: "ShieldCheck",
-    image: "/images/orthopedic-rehab.jpg",
+    image: "/images/orthopedic-trauma.jpg",
     items: [
       "Total knee surgery (TKR) with Fast-Track Rehab",
       "Total hip surgery (THR) - Cemented & Uncemented",
@@ -629,7 +629,7 @@ export const blogPosts: BlogPost[] = [
     category: "Orthopedics",
     date: "March 15, 2026",
     author: "Dr. Abhishek Jain",
-    image: "/images/orthopedic-rehab.jpg",
+    image: "/images/orthopedic-trauma.jpg",
     excerpt: "Persistent knee pain, stiffness while climbing stairs, and reduced walking distance: when to consider modern knee arthroplasty.",
     content: "Knee osteoarthritis affects millions. When conservative treatments like medicines, intra-articular injections, and physiotherapy no longer provide relief and daily mobility becomes painful, total knee surgery (TKR) can completely restore your active, pain-free life. With modern rapid recovery protocols at MP Hospital, patients often begin walking within 24 to 48 hours post-surgery.",
   },

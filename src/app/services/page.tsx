@@ -34,7 +34,7 @@ export default function ServicesPage() {
       icon: Bone,
       iconColor: "text-sky-600",
       tag: "Arthroplasty & Reconstruction",
-      image: "/images/orthopedic-rehab.jpg",
+      image: "/images/orthopedic-trauma.jpg",
       desc: "Well-equipped total knee surgery (TKR), total hip surgery (THR), and partial joint resurfacing performed by Dr. Abhishek Jain. Designed for rapid pain relief, precision implant alignment, and fast postoperative mobility.",
       benefits: [
         "Minimally Invasive Total Knee & Hip Surgery",

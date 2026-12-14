@@ -29,7 +29,7 @@ export default function AppointmentLetterPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent z-10" />
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/orthopedic-rehab.jpg"
+            src="/images/opd-reception.jpg"
             alt="Doctor OPD Appointment"
             fill
             priority
