@@ -8,7 +8,7 @@ import Footer from "@/components/layout/Footer";
 import ConsultationModal from "@/components/ui/ConsultationModal";
 import FloatingConsultation from "@/components/ui/FloatingConsultation";
 import { careerJobs, CareerJob } from "@/data/siteData";
-import { CheckCircle2, Briefcase, MapPin, ArrowRight, X, Check } from "lucide-react";
+import { CheckCircle2, Briefcase, MapPin, ArrowRight, X, Check, Mail } from "lucide-react";
 import { WhatsappIcon } from "@/components/ui/SocialIcons";
 
 export default function CareersPage() {
@@ -24,31 +24,54 @@ export default function CareersPage() {
   });
   const [appSubmitted, setAppSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [careerEmailSent, setCareerEmailSent] = useState(false);
 
   const handleApply = (job: CareerJob) => {
     setActiveJob(job);
     setAppSubmitted(false);
+    setCareerEmailSent(false);
   };
 
-  const handleFormSubmit = (e: React.FormEvent) => {
+  const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitting(true);
-    setTimeout(() => {
+    try {
+      const apps = JSON.parse(localStorage.getItem("mphospital_applications") || "[]");
+      apps.push({
+        ...appData,
+        jobId: activeJob?.id,
+        jobTitle: activeJob?.title,
+        date: new Date().toISOString(),
+      });
+      localStorage.setItem("mphospital_applications", JSON.stringify(apps));
+    } catch (err) {
+      console.error(err);
+    }
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          firstName: appData.firstName,
+          lastName: appData.lastName,
+          email: appData.email,
+          phone: appData.phone,
+          message: appData.coverNote || "Application submitted via MP Hospital Careers page.",
+          jobTitle: activeJob?.title,
+          portfolioUrl: appData.portfolioUrl,
+          source: "career",
+        }),
+      });
+      const result = await res.json().catch(() => null);
+      setCareerEmailSent(Boolean(res.ok && result?.emailSent));
+    } catch (err) {
+      console.error("Career email dispatch error:", err);
+      setCareerEmailSent(false);
+    } finally {
       setSubmitting(false);
       setAppSubmitted(true);
-      try {
-        const apps = JSON.parse(localStorage.getItem("mphospital_applications") || "[]");
-        apps.push({
-          ...appData,
-          jobId: activeJob?.id,
-          jobTitle: activeJob?.title,
-          date: new Date().toISOString(),
-        });
-        localStorage.setItem("mphospital_applications", JSON.stringify(apps));
-      } catch (err) {
-        console.error(err);
-      }
-    }, 800);
+    }
   };
 
   return (
@@ -245,6 +268,20 @@ export default function CareersPage() {
                   </div>
 
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                    {!careerEmailSent && (
+                      <a
+                        href={`mailto:mphospital19@gmail.com?subject=${encodeURIComponent(
+                          `Job Application (${activeJob.title}) - ${appData.firstName} ${appData.lastName}`
+                        )}&body=${encodeURIComponent(
+                          `Position: ${activeJob.title}\nApplicant: ${appData.firstName} ${appData.lastName}\nPhone: ${appData.phone}\nEmail: ${appData.email}\nResume/Link: ${appData.portfolioUrl || "Not provided"}\nExperience Note: ${appData.coverNote || "Not provided"}`
+                        )}`}
+                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 bg-red-600 hover:bg-red-700 text-white rounded-full font-extrabold text-xs uppercase tracking-wider shadow-md transition-all active:scale-95"
+                      >
+                        <Mail className="w-4 h-4" />
+                        <span>Send via Email</span>
+                      </a>
+                    )}
+
                     <a
                       href={`https://wa.me/917648998668?text=${encodeURIComponent(
                         `*New Job Application - MP Hospital*\nPosition: ${activeJob.title}\nApplicant: ${appData.firstName} ${appData.lastName}\nPhone: ${appData.phone}\nEmail: ${appData.email}\nResume/Link: ${appData.portfolioUrl || "Not provided"}\nExperience Note: ${appData.coverNote || "Not provided"}`
