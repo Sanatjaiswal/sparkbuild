@@ -52,15 +52,15 @@ export default function WhyHospital() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Visual & Stats */}
-          <div className="lg:col-span-5 space-y-8">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 aspect-[4/3] bg-neutral-100">
+          <div className="lg:col-span-5 space-y-6">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 aspect-[16/9] bg-neutral-100">
               <Image
-                src="/images/medical-team.jpg"
-                alt="MP Hospital Medical Team"
+                src="/images/mp-hospital-building.jpg"
+                alt="MP Hospital and Trauma Centre Building"
                 fill
+                sizes="(max-width: 1024px) 100vw, 42vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             </div>
 
             {/* Quick Stat Cards */}
