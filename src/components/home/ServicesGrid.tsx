@@ -41,7 +41,7 @@ const hospitalCards = [
     icon: HeartPulse,
     iconColor: "text-rose-600",
     items: [
-      "Laparoscopic Uterus Removal (Hysterectomy)",
+      "Uterus Removal (Hysterectomy)",
       "Ovarian Cyst & Uterine Fibroid Surgery",
       "Comprehensive Women's Healthcare",
       "Infertility Assessment & Laparoscopic Care",
