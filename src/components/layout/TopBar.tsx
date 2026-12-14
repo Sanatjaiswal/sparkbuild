@@ -20,7 +20,6 @@ export default function TopBar() {
             className="flex items-center gap-1.5 bg-emerald-500/90 hover:bg-emerald-600 text-white px-2.5 sm:px-3 py-1 rounded-full text-xs font-black shadow-xs border border-emerald-300/40 transition-all active:scale-95 whitespace-nowrap"
             title="Main Hospital Line: +91 76489-98668"
           >
-            <span className="w-2 h-2 rounded-full bg-emerald-200 animate-pulse" />
             <span className="text-[10px] uppercase tracking-wider bg-white/20 px-1.5 py-0.5 rounded font-black text-white">Main</span>
             <Phone className="w-3 h-3 fill-white text-white shrink-0" />
             <span>+91 76489-98668</span>
