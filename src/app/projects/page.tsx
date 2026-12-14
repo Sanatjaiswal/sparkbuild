@@ -9,6 +9,7 @@ import Footer from "@/components/layout/Footer";
 import FloatingConsultation from "@/components/ui/FloatingConsultation";
 import ConsultationModal from "@/components/ui/ConsultationModal";
 import LightboxModal from "@/components/ui/LightboxModal";
+import ResilientImage from "@/components/ui/ResilientImage";
 import { useCMS } from "@/context/CMSContext";
 
 export default function ProjectsPage() {
@@ -132,10 +133,11 @@ export default function ProjectsPage() {
                   className="relative h-64 w-full bg-neutral-900 overflow-hidden cursor-pointer"
                   onClick={() => setLightboxData({ src: project.image, title: project.title })}
                 >
-                  <Image
+                  <ResilientImage
                     src={project.image}
                     alt={project.title}
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
 

@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
+import ResilientImage from "@/components/ui/ResilientImage";
 import { Scissors, Sparkles, HeartPulse, Baby, ShieldCheck, Stethoscope, Brain, Bone } from "lucide-react";
 
 // Departments matching MP Hospital Specialties
@@ -138,7 +138,7 @@ export default function ServicesGrid() {
               <div key={card.id} className="flex flex-col relative group">
                 {/* 1. Top Image peeking out with rounded top corners */}
                 <div className="relative h-44 sm:h-48 w-full rounded-t-[28px] overflow-hidden shadow-sm bg-neutral-900 border-x border-t border-neutral-300">
-                  <Image
+                  <ResilientImage
                     src={card.image}
                     alt={card.title}
                     fill

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
+import ResilientImage from "@/components/ui/ResilientImage";
 import Link from "next/link";
 import { ArrowRight, Maximize2 } from "lucide-react";
 import { useCMS } from "@/context/CMSContext";
@@ -83,10 +83,11 @@ export default function PortfolioTabs({ onOpenLightbox }: PortfolioTabsProps) {
                 className="relative h-64 w-full bg-neutral-100 overflow-hidden cursor-pointer"
                 onClick={() => onOpenLightbox(project.image, project.title)}
               >
-                <Image
+                <ResilientImage
                   src={project.image}
                   alt={project.title}
                   fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
 
