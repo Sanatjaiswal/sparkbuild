@@ -10,6 +10,7 @@ import StatsBanner from "@/components/home/StatsBanner";
 import MarqueeTicker from "@/components/home/MarqueeTicker";
 import AboutSection from "@/components/home/AboutSection";
 import ServicesGrid from "@/components/home/ServicesGrid";
+import DoctorsCollageSection from "@/components/home/DoctorsCollageSection";
 import DreamCtaSection from "@/components/home/DreamCtaSection";
 import ProcessSection from "@/components/home/ProcessSection";
 import PortfolioTabs from "@/components/home/PortfolioTabs";
@@ -56,6 +57,9 @@ export default function HomePage() {
 
       {/* 4 Specialties Cards Section */}
       <ServicesGrid />
+
+      {/* Doctors & Specialists Photo Collage */}
+      <DoctorsCollageSection />
 
       {/* Built to Last CTA Banner */}
       <DreamCtaSection onOpenConsultation={() => setConsultationOpen(true)} />
