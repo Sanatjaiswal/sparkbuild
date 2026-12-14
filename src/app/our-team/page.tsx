@@ -220,7 +220,7 @@ export default function OurTeamPage() {
                     </h2>
 
                     <p className="text-sm sm:text-base font-extrabold text-[#008ec7]">
-                      {founder.qualification} • Senior Surgical &amp; Polytrauma Specialist
+                      {founder.qualification} • Senior Orthopedic &amp; Polytrauma Specialist
                     </p>
                   </div>
 
@@ -237,7 +237,7 @@ export default function OurTeamPage() {
                     <div className="p-3.5 rounded-2xl bg-neutral-50 border border-neutral-200/90 hover:border-sky-400 hover:bg-sky-50/30 transition-all flex items-start gap-3.5 group/card shadow-xs">
                       <Bone className="w-5 h-5 text-[#008EC7] stroke-[2.2] shrink-0 mt-0.5 group-hover/card:scale-110 transition-transform" />
                       <div>
-                        <h4 className="text-xs font-black text-neutral-900">Precision Surgical</h4>
+                        <h4 className="text-xs font-black text-neutral-900">Precision Joint Care</h4>
                         <p className="text-[11px] text-neutral-500 leading-snug mt-0.5">Total knee &amp; hip reconstruction with rapid recovery protocols.</p>
                       </div>
                     </div>

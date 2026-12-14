@@ -32,7 +32,7 @@ export default function WallOfLovePage() {
     {
       name: "",
       project: "Shoulder Arthroscopy & Rotator Cuff",
-      text: "Top-class sports injury care right here in Jabalpur! Keyhole arthroscopy was done so cleanly with minimal incision. Within 6 weeks I regained full shoulder range of motion. MP Hospital is truly world-class.",
+      text: "Top-class sports injury care right here in Jabalpur! Keyhole arthroscopy was done so cleanly with minimal incision. Within 6 weeks I regained full shoulder range of motion. MP Hospital provides truly dependable care.",
       rating: 5,
     },
     {

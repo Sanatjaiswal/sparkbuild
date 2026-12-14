@@ -37,7 +37,7 @@ export default function ServicesPage() {
       image: "/images/orthopedic-rehab.jpg",
       desc: "Well-equipped total knee surgery (TKR), total hip surgery (THR), and partial joint resurfacing performed by Dr. Abhishek Jain. Designed for rapid pain relief, precision implant alignment, and fast postoperative mobility.",
       benefits: [
-        "Minimally Invasive Total Knee & hip surgery",
+        "Minimally Invasive Total Knee & Hip Surgery",
         "Computer-Assisted Precision Component Alignment",
         "Rapid Rehabilitation Protocol (Patients Walk within 24-48 Hours)",
         "Ultra-Clean Sterile Well-Equipped Operation Theatres",

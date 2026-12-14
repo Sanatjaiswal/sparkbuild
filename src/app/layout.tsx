@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://mphospital.in"),
   title: "MP Hospital & Trauma Centre Jabalpur | 24x7 Emergency & Orthopedics",
   description:
-    "MP Hospital & Trauma Centre in Beoharbagh, Jabalpur led by Dr. Abhishek Jain. Leading center for Total Knee/hip surgery, Accidental Polytrauma, Sports Injury Arthroscopy, Spine Care, Well-Equipped OT, and 24x7 ICU.",
+    "MP Hospital & Trauma Centre in Beoharbagh, Jabalpur led by Dr. Abhishek Jain. Leading center for Total Knee & Hip Surgery, Accidental Polytrauma, Sports Injury Arthroscopy, Spine Care, Well-Equipped OT, and 24x7 ICU.",
   keywords: [
     "MP Hospital",
     "MP Hospital and Trauma Center",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "MP Hospital & Trauma Centre Jabalpur",
-    description: "24x7 Emergency, Accidental Polytrauma, Total Knee/hip surgery & ICU Care in Beoharbagh, Jabalpur.",
+    description: "24x7 Emergency, Accidental Polytrauma, Total Knee & Hip Surgery & ICU Care in Beoharbagh, Jabalpur.",
     url: "https://mphospital.in",
     siteName: "MP Hospital & Trauma Centre",
     locale: "en_IN",

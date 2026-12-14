@@ -434,7 +434,7 @@ export default function WordPressAdmin() {
     },
     {
       title: "Senior Orthopedic Specialists",
-      desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in surgical, sports injury & complex trauma.",
+      desc: "Experienced surgical team led by Dr. Abhishek Jain specializing in orthopedic surgery, sports injury & complex trauma.",
       iconName: "Stethoscope",
       iconColor: "text-[#008EC7]",
     },

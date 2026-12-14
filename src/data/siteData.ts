@@ -578,8 +578,8 @@ export const awardsData: AwardItem[] = [
 export const testimonials = [
   {
     name: "",
-    project: "Total knee surgery",
-    text: "I was suffering from severe knee arthritis for 6 years and could barely walk. Dr. Abhishek Jain performed knee surgery surgery at MP Hospital. Within 2 days I was walking with support and now I live pain-free. Blessed care!",
+    project: "Total Knee Surgery",
+    text: "I was suffering from severe knee arthritis for 6 years and could barely walk. Dr. Abhishek Jain performed knee surgery at MP Hospital. Within 2 days I was walking with support and now I live pain-free. Blessed care!",
     rating: 5,
   },
   {
@@ -596,7 +596,7 @@ export const testimonials = [
   },
   {
     name: "",
-    project: "hip surgery & Cashless TPA",
+    project: "Hip Surgery & Cashless TPA",
     text: "From admission to discharge, the cashless mediclaim process was seamless. The nursing staff and well-equipped OT infrastructure are truly top-grade. Highly recommend MP Hospital to everyone in Jabalpur.",
     rating: 5,
   },
@@ -625,7 +625,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "1",
     slug: "signs-you-need-knee-replacement",
-    title: "5 Warning Signs You May Need knee surgery Surgery",
+    title: "5 Warning Signs You May Need Knee Surgery",
     category: "Orthopedics",
     date: "March 15, 2026",
     author: "Dr. Abhishek Jain",
@@ -729,7 +729,7 @@ export const defaultMarqueeItems: string[] = [
   "24x7 Emergency & Trauma Centre",
   "Dr. Abhishek Jain (Orthopedic Specialist)",
   "Well-Equipped Life Support Ambulance",
-  "Total Knee & hip surgery",
+  "Total Knee & Hip Surgery",
   "Arthroscopy & Sports Medicine",
   "Sterile Well-Equipped OT",
   "Trauma Critical Care ICU",
