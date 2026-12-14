@@ -524,6 +524,15 @@ export const teamMembers: TeamMember[] = [
     bio: "Dedicated to comprehensive women's healthcare, high-risk pregnancy management, emergency obstetric care, and minimally invasive gynecological procedures.",
   },
   {
+    id: "dr-mukesh-jain",
+    name: "Dr. Mukesh Jain",
+    role: "Resident Medical Officer (RMO)",
+    department: "Casualty & RMO",
+    qualification: "Resident Medical Officer (RMO)",
+    image: "/images/dr-mukesh-jain.jpg",
+    bio: "Experienced Resident Medical Officer overseeing 24x7 emergency casualty care, inpatient ward supervision, clinical stabilization, and round-the-clock medical support at MP Hospital & Trauma Centre.",
+  },
+  {
     id: "dr-ruby-sonker",
     name: "Dr. Ruby Sonker",
     role: "Senior Neuro & Orthopedic Physiotherapist",

@@ -34,7 +34,7 @@ const CATEGORIES = [
   "Neurosurgery",
   "Surgery & Plastic Surgery",
   "Medicine & Pulmonology",
-  "Critical Care & ICU",
+  "Critical Care, ICU & RMO",
   "Radiology & Pathology",
   "Gynecology",
   "Physiotherapy & Rehab",
@@ -78,12 +78,17 @@ export default function OurTeamPage() {
           dep.includes("respiratory")
         );
       }
-      if (cat.includes("critical care") || cat.includes("icu")) {
+      if (cat.includes("critical care") || cat.includes("icu") || cat.includes("rmo")) {
         return (
           dep.includes("anesthesia") ||
           dep.includes("critical care") ||
+          dep.includes("casualty") ||
+          dep.includes("rmo") ||
+          dep.includes("emergency") ||
           role.includes("intensivist") ||
-          role.includes("anesthesio")
+          role.includes("anesthesio") ||
+          role.includes("rmo") ||
+          role.includes("resident medical officer")
         );
       }
       if (cat.includes("radiology") || cat.includes("pathology")) {
@@ -297,7 +302,7 @@ export default function OurTeamPage() {
           <div className="text-center max-w-3xl mx-auto mb-10 space-y-3">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sky-50 border border-sky-300 text-[#008ec7] text-xs font-black uppercase tracking-wider">
               <Stethoscope className="w-3.5 h-3.5" />
-              13 Senior Consultants
+              {teamMembers.length} Specialists &amp; Clinical Doctors
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-neutral-900 tracking-tight">
               Hospital Doctors &amp; Clinical Faculty
@@ -350,7 +355,11 @@ export default function OurTeamPage() {
                       {/* Top Badges */}
                       <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1.5">
                         <span className="px-2 py-0.5 rounded-full bg-[#008EC7] text-white text-[9px] font-black uppercase tracking-wider shadow">
-                          {member.id === "dr-abhishek-jain" ? "Director" : "Consultant"}
+                          {member.id === "dr-abhishek-jain"
+                            ? "Director"
+                            : member.id === "dr-mukesh-jain" || (member.role || "").toLowerCase().includes("rmo")
+                              ? "RMO"
+                              : "Consultant"}
                         </span>
                         <span className="px-2 py-0.5 rounded-full bg-white/95 backdrop-blur-xs text-[#008ec7] text-[9px] font-extrabold uppercase tracking-wider shadow-xs border border-sky-100">
                           {member.department || "Specialist"}
@@ -387,7 +396,11 @@ export default function OurTeamPage() {
                     <div className="pt-2 border-t border-neutral-100 flex items-center justify-between text-[10px] font-bold text-neutral-500">
                       <span className="flex items-center gap-1 text-[#008ec7]">
                         <CheckCircle2 className="w-3 h-3 text-[#008ec7]" />
-                        <span>Verified Specialist</span>
+                        <span>
+                          {member.id === "dr-mukesh-jain" || (member.role || "").toLowerCase().includes("rmo")
+                            ? "Resident Medical Officer"
+                            : "Verified Specialist"}
+                        </span>
                       </span>
                       <span className="text-neutral-400">MP Hospital</span>
                     </div>
@@ -406,7 +419,7 @@ export default function OurTeamPage() {
                 onClick={() => setActiveCategory("All Specialists")}
                 className="mt-3 px-5 py-2 rounded-full bg-[#008EC7] hover:bg-[#0077a8] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
               >
-                View All 13 Specialists
+                View All {teamMembers.length} Specialists
               </button>
             </div>
           )}
