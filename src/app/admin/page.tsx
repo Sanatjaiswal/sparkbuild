@@ -242,7 +242,7 @@ export default function WordPressAdmin() {
     name: "",
     role: "Consultant Specialist",
     specialty: "Orthopedics & Surgical",
-    qualifications: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
+    qualifications: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)",
     experience: "8+ Years",
     image: "/images/dr-abhishek-jain.jpg",
     bio: "Senior consultant specialist at MP Hospital & Trauma Centre, Jabalpur.",

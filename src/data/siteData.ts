@@ -155,7 +155,7 @@ export const siteConfig = {
     },
     {
       title: "Direct Senior Doctor Attention",
-      desc: "Direct consultation and surgeries led by Dr. Abhishek Jain (MS Ortho, FIJR) and senior specialists without resident delays.",
+      desc: "Direct consultation and surgeries led by Dr. Abhishek Jain (MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)) and senior specialists without resident delays.",
       iconName: "Stethoscope",
       iconColor: "text-[#008EC7]",
     },
@@ -429,7 +429,7 @@ export const teamMembers: TeamMember[] = [
     name: "Dr. Abhishek Jain",
     role: "Director & Senior Orthopedic Surgeon",
     department: "Orthopedics",
-    qualification: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
+    qualification: "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)",
     image: "/images/dr-abhishek-jain.jpg",
     bio: "Director and Head of Orthopedics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy.",
   },

@@ -58,7 +58,7 @@ export default function AboutPage() {
                 Established with a legacy of surgical excellence, MP Hospital and Trauma Centre has been a beacon of surgical hope and trauma recovery across Jabalpur and the greater Mahakoshal region.
               </p>
               <p className="text-base text-gray-700 leading-relaxed font-normal">
-                Under the clinical leadership of Dr. Abhishek Jain (Senior Orthopedic Surgeon &amp; Sports Injury Specialist), MP Hospital provides comprehensive services in complex accidental polytrauma, minimally invasive total knee and hip surgerys, 4K arthroscopic reconstructions, spine surgery, and intensive critical care.
+                Under the clinical leadership of Dr. Abhishek Jain (MBBS, MS (Ortho), FIJR – Fellowship in Joint Replacement And Robotics, Senior Orthopedic Surgeon &amp; Sports Injury Specialist), MP Hospital provides comprehensive services in complex accidental polytrauma, minimally invasive total knee and hip surgerys, 4K arthroscopic reconstructions, spine surgery, and intensive critical care.
               </p>
 
               <div className="pt-2">

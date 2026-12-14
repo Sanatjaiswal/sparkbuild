@@ -151,9 +151,14 @@ export default function ConsultationModal({
 
           {/* OPD Schedule Card */}
           <div className="bg-neutral-50 rounded-2xl p-4 border border-neutral-200 space-y-2 text-xs">
-            <div className="flex items-center gap-2 font-black text-neutral-900 text-xs uppercase tracking-wider">
-              <Clock className="w-4 h-4 text-red-600" />
-              <span>Dr. Abhishek Jain OPD Timings</span>
+            <div className="space-y-0.5">
+              <div className="flex items-center gap-2 font-black text-neutral-900 text-xs uppercase tracking-wider">
+                <Clock className="w-4 h-4 text-red-600" />
+                <span>Dr. Abhishek Jain OPD Timings</span>
+              </div>
+              <p className="text-[11px] font-bold text-[#008EC7] pl-6">
+                MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)
+              </p>
             </div>
             <div className="space-y-1.5 text-neutral-700 font-medium pt-1">
               <div className="flex justify-between border-b border-neutral-200 pb-1">

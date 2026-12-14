@@ -65,7 +65,7 @@
       },
       {
         "title": "Direct Senior Doctor Attention",
-        "desc": "Direct consultation and surgeries led by Dr. Abhishek Jain (MS Ortho, FIJR) and senior specialists without resident delays.",
+        "desc": "Direct consultation and surgeries led by Dr. Abhishek Jain (MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)) and senior specialists without resident delays.",
         "iconName": "Stethoscope",
         "iconColor": "text-[#008EC7]"
       },
@@ -349,7 +349,7 @@
       "name": "Dr. Abhishek Jain",
       "role": "Director & Senior Orthopedic Surgeon",
       "department": "Orthopedics & Surgical",
-      "qualification": "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement and Robotics)",
+      "qualification": "MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)",
       "image": "/images/dr-abhishek-jain.jpg",
       "bio": "Director and Head of Orthopedics & Trauma Care at MP Hospital. Highly acclaimed specialist in complex accidental polytrauma resuscitation, total knee and hip surgery, and minimally invasive 4K arthroscopy."
     },
@@ -476,7 +476,7 @@
       "answer": "We perform Total knee surgery (TKR), Total hip surgery (THR), Shoulder Arthroplasty, Minimally Invasive Arthroscopic Ligament Repairs (ACL/PCL/Meniscus), Complex Trauma & Pelvic Fractures, and Pediatric Orthopedic Surgeries inside state-of-the-art well-equipped laminar airflow operation theatres."
     }
   ],
-  "lastUpdated": "2026-12-02T13:05:00.000Z",
+  "lastUpdated": "2026-12-14T09:12:00.000Z",
   "videoTestimonials": [],
   "marqueeItems": [
     "24x7 Emergency & Trauma Centre",

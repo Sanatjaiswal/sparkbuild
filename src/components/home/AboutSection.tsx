@@ -61,8 +61,8 @@ export default function AboutSection() {
                     Director &amp; Senior Orthopedic Surgeon
                   </span>
                 </div>
-                <p className="text-xs text-neutral-600">
-                  MS (Orthopedics) • Knee &amp; Hip Surgical, Arthroscopy &amp; Trauma Specialist
+                <p className="text-xs text-neutral-600 font-medium">
+                  MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics) • Knee &amp; Hip Surgical, Arthroscopy &amp; Trauma Specialist
                 </p>
               </div>
             </div>

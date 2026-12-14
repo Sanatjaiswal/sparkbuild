@@ -29,7 +29,7 @@ export default function WhyHospital() {
             iconName: "Stethoscope",
             iconColor: "text-[#008EC7]",
             title: "Direct Senior Doctor Attention",
-            desc: "Direct consultation and surgeries led by Dr. Abhishek Jain (MS Ortho, FIJR) and senior specialists without resident delays.",
+            desc: "Direct consultation and surgeries led by Dr. Abhishek Jain (MBBS, MS (Ortho), FIJR - Fellowship in Joint Replacement And Robotics) and senior specialists without resident delays.",
           },
           {
             iconName: "Building2",

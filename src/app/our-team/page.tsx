@@ -373,9 +373,9 @@ export default function OurTeamPage() {
                       {/* Qualification Pill */}
                       {member.qualification && (
                         <div>
-                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-neutral-100 text-neutral-800 border border-neutral-200/90 text-xs font-bold leading-tight">
-                            <Award className="w-3.5 h-3.5 text-red-600 shrink-0" />
-                            <span className="line-clamp-2">{member.qualification}</span>
+                          <span className="inline-flex items-start gap-1.5 px-2.5 py-1.5 rounded-lg bg-neutral-100 text-neutral-800 border border-neutral-200/90 text-xs font-bold leading-snug">
+                            <Award className="w-3.5 h-3.5 text-red-600 shrink-0 mt-0.5" />
+                            <span>{member.qualification}</span>
                           </span>
                         </div>
                       )}
