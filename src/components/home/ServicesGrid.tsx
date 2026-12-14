@@ -2,7 +2,7 @@
 
 import React from "react";
 import ResilientImage from "@/components/ui/ResilientImage";
-import { Scissors, Sparkles, HeartPulse, Baby, ShieldCheck, Stethoscope, Brain, Bone } from "lucide-react";
+import { Scissors, Sparkles, HeartPulse, ShieldCheck, Stethoscope, Brain, Bone } from "lucide-react";
 
 // Departments matching MP Hospital Specialties
 const hospitalCards = [
@@ -46,19 +46,6 @@ const hospitalCards = [
       "Comprehensive Women's Healthcare",
       "Infertility Assessment & Laparoscopic Care",
       "Pelvic Pain & Menstrual Disorder Care",
-    ],
-  },
-  {
-    id: "obstetrics-surgery",
-    title: "Obstetrics Surgery",
-    image: "/images/obstetrics-surgery.jpg",
-    icon: Baby,
-    iconColor: "text-emerald-600",
-    items: [
-      "Safe Normal & Painless Delivery Services",
-      "Dedicated High-Risk Pregnancy Care",
-      "24x7 Emergency Cesarean (C-Section) OT",
-      "Well-Equipped Maternity Labor Suite",
     ],
   },
   {
@@ -130,12 +117,15 @@ export default function ServicesGrid() {
           </h2>
         </div>
 
-        {/* 8 Department Cards Grid (4 columns on lg, 2 on sm, 1 on mobile) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+        {/* 7 Department Cards (Centered Flex Wrap: 4 on row 1, 3 centered on row 2) */}
+        <div className="flex flex-wrap justify-center gap-6 lg:gap-7">
           {hospitalCards.map((card) => {
             const IconComp = card.icon;
             return (
-              <div key={card.id} className="flex flex-col relative group">
+              <div
+                key={card.id}
+                className="flex flex-col relative group w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.3125rem)]"
+              >
                 {/* 1. Top Image peeking out with rounded top corners */}
                 <div className="relative h-44 sm:h-48 w-full rounded-t-[28px] overflow-hidden shadow-sm bg-neutral-900 border-x border-t border-neutral-300">
                   <ResilientImage
