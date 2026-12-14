@@ -377,7 +377,7 @@ export const projectsData: ProjectItem[] = [
     status: "Completed",
     specs: "Dedicated patient admission reception, 24x7 OPD registration, wheelchair assistance, emergency stretcher transit, and quick cashless mediclaim processing.",
     highlights: ["24x7 OPD & Reception", "Instant Cashless TPA Desk", "Wheelchair & Stretcher Access"],
-    image: "/images/diagnostic-center.jpg",
+    image: "/images/opd-reception.jpg",
   },
   {
     id: "physiotherapy-rehab-center",
