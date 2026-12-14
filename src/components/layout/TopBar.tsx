@@ -14,14 +14,13 @@ export default function TopBar() {
       <div className="max-w-7xl mx-auto w-full flex items-center justify-between gap-2 overflow-hidden">
         {/* Left Side: Contact Phone & Email */}
         <div className="flex items-center gap-2.5 sm:gap-4 shrink-0">
-          {/* Main Hospital Number Highlighted */}
+          {/* Main Hospital Number */}
           <a
             href="tel:+917648998668"
-            className="flex items-center gap-1.5 bg-emerald-500/90 hover:bg-emerald-600 text-white px-2.5 sm:px-3 py-1 rounded-full text-xs font-black shadow-xs border border-emerald-300/40 transition-all active:scale-95 whitespace-nowrap"
+            className="flex items-center gap-1.5 text-white hover:text-sky-100 font-extrabold transition-colors text-xs whitespace-nowrap"
             title="Main Hospital Line: +91 76489-98668"
           >
-            <span className="text-[10px] uppercase tracking-wider bg-white/20 px-1.5 py-0.5 rounded font-black text-white">Main</span>
-            <Phone className="w-3 h-3 fill-white text-white shrink-0" />
+            <Phone className="w-3.5 h-3.5 fill-white text-white shrink-0" />
             <span>+91 76489-98668</span>
           </a>
 
