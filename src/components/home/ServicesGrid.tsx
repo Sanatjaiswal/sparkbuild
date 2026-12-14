@@ -44,7 +44,7 @@ const hospitalCards = [
       "Uterus Removal (Hysterectomy)",
       "Ovarian Cyst & Uterine Fibroid Surgery",
       "Comprehensive Women's Healthcare",
-      "Infertility Assessment & Laparoscopic Care",
+      "Infertility Assessment & Care",
       "Pelvic Pain & Menstrual Disorder Care",
     ],
   },
