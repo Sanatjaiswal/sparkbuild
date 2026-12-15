@@ -88,6 +88,7 @@ export default function OurTeamPage() {
           role.includes("intensivist") ||
           role.includes("anesthesio") ||
           role.includes("rmo") ||
+          role.includes("registered medical officer") ||
           role.includes("resident medical officer")
         );
       }
@@ -398,7 +399,7 @@ export default function OurTeamPage() {
                         <CheckCircle2 className="w-3 h-3 text-[#008ec7]" />
                         <span>
                           {member.id === "dr-mukesh-jain" || (member.role || "").toLowerCase().includes("rmo")
-                            ? "Resident Medical Officer"
+                            ? "Registered Medical Officer"
                             : "Verified Specialist"}
                         </span>
                       </span>

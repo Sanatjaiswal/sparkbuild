@@ -162,7 +162,25 @@ function sanitizeCMSValue(value: any, key?: string): any {
 function sanitizeCMSData(cms: any): any {
   if (!cms) return cms;
   try {
-    return sanitizeCMSValue(cms);
+    const sanitized = sanitizeCMSValue(cms);
+    if (Array.isArray(sanitized?.teamMembers)) {
+      sanitized.teamMembers = sanitized.teamMembers.map((member: any) => {
+        if (member?.id !== "dr-mukesh-jain") return member;
+        return {
+          ...member,
+          role: typeof member.role === "string"
+            ? member.role.replace(/Resident Medical Officer/gi, "Registered Medical Officer")
+            : "Registered Medical Officer (RMO)",
+          qualification: typeof member.qualification === "string"
+            ? member.qualification.replace(/Resident Medical Officer/gi, "Registered Medical Officer")
+            : "Registered Medical Officer (RMO)",
+          bio: typeof member.bio === "string"
+            ? member.bio.replace(/Resident Medical Officer/gi, "Registered Medical Officer")
+            : member.bio,
+        };
+      });
+    }
+    return sanitized;
   } catch {
     return cms;
   }

@@ -526,11 +526,11 @@ export const teamMembers: TeamMember[] = [
   {
     id: "dr-mukesh-jain",
     name: "Dr. Mukesh Jain",
-    role: "Resident Medical Officer (RMO)",
+    role: "Registered Medical Officer (RMO)",
     department: "Casualty & RMO",
-    qualification: "Resident Medical Officer (RMO)",
+    qualification: "Registered Medical Officer (RMO)",
     image: "/images/dr-mukesh-jain.jpg",
-    bio: "Experienced Resident Medical Officer overseeing 24x7 emergency casualty care, inpatient ward supervision, clinical stabilization, and round-the-clock medical support at MP Hospital & Trauma Centre.",
+    bio: "Experienced Registered Medical Officer overseeing 24x7 emergency casualty care, inpatient ward supervision, clinical stabilization, and round-the-clock medical support at MP Hospital & Trauma Centre.",
   },
   {
     id: "dr-ruby-sonker",
