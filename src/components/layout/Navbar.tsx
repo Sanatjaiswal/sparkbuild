@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import dynamic from "next/dynamic";
-import { Menu, X, Calendar, Phone, Ambulance } from "lucide-react";
+import { Menu, X, Calendar, Phone, Ambulance, ShieldCheck } from "lucide-react";
 import { navItems, siteConfig } from "@/data/siteData";
 
 const AmbulanceModal = dynamic(() => import("@/components/ui/AmbulanceModal"), {
@@ -106,24 +106,30 @@ export default function Navbar({ onOpenConsultation }: NavbarProps) {
 
           {/* Right Side in Navbar: Action Buttons + QCI & NABH Accreditations + Mobile Menu */}
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-            <div className="hidden sm:flex items-center gap-2 shrink-0">
-              {/* 24x7 Ambulance Button */}
-              <button
-                onClick={() => setIsAmbulanceOpen(true)}
-                className="inline-flex items-center justify-center gap-1.5 h-9 lg:h-10 px-3 xl:px-4 rounded-md bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs xl:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-red-900/20 whitespace-nowrap cursor-pointer group"
-                title="24x7 Emergency Ambulance Service"
-              >
-                <Ambulance className="w-4 h-4 shrink-0 group-hover:scale-110 transition-transform" />
-                <span>Ambulance</span>
-              </button>
+            <div className="hidden sm:flex flex-col items-center justify-center gap-1.5 shrink-0">
+              <div className="flex items-center gap-2">
+                {/* 24x7 Ambulance Button */}
+                <button
+                  onClick={() => setIsAmbulanceOpen(true)}
+                  className="inline-flex items-center justify-center gap-1.5 h-9 lg:h-10 px-3 xl:px-4 rounded-md bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs xl:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-red-900/20 whitespace-nowrap cursor-pointer group"
+                  title="24x7 Emergency Ambulance Service"
+                >
+                  <Ambulance className="w-4 h-4 shrink-0 group-hover:scale-110 transition-transform" />
+                  <span>Ambulance</span>
+                </button>
 
-              {/* Book Appointment Button */}
-              <button
-                onClick={handleAppointmentClick}
-                className="inline-flex items-center justify-center h-9 lg:h-10 px-3.5 xl:px-5 rounded-md bg-[#008EC7] hover:bg-[#0077a8] text-white font-extrabold text-xs xl:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-sky-600/20 whitespace-nowrap cursor-pointer"
-              >
-                <span>Book Appointment</span>
-              </button>
+                {/* Book Appointment Button */}
+                <button
+                  onClick={handleAppointmentClick}
+                  className="inline-flex items-center justify-center h-9 lg:h-10 px-3.5 xl:px-5 rounded-md bg-[#008EC7] hover:bg-[#0077a8] text-white font-extrabold text-xs xl:text-sm tracking-wider uppercase transition-all duration-200 active:scale-95 shadow-md shadow-sky-600/20 whitespace-nowrap cursor-pointer"
+                >
+                  <span>Book Appointment</span>
+                </button>
+              </div>
+              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-sky-50 border border-sky-200/90 text-[9px] xl:text-[10px] font-black tracking-wider uppercase text-[#008EC7] whitespace-nowrap">
+                <ShieldCheck className="w-3 h-3 text-[#008EC7] shrink-0" />
+                <span>NABH AND QCI ACCREDITED HOSPITAL</span>
+              </span>
             </div>
 
             {/* Official Accreditation Logos (QCI & NABH) on Top Right */}
