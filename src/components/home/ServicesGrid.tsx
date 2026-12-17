@@ -2,7 +2,7 @@
 
 import React from "react";
 import ResilientImage from "@/components/ui/ResilientImage";
-import { Scissors, Sparkles, HeartPulse, ShieldCheck, Stethoscope, Brain, Bone } from "lucide-react";
+import { Scissors, Sparkles, HeartPulse, ShieldCheck, Stethoscope, Brain, Bone, Scan } from "lucide-react";
 
 // Departments matching MP Hospital Specialties
 const hospitalCards = [
@@ -104,6 +104,22 @@ const hospitalCards = [
       "Rapid Recovery Post-Op Mobilization",
     ],
   },
+  {
+    id: "radiology-department",
+    title: "Radiology Department",
+    image: "/images/radiology-department.jpg",
+    icon: Scan,
+    iconColor: "text-cyan-600",
+    items: [
+      "X-Ray 300 mA Fixed Unit (High Frequency)",
+      "Konica Minolta CR System",
+      "100 mA Mobile Unit",
+      "Allengers C-Arm High Frequency Latest Machine",
+      "All Types of Sonography",
+      "2D Echo",
+      "ECG",
+    ],
+  },
 ];
 
 export default function ServicesGrid() {
@@ -117,7 +133,7 @@ export default function ServicesGrid() {
           </h2>
         </div>
 
-        {/* 7 Department Cards (Centered Flex Wrap: 4 on row 1, 3 centered on row 2) */}
+        {/* 8 Department Cards (Centered Flex Wrap: 4 on row 1, 4 on row 2) */}
         <div className="flex flex-wrap justify-center gap-6 lg:gap-7">
           {hospitalCards.map((card) => {
             const IconComp = card.icon;
@@ -151,7 +167,7 @@ export default function ServicesGrid() {
                   </h3>
 
                   {/* Bullet list with crisp checkmark ✔ */}
-                  <ul className="space-y-2.5 w-full text-left flex-1 mb-2">
+                  <ul className="space-y-2 w-full text-left flex-1 mb-2">
                     {card.items.map((item, idx) => (
                       <li
                         key={idx}
