@@ -182,17 +182,33 @@ export default function AboutPage() {
       {/* Real Foundation: What Drives Us */}
       <section className="py-20 bg-white border-t border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-6 relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] border border-neutral-200">
-              <Image
-                src="/images/dr-abhishek-jain.jpg"
-                alt="Dr. Abhishek Jain - Medical Director"
-                fill
-                className="object-cover"
-              />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-5 flex justify-center">
+              <div className="w-full max-w-sm rounded-3xl overflow-hidden shadow-xl border border-neutral-200 bg-white">
+                <div className="relative aspect-[3/4] w-full bg-white overflow-hidden">
+                  <Image
+                    src="/images/dr-abhishek-jain.jpg?v=2"
+                    alt="Dr. Abhishek Jain - Director & Senior Orthopedic Surgeon"
+                    fill
+                    sizes="(max-width: 1024px) 90vw, 384px"
+                    className="object-cover object-top"
+                  />
+                </div>
+                <div className="p-4 sm:p-5 bg-neutral-50 border-t border-neutral-200 text-center space-y-1">
+                  <h3 className="text-lg font-black text-neutral-900">
+                    Dr. Abhishek Jain
+                  </h3>
+                  <p className="text-xs font-extrabold text-[#008EC7] uppercase tracking-wider">
+                    Director &amp; Senior Orthopedic Surgeon
+                  </p>
+                  <p className="text-[11px] font-semibold text-neutral-600 leading-snug">
+                    MBBS, MS (Ortho), FIJR (Fellowship in Joint Replacement And Robotics)
+                  </p>
+                </div>
+              </div>
             </div>
 
-            <div className="lg:col-span-6 space-y-6">
+            <div className="lg:col-span-7 space-y-6">
               <span className="text-xs font-black uppercase tracking-wider text-sky-700">
                 CLINICAL LEADERSHIP
               </span>
